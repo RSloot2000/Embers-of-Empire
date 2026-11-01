@@ -1,0 +1,1586 @@
+﻿#########################
+# EoE TENETS 	        #
+#########################
+	
+	tenet_imperator = {
+	    icon = core_tenet_solar_2
+		
+		can_pick = {
+			OR = {
+				religion = religion:hellenism_religion
+				has_tenet = tenet_hellenic_syncretism
+			}
+		}
+		
+		piety_cost = {
+			value = faith_tenet_cost_mid
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_imperator }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+		parameters = {
+			temporal_condemnation_enabled
+			seek_indulgences_active 
+			temporal_condemnation_criminal
+		    religious_legal_pronouncements_law_cost_reduction
+		}
+		
+		personal_tenet_modifier = {
+			same_faith_opinion = 30
+			stewardship_per_piety_level = 1
+			monthly_county_control_growth_factor = 0.1
+		}
+
+		personal_tenet_parameters = {
+		    tenet_legalism_lawful_authority
+			tenet_religious_law_condemnation_bonus
+		    tenet_religious_law_imprisonment_bonus
+	    }
+
+		traits = {
+			virtues = {
+				just = { weight = 15 scale = 1 }
+				loyal = { weight = 20 scale = 2 }
+			}
+			sins = {
+				arbitrary = { weight = 15 scale = 1 }
+				disloyal = { weight = 20 scale = 2 }
+			}
+		}
+	}
+
+	tenet_light = {
+	    icon = mithras
+		
+		can_pick = {
+			OR = {
+				religion_tag = hellenism_religion
+				has_tenet = tenet_hellenic_syncretism
+			}
+		}
+		
+		piety_cost = {
+			value = faith_tenet_cost_mid
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_light }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+		parameters = {
+            clergy_can_fight
+			more_often_zealots
+			ghw_no_hof_conversion_buffs_active
+			piety_from_feasts_active
+			mandatory_feast_attendance
+		}
+
+		county_modifier = {
+		    same_rite_county_opinion_add = 5
+	    }
+		
+		personal_tenet_modifier = {
+			prowess_per_piety_level = 1
+			maa_damage_mult = 0.25
+			tolerance_advantage_mod = 1
+			levy_reinforcement_rate_same_faith = 0.25
+		}
+
+		personal_tenet_parameters = {
+		    tenet_communion_shared_table
+			tenet_transubstantiation_feast_bonding
+		    tenet_transubstantiation_feast_discount
+	    }
+
+		traits = {
+			virtues = {
+				holy_warrior = { weight = 15 scale = 1 }
+				zealous = { weight = 15 scale = 1 }
+			}
+			sins = {
+				weak = { weight = 15 scale = 1 }
+				cynical = { weight = 15 scale = 1 }
+			}
+		}
+	}
+
+    tenet_neoplatonism = {
+	    icon = core_tenet_neoplatonism_2
+		
+		can_pick = {
+			OR = {
+				religion = religion:hellenism_religion
+				has_tenet = tenet_hellenic_syncretism
+			}
+		}
+		
+		piety_cost = {
+			value = faith_tenet_cost_mid
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_neoplatonism }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+		parameters = {
+			literalist_debate_enabled
+		    tenet_scholasticism_university_bonus
+		    tenet_scholasticism_cheaper_adult_education
+			tenet_scholasticism_court_scholar
+		}
+		
+		character_modifier = {
+			monthly_learning_lifestyle_xp_gain_mult = 0.1
+			learning_scheme_phase_duration = -15
+		    learning_scheme_resistance = 10
+		}
+
+		personal_tenet_modifier = {
+			learning_per_piety_level = 1
+		}
+
+		personal_tenet_parameters = {
+		    tenet_scholasticism_scholar_trait
+		    tenet_scholasticism_travelling_studium
+		    tenet_scholasticism_university_chance
+		    tenet_scholasticism_study_scripture_bonus
+	    }
+
+		traits = {
+			virtues = {
+				education_learning_3 = { weight = 10 scale = 1 }
+				education_learning_4 = { weight = 15 scale = 1 }
+				education_learning_5 = { weight = 25 scale = 2 }
+				erudite = { weight = 15 scale = 1 }
+			}
+		}
+	}
+
+	tenet_renovatio_imperii = {
+		icon = core_tenet_victory
+		
+		can_pick = {
+			OR = {
+				religion = religion:hellenism_religion
+				has_tenet = tenet_hellenic_syncretism
+			}
+		}
+		
+		piety_cost = {
+			value = faith_tenet_cost_massive
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_renovatio_imperii }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+	    parameters = {
+			cheaper_holy_wars_active = yes
+			great_holy_wars_active = yes
+			ghw_no_hof_conversion_buffs_active = yes
+			pilgrimage_decision_active = yes
+	    }
+
+		personal_tenet_modifier = {
+			tyranny_gain_mult = 0.10
+			direct_vassal_opinion = 15
+			monthly_county_control_decline_at_war_factor = -0.2
+		    monthly_legitimacy_add = 0.1
+		}
+
+		traits = {
+			virtues = { 
+				augustus = { weight = 45 scale = 3 } 
+			}
+			sins = { }
+		}
+	}
+
+	tenet_theurgy = {
+		icon = theurgy_2
+		
+		can_pick = {
+			OR = {
+				religion = religion:hellenism_religion
+				has_tenet = tenet_hellenic_syncretism
+			}
+		}
+		
+		piety_cost = {
+			value = faith_tenet_cost_massive
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_theurgy }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+	    parameters = {
+			tenet_esotericism_mystic_education
+		    tenet_esotericism_eccentric_education
+		    tenet_esotericism_eccentric_bonuses
+			meditation_mechanics_active 
+			divine_the_stars_active 
+			sanctify_artifacts_celestial
+	    }
+
+		character_modifier = {
+			stress_loss_mult = 0.1
+		}
+
+		personal_tenet_parameters = {
+		    tenet_esotericism_seek_spiritual_mysteries
+			meditation_mechanics_active
+		    tenet_inner_journey_meditation_bonus
+	    }
+
+	    personal_tenet_modifier = {
+		    lifestyle_mystic_xp_gain_mult = 0.5
+	    }
+
+		traits = {
+			virtues = { 
+			   lifestyle_mystic = { weight = 15 scale = 1 }
+			   calm = { weight = 10 scale = 1 }
+			}
+			sins = { 
+				wrathful = { weight = 15 scale = 1 }
+			}
+		}
+	}
+
+	tenet_sophrosynia = {
+		icon = sophrosynia
+		
+		can_pick = {
+			AND = {
+			    custom_description = {
+				    text = incompatible_tenet_bacchanalia_trigger
+				    NOT = { tenet:tenet_bacchanalia = { is_in_list = selected_doctrines } }
+			    }
+			    OR = {
+				    religion = religion:hellenism_religion
+				    has_tenet = tenet_hellenic_syncretism
+			    }
+			}
+		}
+		
+		piety_cost = {
+			value = faith_tenet_cost_massive
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_sophrosynia }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+	    parameters = {
+			granting_titles_gives_stress
+	    }
+
+		character_modifier = {
+			stress_gain_mult = -0.1
+			stress_loss_mult = 0.1
+		}
+		personal_tenet_parameters = {
+			tenet_hesychasm_losing_stress_grants_piety
+			eoe_tenet_gain_random_positive_stress_loss_trait
+		}
+
+		traits = {
+			virtues = { 
+				temperate = { weight = 15 scale = 1 }
+				chaste = { weight = 15 scale = 1 }
+			}
+			sins = { 
+				gluttonous = { weight = 15 scale = 1 }
+				lustful = { weight = 15 scale = 1 }
+			}
+		}
+	}
+
+    tenet_polis = {
+	    icon = good_order
+
+		name = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_polis_latin_name
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_polis_greek_name
+			    }
+			    desc = tenet_polis_default_name
+		    }
+	    }
+
+	    desc = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_polis_latin_desc
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_polis_greek_desc
+			    }
+			    desc = tenet_polis_default_desc
+		    }
+	    }
+
+		historical_glossary = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_polis_latin_historical_glossary
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_polis_greek_historical_glossary
+			    }
+			    desc = tenet_polis_default_historical_glossary
+		    }
+	    }
+
+	    can_pick = {
+		    OR = {
+			    faith = faith:hellenic_pagan
+			    faith = faith:mystery_cults
+			    NOT = { has_tenet = tenet_communal_identity }
+		    }
+	    }
+
+	    parameters = {
+			legalism_reduced_faction_virtues 
+			legalism_increased_faction_sins 
+		    other_culture_conversion_penalty_active
+		    tenet_adaptive_conversion_resistance
+	    }
+
+	    character_modifier = {
+		    name = "tenet_communal_identity_opinion"
+		    same_culture_opinion = 10
+		    same_faith_different_rite_opinion = -10
+		    same_faith_different_rite_county_opinion_add = -10
+	    }
+
+	    county_modifier = {
+		    development_growth_factor = 0.1
+	    }
+
+		personal_tenet_modifier = {
+		    stewardship_per_piety_level = 1
+			vassal_tax_contribution_mult = 0.1
+		    monthly_stewardship_lifestyle_xp_gain_mult = 0.2
+	    }
+
+	    traits = {
+		    virtues = {
+			    diligent = { weight = 15 scale = 1 }
+			    administrator = { weight = 10 scale = 1 }
+		    }
+		    sins = {
+			    lazy = { weight = 10 scale = 1 }
+		    }
+	    }
+    }
+
+	tenet_metempsychosis = {
+	    icon = tenet_nymph_grotto
+
+		name = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_metempsychosis_latin_name
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_metempsychosis_greek_name
+			    }
+			    desc = tenet_metempsychosis_default_name
+		    }
+	    }
+
+		historical_glossary = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_metempsychosis_latin_historical_glossary
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_metempsychosis_greek_historical_glossary
+			    }
+			    desc = tenet_metempsychosis_default_historical_glossary
+		    }
+	    }
+
+	    can_pick = {
+		    OR = {
+			    faith = faith:hellenic_pagan
+			    faith = faith:mystery_cults
+			    NOT = { has_tenet = tenet_communal_identity }
+		    }
+	    }
+
+	    parameters = {
+		    reincarnation_resistance_to_conversion
+		    reincarnation_events_active
+		    tenet_inner_journey_humble_pilgrimage_bonus
+	    }
+
+	    personal_tenet_parameters = {
+		    tenet_reincarnation_trigger_decision
+		    tenet_reincarnation_piety_level_courage
+		    tenet_reincarnation_ancestral_trait_decision
+			tenet_inner_journey_meditation_bonus
+	    }
+
+	    character_modifier = {
+		    lifestyle_mystic_xp_gain_mult = 0.5
+		    fertility = 0.05
+	    }
+
+	    personal_tenet_modifier = {
+		    dynasty_opinion = 5
+	    }
+
+	    traits = {
+		    virtues = {
+			    lifestyle_mystic = { weight = 15 scale = 2 }
+				patient = { weight = 10 scale = 1 }
+		    }
+		    sins = {
+			    cynical = { weight = 10 scale = 1 }
+				impatient = { weight = 10 scale = 1 }
+		    }
+	    }
+    }
+
+    tenet_ceres = {
+		icon = ceres_tenet
+
+		name = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_ceres_latin_name
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_ceres_greek_name
+			    }
+			    desc = tenet_ceres_default_name
+		    }
+	    }
+
+	    desc = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_ceres_latin_desc
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_ceres_greek_desc
+			    }
+			    desc = tenet_ceres_default_desc
+		    }
+	    }
+
+		historical_glossary = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_ceres_latin_historical_glossary
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_ceres_greek_historical_glossary
+			    }
+			    desc = tenet_ceres_default_historical_glossary
+		    }
+	    }
+		
+		can_pick = {
+			AND = {
+			    OR = {
+				    religion = religion:hellenism_religion
+				    has_tenet = tenet_hellenic_syncretism
+			    }
+				custom_description = {
+			        text = only_one_divine_tenet_trigger
+			        NOR = { 
+						tenet:tenet_mars = { 
+							is_in_list = selected_doctrines 
+						}
+						tenet:tenet_helios_sol_invictus = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_minerva = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_apollo = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_jupiter = {
+							is_in_list = selected_doctrines
+						}
+					}
+		        }				
+			}
+		}
+		
+		piety_cost = {
+			value = faith_tenet_cost_massive
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_ceres }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+	    parameters = {
+			tenet_sanctity_of_nature_preserve_wilderness
+			believes_in_harmony_with_nature_invisible
+		    tenet_be_fruitful_and_multiply_low_fertility_divorce
+		    tenet_be_fruitful_and_multiply_health_boost_after_child
+			eoe_gardener_gives_piety
+			eoe_demeter_blood_bonuses
+	    }
+
+		personal_tenet_parameters = {
+			tenet_ora_et_labora_gardener_trait
+		    tenet_be_fruitful_and_multiply_health_on_child
+		    tenet_be_fruitful_and_multiply_fruitful_upbringing
+	    }
+
+		personal_tenet_modifier = {
+			negate_fertility_penalty_add = 0.5
+		}
+
+		character_modifier = {
+			health = 0.25
+			development_growth_factor = 0.1
+		}
+
+		traits = {
+			virtues = { 
+				fecund = { weight = 50 scale = 3 }
+			    generous = { weight = 15 scale = 1 }
+			}
+			sins = { 
+				greedy = { weight = 15 scale = 1 }
+			}
+		}
+	}
+
+	tenet_mars = {
+		icon = mars_tenet
+
+		name = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_mars_latin_name
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_mars_greek_name
+			    }
+			    desc = tenet_mars_default_name
+		    }
+	    }
+
+	    desc = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_mars_latin_desc
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_mars_greek_desc
+			    }
+			    desc = tenet_mars_default_desc
+		    }
+	    }
+
+		historical_glossary = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_mars_latin_historical_glossary
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_mars_greek_historical_glossary
+			    }
+			    desc = tenet_mars_default_historical_glossary
+		    }
+	    }
+		
+		can_pick = {
+			AND = {
+			    OR = {
+				    religion = religion:hellenism_religion
+				    has_tenet = tenet_hellenic_syncretism
+			    }
+				custom_description = {
+			        text = only_one_divine_tenet_trigger
+			        NOR = { 
+						tenet:tenet_ceres = { 
+							is_in_list = selected_doctrines 
+						}
+						tenet:tenet_helios_sol_invictus = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_minerva = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_apollo = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_jupiter = {
+							is_in_list = selected_doctrines
+						}
+					}
+		        }				
+			}
+		}
+		
+		piety_cost = {
+			value = faith_tenet_cost_massive
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_mars }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+	    parameters = {
+			warmonger
+		    conquest_cb_enabled
+		    sanctify_artifacts_weapons
+			clergy_can_fight
+		    eoe_blademaster_trait_gives_dread
+			eoe_ares_blood_bonuses
+	    }
+
+		special_parameters = {
+		    warmonger = yes
+	    }
+
+	    character_modifier = {
+			ai_war_chance = 0.5
+		    ai_war_cooldown = -0.25
+		    knight_limit = 1
+		    accolade_glory_gain_mult = 0.2
+		    monthly_piety_gain_per_knight_mult = 0.01
+		    holy_order_hire_cost_mult = -0.15
+	    }
+
+		personal_tenet_modifier = {
+			prowess_per_piety_level = 1
+		    maa_damage_mult = 0.05
+		}
+
+		personal_tenet_parameters = {
+		    tenet_unrelenting_faith_blademaster_trait
+		    clergy_can_fight_personal
+		    tenet_unrelenting_faith_sparring
+	    }
+
+		traits = {
+			virtues = { 
+				brave = { weight = 50 scale = 3 }
+			    strong = { weight = 15 scale = 1 }
+			}
+			sins = { 
+				weak = { weight = 15 scale = 1 }
+			}
+		}
+	}
+
+	tenet_minerva = {
+		icon = minerva_tenet
+
+		name = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_minerva_latin_name
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_minerva_greek_name
+			    }
+			    desc = tenet_minerva_default_name
+		    }
+	    }
+
+	    desc = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_minerva_latin_desc
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_minerva_greek_desc
+			    }
+			    desc = tenet_minerva_default_desc
+		    }
+	    }
+
+		historical_glossary = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_minerva_latin_historical_glossary
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_minerva_greek_historical_glossary
+			    }
+			    desc = tenet_minerva_default_historical_glossary
+		    }
+	    }
+		
+		can_pick = {
+			AND = {
+			    OR = {
+				    religion = religion:hellenism_religion
+				    has_tenet = tenet_hellenic_syncretism
+			    }
+				custom_description = {
+			        text = only_one_divine_tenet_trigger
+			        NOR = { 
+						tenet:tenet_ceres = { 
+							is_in_list = selected_doctrines 
+						}
+						tenet:tenet_helios_sol_invictus = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_mars = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_apollo = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_jupiter = {
+							is_in_list = selected_doctrines
+						}
+					}
+		        }				
+			}
+		}
+		
+		piety_cost = {
+			value = faith_tenet_cost_massive
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_minerva }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+	    parameters = {
+			tenet_miles_christi_white_peace_defender_bonus
+			eoe_unyielding_defender_trait_gives_learning
+			eoe_more_fame_for_successful_defensive_wars
+			eoe_athena_blood_bonuses
+	    }
+
+	    character_modifier = {
+		    defender_advantage = 5
+		    controlled_province_advantage = 5
+		    maa_toughness_mult = 0.15
+	    }
+
+		personal_tenet_modifier = {
+			learning_per_piety_level = 1
+			martial_per_piety_level = 1
+		    retreat_losses = -0.1
+			army_maintenance_mult = -0.1
+		}
+
+		personal_tenet_parameters = {
+		    eoe_tenet_gain_unyielding_defender
+	    }
+
+		traits = {
+			virtues = { 
+				strategist = { weight = 25 scale = 2 }
+			    patient = { weight = 15 scale = 1 }
+			}
+			sins = { 
+				impatient = { weight = 15 scale = 1 }
+			}
+		}
+	}
+
+	tenet_apollo = {
+		icon = apollo_tenet
+
+		name = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_apollo_latin_name
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_apollo_greek_name
+			    }
+			    desc = tenet_apollo_default_name
+		    }
+	    }
+
+	    desc = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_apollo_latin_desc
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_apollo_greek_desc
+			    }
+			    desc = tenet_apollo_default_desc
+		    }
+	    }
+
+		historical_glossary = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_apollo_latin_historical_glossary
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_apollo_greek_historical_glossary
+			    }
+			    desc = tenet_apollo_default_historical_glossary
+		    }
+	    }
+		
+		can_pick = {
+			AND = {
+			    OR = {
+				    religion = religion:hellenism_religion
+				    has_tenet = tenet_hellenic_syncretism
+			    }
+				custom_description = {
+			        text = only_one_divine_tenet_trigger
+			        NOR = { 
+						tenet:tenet_ceres = { 
+							is_in_list = selected_doctrines 
+						}
+						tenet:tenet_helios_sol_invictus = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_mars = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_minerva = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_jupiter = {
+							is_in_list = selected_doctrines
+						}
+					}
+		        }				
+			}
+		}
+		
+		piety_cost = {
+			value = faith_tenet_cost_massive
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_apollo }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+	    parameters = {
+		    summer_festivals_active
+		    sanctify_artifacts_regal
+			eoe_apollo_blood_bonuses
+	    }
+
+	    character_modifier = {
+		    desert_attrition_mult = -0.25
+		    desert_mountains_attrition_mult = -0.25
+	    }
+
+		personal_tenet_modifier = {
+			diplomacy_per_piety_level = 1
+		    character_travel_speed_mult = 0.15
+		}
+
+		personal_tenet_parameters = {
+		    tenet_sun_worship_free_hikes
+		    tenet_sun_worship_desert_pilgrim
+			eoe_get_trait_poet
+	    }
+
+		traits = {
+			virtues = { 
+				lifestyle_poet = { weight = 25 scale = 2 }
+			    gregarious = { weight = 15 scale = 1 }
+			}
+			sins = { 
+				greedy = { weight = 15 scale = 1 }
+			}
+		}
+	}
+
+	tenet_jupiter = {
+		icon = jupiter_tenet
+
+		name = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_jupiter_latin_name
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_jupiter_greek_name
+			    }
+			    desc = tenet_jupiter_default_name
+		    }
+	    }
+
+	    desc = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_jupiter_latin_desc
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_jupiter_greek_desc
+			    }
+			    desc = tenet_jupiter_default_desc
+		    }
+	    }
+
+		historical_glossary = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_jupiter_latin_historical_glossary
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_jupiter_greek_historical_glossary
+			    }
+			    desc = tenet_jupiter_default_historical_glossary
+		    }
+	    }
+		
+		can_pick = {
+			AND = {
+			    OR = {
+				    religion = religion:hellenism_religion
+				    has_tenet = tenet_hellenic_syncretism
+			    }				
+				custom_description = {
+			        text = only_one_divine_tenet_trigger
+			        NOR = { 
+						tenet:tenet_ceres = { 
+							is_in_list = selected_doctrines 
+						}
+						tenet:tenet_helios_sol_invictus = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_mars = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_minerva = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_apollo = {
+							is_in_list = selected_doctrines
+						}
+					}
+		        }				
+			}
+		}
+		
+		piety_cost = {
+			value = faith_tenet_cost_massive
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_jupiter }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+	    parameters = {
+		    sanctify_artifacts_regal
+			inspections_unlocked_and_costs_piety
+			tenet_ancestor_worship_renown_on_death
+			eoe_zeus_blood_bonuses
+	    }
+
+		special_parameters = {
+		    increased_dynasty_prestige_long_reign_mult = 0.5
+	    }
+
+	    character_modifier = {
+			tyranny_gain_mult = -0.5
+	    }
+
+		personal_tenet_modifier = {
+			diplomacy_per_piety_level = 1
+			martial_per_piety_level = 1
+		    monthly_dynasty_prestige = 0.1
+			monthly_legitimacy_add = 0.1
+		}
+
+		personal_tenet_parameters = {
+			tenet_pursuit_of_power_war_victory_fulfillment
+	    }
+
+		traits = {
+			virtues = { 
+				overseer = { weight = 15 scale = 1 }
+			    just = { weight = 25 scale = 2 }
+			}
+			sins = { 
+				arbitrary = { weight = 25 scale = 2 }
+			}
+		}
+	}
+
+	tenet_herakles_buddhist = {
+		icon = eoe_herakles_buddist 
+		
+		can_pick = {
+			AND = {
+				religion = religion:hellenism_religion
+				has_tenet = tenet_eastern_syncretism
+			}
+		}
+		
+		piety_cost = {
+			value = faith_tenet_cost_massive
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_herakles_buddhist }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+	    parameters = {
+		    sanctify_artifacts_weapons
+			clergy_can_fight
+		    tenet_adaptive_conversion_resistance
+	    }
+
+		personal_tenet_modifier = {
+		    knight_limit = 1
+		    monthly_piety_gain_per_knight_mult = 0.01
+			prowess_per_piety_level = 2
+	    }
+
+		personal_tenet_parameters = {
+		    clergy_can_fight_personal
+		    tenet_unrelenting_faith_sparring
+	    }
+
+		character_modifier = {
+			health = 0.25
+			negate_prowess_penalty_add = 5
+		}
+
+		traits = {
+			virtues = { 
+				brave = { weight = 25 scale = 2 }
+			    gregarious = { weight = 15 scale = 1 }
+			}
+			sins = { 
+				craven = { weight = 15 scale = 1 }
+			}
+		}
+	}
+
+	tenet_bacchanalia = {
+		icon = bacchanalia
+		
+		can_pick = {
+			AND = {
+			    custom_description = {
+				    text = incompatible_tenet_sophrosynia_trigger
+				    NOT = { tenet:tenet_sophrosynia = { is_in_list = selected_doctrines } }
+			    }
+			    OR = {
+				    religion = religion:hellenism_religion
+				    has_tenet = tenet_hellenic_syncretism
+			    }
+			}
+		}
+		
+		piety_cost = {
+			value = faith_tenet_cost_massive
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_bacchanalia }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+	    parameters = {
+			sanctify_artifacts_debauched
+			tenet_carnal_exaltation_clergy_no_continence
+		    tenet_carnal_exaltation_deviancy_virtuous
+		    tenet_carnal_exaltation_sensual_bonus
+		    tenet_carnal_exaltation_sensual_seduction
+			piety_from_feasts_active
+			piety_from_festivals_active
+			mandatory_feast_attendance
+	    }
+
+		character_modifier = {
+			stress_gain_mult = -0.1
+			fertility = 0.1
+		}
+
+		personal_tenet_parameters = {
+			stress_loss_mult = 0.2
+		    tenet_carnal_exaltation_commission_artifacts_debauched
+	    }
+
+		traits = {
+			virtues = { 
+				lustful = { weight = 25 scale = 2 }
+			    lifestyle_reveler = { weight = 15 scale = 1 }
+			}
+		    sins = {
+			    chaste = { weight = 25 scale = 2 }
+		    }
+		}
+	}
+
+	tenet_helios_sol_invictus = {
+
+	    icon = tenet_helios_sol_invictus
+
+		name = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_helios_sol_invictus_latin_name
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_helios_sol_invictus_greek_name
+			    }
+			    desc = tenet_helios_sol_invictus_default_name
+		    }
+	    }
+
+	    desc = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_helios_sol_invictus_latin_desc
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_helios_sol_invictus_greek_desc
+			    }
+			    desc = tenet_helios_sol_invictus_default_desc
+		    }
+	    }
+
+		historical_glossary = {
+		    first_valid = {
+			    triggered_desc = {
+				    trigger = {
+					    eoe_latin_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_helios_sol_invictus_latin_historical_glossary
+			    }
+			    triggered_desc = {
+				    trigger = {
+					    eoe_greek_as_liturgical_language_trigger = yes
+				    }
+				    desc = tenet_helios_sol_invictus_greek_historical_glossary
+			    }
+			    desc = tenet_helios_sol_invictus_default_historical_glossary
+		    }
+	    }
+		
+		can_pick = {
+			AND = {
+			    OR = {
+				    religion = religion:hellenism_religion
+				    has_tenet = tenet_hellenic_syncretism
+			    }				
+				custom_description = {
+			        text = only_one_divine_tenet_trigger
+			        NOR = { 
+						tenet:tenet_mars = { 
+							is_in_list = selected_doctrines 
+						}
+						tenet:tenet_ceres = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_minerva = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_apollo = {
+							is_in_list = selected_doctrines
+						}
+						tenet:tenet_jupiter = {
+							is_in_list = selected_doctrines
+						}
+					}
+		        }
+				has_doctrine = doctrine_henotheist
+			}
+		}
+		
+		piety_cost = {
+			value = faith_tenet_cost_mid
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_helios_sol_invictus }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+		parameters = {
+		    tenet_legalism_sinful_revocation
+		    tenet_legalism_title_integration
+			building_temples_gives_development
+			summer_festivals_active
+		    sanctify_artifacts_regal
+			eoe_helios_blood_bonuses
+		}
+
+		county_modifier = {
+		    development_growth_factor = 0.15
+			county_opinion_add = 10
+	    }
+		
+		personal_tenet_modifier = {
+			diplomacy_per_piety_level = 1
+			stewardship_per_piety_level = 1
+			character_travel_speed_mult = 0.15
+			monthly_dynasty_prestige = 0.1
+		}
+
+		personal_tenet_parameters = {
+		    piety_from_sponsoring_inspiration
+		    spiritual_fulfillment_from_building_personal
+	    }
+
+		traits = {
+			virtues = {
+				humble = { weight = 15 scale = 1 }
+				august = { weight = 25 scale = 2 }
+			}
+			sins = {
+				greedy = { weight = 15 scale = 1 }
+				#profligate = { weight = 20 scale = 2 }
+			}
+		}
+	}
+
+	#########################
+	# TFE SPECIFIC TENETS 	#
+	#########################
+	tenet_illyrian_cults = {
+		icon = core_tenet_illyrian_cults
+
+		piety_cost = {
+			value = faith_tenet_cost_low
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_illyrian_cults }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+		parameters = {
+			tfe_enables_illyrian_pagan_decisions
+		}
+
+		character_modifier = {			
+			sea_travel_danger = low_sea_danger_reduction
+			coastal_sea_travel_danger = low_sea_danger_reduction
+			hills_travel_danger = hills_low_danger_reduction
+			mountains_travel_danger = mountains_low_danger_reduction
+			desert_mountains_travel_danger = desert_mountains_low_danger_reduction
+			hills_development_growth_factor = 0.1
+			mountains_development_growth_factor = 0.1
+			desert_mountains_development_growth_factor = 0.1
+		}
+	}
+
+	tenet_hellenic_syncretism = {
+		icon = core_tenet_hellenic_syncretism
+		piety_cost = {
+			if = {
+				limit = { doctrine:doctrine_pluralism_pluralistic = {is_in_list = selected_doctrines} }
+				value = faith_tenet_cost_low
+			}
+			else_if = {
+				limit = { doctrine:doctrine_pluralism_fundamentalist = {is_in_list = selected_doctrines} }
+				value = faith_tenet_cost_high
+			}
+			else = {
+				value = faith_tenet_cost_mid
+			}
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_hellenic_syncretism }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+		can_pick = {
+			custom_description = {
+				text = incompatible_tenet_other_syncretism_trigger
+				NOR = {
+					tenet:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
+					tenet:tenet_christian_syncretism = { is_in_list = selected_doctrines }
+					tenet:tenet_islamic_syncretism = { is_in_list = selected_doctrines }
+					tenet:tenet_jewish_syncretism = { is_in_list = selected_doctrines }
+					tenet:tenet_unreformed_syncretism = { is_in_list = selected_doctrines }
+				}
+			}
+			NOT = {
+				tenet:tenet_astrology = { is_in_list = selected_doctrines }
+			}
+		}
+		parameters = {
+			divine_the_stars_active
+			opinion_of_hellenic_syncretic_recipient_opinion_active = 30
+		}
+		special_parameters = {
+		    hostility_level_override = {
+			    special_doctrine_is_hellenic_faith = righteous
+		    }
+		}
+		traits = {
+			virtues = { just = 1 }
+			sins = { arbitrary = 1 }
+		}
+	}
+
+	tenet_religious_monumental_buildings = {
+		icon = core_tenet_religious_monumental_buildings
+		piety_cost = {
+			value = faith_tenet_cost_mid
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_religious_monumental_buildings }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}		
+
+		can_pick = {
+			OR = {
+				religion = religion:hellenism_religion
+				has_tenet = tenet_hellenic_syncretism
+			}
+		}
+
+		#parameters = { # Maybe future tomb construction?
+		#	tfe_enables_adoption = yes
+		#}
+		character_modifier = {
+			build_gold_cost = -0.1
+			monthly_prestige_from_buildings_mult = 0.15
+			monthly_piety_from_buildings_mult = 0.15
+		}
+		traits = {
+			virtues = { diligent }
+			sins = { lazy }
+		}
+	}
+
+#########################
+# EoE SYNCRETISM 	    #
+#########################
+	tenet_pantheon_syncretism = {
+		icon = capitoline_triad
+		piety_cost = {
+			if = {
+				limit = { doctrine:doctrine_pluralism_pluralistic = {is_in_list = selected_doctrines} }
+				value = faith_tenet_cost_low
+			}
+			else_if = {
+				limit = { doctrine:doctrine_pluralism_fundamentalist = {is_in_list = selected_doctrines} }
+				value = faith_tenet_cost_high
+			}
+			else = {
+				value = faith_tenet_cost_mid
+			}
+
+			# Multiplier for keeping same tenet
+			if = {
+				limit = { rite_has_tenet = tenet_unreformed_syncretism }
+				multiply = faith_unchanged_doctrine_cost_mult
+			}
+		}
+
+		can_pick = {
+			religion = religion:hellenism_religion
+			custom_description = {
+				text = incompatible_tenet_other_syncretism_trigger
+				NOR = {
+					tenet:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
+					tenet:tenet_unreformed_syncretism = { is_in_list = selected_doctrines }
+					tenet:tenet_christian_syncretism = { is_in_list = selected_doctrines }
+					tenet:tenet_islamic_syncretism = { is_in_list = selected_doctrines }
+					tenet:tenet_communal_identity = { is_in_list = selected_doctrines }
+					tenet:tenet_sinitic_syncretism = { is_in_list = selected_doctrines }
+				}
+			}
+		}
+		parameters = {
+			unreformed_syncretic_conversion_malus_active 
+			unreformed_syncretic_actor
+			same_faith_promote_culture_bonus_active
+		}
+		special_parameters = {
+		    hostility_level_override = {
+			    unreformed_faith_doctrine = astray
+			    west_african_unreformed_faith_doctrine = astray
+		    }
+		    parameter_opinion_override = {
+			    #Sync this to syncretic_mutual_opinion_bonus_value
+			    unreformed_syncretic_recipient = 30
+		    }
+	    } 
+		character_modifier = {
+			different_faith_liege_opinion = 15
+			opinion_of_different_faith_liege = 15
+			faith_conversion_piety_cost_mult = -0.15
+		}
+		personal_tenet_parameters = {
+		    tenet_syncretism_county_bonus
+		    tenet_unreformed_syncretism_study_rite_bonus
+		}
+	}

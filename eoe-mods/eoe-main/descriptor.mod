@@ -1,6 +1,6 @@
-version="1.18.4"
+version="1.18.2"
 tags={
-	"1.19 'Scribe'"
+	"1.20 'Crozier'"
 	"Alternative History"
 	"Decisions"
 	"Religion"
@@ -9,5 +9,5 @@ tags={
 	"Culture"
 }
 name="Embers of Empire - A Roman Restoration"
-supported_version="1.19.0.6"
+supported_version="1.20.1.1"
 remote_file_id="3679840613"

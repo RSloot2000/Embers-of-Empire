@@ -1,0 +1,132 @@
+﻿roman_pagan_faith = {
+    867.1.1 = {
+        permitted = {
+            tenet_legalism
+            tenet_imperator
+            tenet_light
+            tenet_neoplatonism
+            tenet_renovatio_imperii
+            tenet_sophrosynia
+            tenet_ceres
+            tenet_jupiter
+            tenet_mars
+            tenet_minerva
+            tenet_apollo
+            tenet_helios_sol_invictus
+            tenet_pantheon_syncretism
+            tenet_household_gods
+            tenet_ritual_celebrations
+        }
+        known = {
+            tenet_religious_legal_pronouncements
+            tenet_theurgy
+            tenet_religious_monumental_buildings
+            tenet_unreformed_syncretism
+            tenet_metempsychosis
+            tenet_polis
+        }
+        prohibited = {
+            tenet_bacchanalia
+        }
+    }
+}
+
+solar_faith = {
+    867.1.1 = {
+        permitted = {
+            tenet_legalism
+            tenet_imperator
+            tenet_light
+            tenet_neoplatonism
+            tenet_renovatio_imperii
+            tenet_sophrosynia
+            tenet_ceres
+            tenet_jupiter
+            tenet_mars
+            tenet_minerva
+            tenet_apollo
+            tenet_helios_sol_invictus
+            tenet_pantheon_syncretism
+            tenet_household_gods
+            tenet_ritual_celebrations
+        }
+        known = {
+            tenet_religious_legal_pronouncements
+            tenet_theurgy
+            tenet_religious_monumental_buildings
+            tenet_unreformed_syncretism
+            tenet_metempsychosis
+            tenet_polis
+        }
+        prohibited = {
+            tenet_bacchanalia
+        }
+    }
+}
+
+mystery_cults = {
+    867.1.1 = {
+        permitted = {
+            tenet_legalism
+            tenet_imperator
+            tenet_light
+            tenet_neoplatonism
+            tenet_renovatio_imperii
+            tenet_sophrosynia
+            tenet_ceres
+            tenet_jupiter
+            tenet_mars
+            tenet_minerva
+            tenet_apollo
+            tenet_helios_sol_invictus
+            tenet_pantheon_syncretism
+            tenet_household_gods
+            tenet_ritual_celebrations
+            tenet_metempsychosis
+            tenet_polis
+        }
+        known = {
+            tenet_religious_legal_pronouncements
+            tenet_theurgy
+            tenet_religious_monumental_buildings
+            tenet_unreformed_syncretism
+        }
+        prohibited = {
+            tenet_bacchanalia
+        }
+    }
+}
+
+eastern_hellenism = {
+    867.1.1 = {
+        permitted = {
+            tenet_legalism
+            tenet_imperator
+            tenet_light
+            tenet_neoplatonism
+            tenet_renovatio_imperii
+            tenet_sophrosynia
+            tenet_ceres
+            tenet_jupiter
+            tenet_mars
+            tenet_minerva
+            tenet_apollo
+            tenet_helios_sol_invictus
+            tenet_pantheon_syncretism
+            tenet_household_gods
+            tenet_ritual_celebrations
+            tenet_metempsychosis
+            tenet_polis
+            tenet_herakles_buddhist
+        }
+        known = {
+            tenet_religious_legal_pronouncements
+            tenet_theurgy
+            tenet_religious_monumental_buildings
+            tenet_unreformed_syncretism
+        }
+        prohibited = {
+            tenet_bacchanalia
+        }
+    }
+}

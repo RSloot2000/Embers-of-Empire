@@ -1,0 +1,34 @@
+﻿eoe_latin_as_liturgical_language_trigger = {
+	OR = {
+		faith = faith:roman_pagan_faith
+		this = rite:sol_invictus
+		AND = {
+			rite_has_pre_scripted_liturgical_language_trigger = no
+			head_of_rite.culture ?= {
+				OR = {
+					this = culture:roman
+					has_same_culture_language = culture:roman
+				}
+			}
+		}
+	}
+}
+
+eoe_greek_as_liturgical_language_trigger = {
+	OR = {
+		faith = faith:hellenic_pagan
+		this = rite:indo_hellenism
+        this = rite:julianism
+        this = rite:mystery_eleusis
+		this = rite:orphism
+		AND = {
+			rite_has_pre_scripted_liturgical_language_trigger = no
+			head_of_rite.culture ?= {
+				OR = {
+					this = culture:greek
+					has_same_culture_language = culture:greek
+				}
+			}
+		}
+	}
+}

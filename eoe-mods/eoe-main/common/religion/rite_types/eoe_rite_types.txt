@@ -1,0 +1,81 @@
+﻿old_roman_rite = {
+	name = old_roman_rite
+	desc = old_roman_rite_desc
+	faith = roman_pagan_faith
+
+	color = { 110 60 100 }
+	icon = romana
+
+    tenets = {
+		tenet_legalism
+		tenet_household_gods
+		tenet_ritual_celebrations
+    }
+    
+    doctrines = {
+        doctrine_concubines
+	    doctrine_gender_male_dominated
+	    doctrine_pluralism_pluralistic
+        doctrine_temporal_head
+		doctrine_theocracy_lay_clergy
+		doctrine_pilgrimage_local_rites
+		special_doctrine_is_hellenic_faith
+    }
+}
+
+julianism = {
+	name = julianism
+	desc = julianism_desc
+	faith = solar_faith
+
+	color = { 117 64 105 }
+	icon = solar_zenith
+
+	tenets = {
+		tenet_neoplatonism
+		tenet_helios_sol_invictus
+		tenet_theurgy
+	}
+	doctrines = {
+		doctrine_temporal_head
+		doctrine_theocracy_lay_clergy
+		doctrine_pluralism_pluralistic
+		doctrine_clerical_function_alms_and_pacification
+		doctrine_henotheist
+        special_doctrine_is_hellenic_faith
+	}
+
+	localization = {
+		HighGodName = neoplatonism_high_god_name
+		HighGodNamePossessive = neoplatonism_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_HE
+		HighGodHerselfHimself = CHARACTER_HIMSELF
+		HighGodHerHis = CHARACTER_HERHIS_HIS
+		HighGodNameAlternate = neoplatonism_high_god_name_alternate
+		HighGodNameAlternatePossessive = neoplatonism_high_god_name_alternate_possessive
+
+		CreatorName = neoplatonism_creator_god_name
+		CreatorNamePossessive = neoplatonism_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_HE
+		CreatorHerHis = CHARACTER_HERHIS_HIS
+		CreatorHerHim = CHARACTER_HERHIM_HIM
+	}
+}
+
+orphism = {
+	name = orphism
+	desc = orphism_desc
+	faith = mystery_cults
+
+	color = { 0.6 0.1 0.1 }
+	icon = orphism
+
+	tenets = {
+		tenet_sophrosynia
+		tenet_metempsychosis
+		tenet_theurgy
+	}
+	doctrines = {
+        special_doctrine_is_hellenic_faith
+	}
+}

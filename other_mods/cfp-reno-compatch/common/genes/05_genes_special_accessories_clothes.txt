@@ -90,14 +90,14 @@
 					1 = m_clothes_sec_dde_abbasid_war_nob_01_hi
 					1 = m_clothes_sec_dde_abbasid_war_nob_01_roy
 					1 = male_clothes_religious_orthodox_high_01
-					1 = male_clothes_religious_orthodox_head_01_common
+					1 = male_clothes_religious_orthodox_head_01
 					1 = male_clothes_religious_muslim_high_01
 					1 = male_clothes_religious_dde_muslim_head_01_common
 					1 = male_clothes_religious_catholic_devoted_01_dominican
 					1 = male_clothes_religious_catholic_devoted_02_franciscan
 					1 = male_clothes_religious_catholic_devoted_02_benedictine
 					1 = male_clothes_religious_catholic_high_01
-					1 = male_clothes_religious_dde_catholic_high_01_common
+					1 = male_clothes_religious_dde_catholic_high_01
 					1 = male_clothes_religious_catholic_high_01
 					1 = male_clothes_religious_catholic_head_01
 					1 = male_clothes_religious_northern_high_01
@@ -221,6 +221,16 @@
 					1 = m_clothes_sec_tgp_japanese_com_01
 					1 = m_clothes_rel_tgp_shinto_priest
 
+                     # ccp9
+
+					1 = m_clothes_ccp9_dal_nob_01
+					1 = m_clothes_ccp9_lia_nob_01   
+					1 = m_clothes_ccp9_min_nob_01 
+					1 = m_clothes_ccp9_tan_nob_01
+					1 = m_clothes_ccp9_lia_nob_01
+					1 = m_clothes_ccp9_min_nob_01
+					1 = m_clothes_ccp9_tan_nob_01				
+
 				}
 
 				female = {
@@ -315,6 +325,7 @@
 					1 = female_clothes_religious_northern_high_01
 					1 = female_clothes_religious_african_high_01_common
 					1 = female_clothes_religious_hindu_devoted_01
+					1 = female_clothes_religious_buddhist_devoted_01					
 					1 = female_clothes_religious_zoroastrian_high_01
 					1 = female_clothes_religious_steppe_high_01_common
 					1 = female_clothes_secular_fp1_common_01
@@ -432,6 +443,16 @@
 					1 = f_clothes_sec_tgp_japanese_war_nob_01
 					1 = f_clothes_rel_tgp_buddhist_devoted_01
 					1 = f_clothes_rel_tgp_taoist_priest_01
+
+					# ccp9 #---------------------------------------------------------------------------------------
+
+                    1 = f_clothes_ccp9_lia_nob_01   
+					1 = f_clothes_ccp9_uyg_nob_01
+					1 = f_clothes_ccp9_uyg_roy_01
+					1 = f_clothes_ccp9_tan_roy_01
+					1 = f_clothes_ccp9_tan_nob_01
+					1 = f_clothes_ccp9_min_nob_01
+					
 
 				}
 
@@ -1783,7 +1804,7 @@
 				}
 
 				female = {
-					1 = female_clothes_religious_catholic_devoted_01_common
+					1 = female_clothes_religious_orthodox_high_01
 				}
 
 				boy = male
@@ -1794,11 +1815,11 @@
 				index = 51
 
 				male = {
-					1 = male_clothes_religious_orthodox_head_01_common
+					1 = male_clothes_religious_orthodox_head_01
 				}
 
 				female = {
-					1 = female_clothes_religious_catholic_devoted_01_common
+					1 = female_clothes_religious_orthodox_head_01
 				}
 
 				boy = male
@@ -1858,13 +1879,15 @@
 
 				male = { # Duplicate weights to make seed different from catholic_high headgear gene
 					1 = male_clothes_religious_catholic_high_01
-					2 = male_clothes_religious_dde_catholic_high_01_common
+					2 = male_clothes_religious_dde_catholic_high_01
 					1 = male_clothes_religious_catholic_high_01
 
 				}
 
 				female = {
-					1 = female_clothes_religious_catholic_devoted_01_common
+					1 = female_clothes_religious_catholic_high_01
+					2 = female_clothes_religious_dde_catholic_high_01
+					1 = female_clothes_religious_catholic_high_01
 				}
 
 				boy = male
@@ -1877,7 +1900,7 @@
 					1 = male_clothes_religious_catholic_head_01
 				}
 				female = {
-					1 = female_clothes_religious_catholic_devoted_01_common
+					1 = female_clothes_religious_catholic_head_01
 
 				}
 				boy = male
@@ -1973,7 +1996,7 @@
 				}
 
 				female = {
-					1 = female_clothes_religious_hindu_devoted_01
+					1 = female_clothes_religious_buddhist_devoted_01
 				}
 
 				boy = male
@@ -5641,58 +5664,596 @@
 				male = {
 			       ##########################################################						
 					####khitan_commoner_clothes					
-					1 = m_clothes_sec_tgp_khitan_com_01
+					2 = m_clothes_sec_tgp_khitan_com_01
+					2 = m_clothes_sec_tgp_khitan_com_02
 					
 			       ##########################################################						
 					####khitan_low_nobility_clothes	
-					1 = m_clothes_sec_tgp_khitan_lo_01	
-
+					2 = m_clothes_sec_tgp_khitan_lo_01	
+					2 = m_clothes_sec_tgp_khitan_lo_02	
+					2 = m_clothes_sec_tgp_khitan_lo_03
+					2 = m_clothes_sec_tgp_khitan_lo_04
+					2 = m_clothes_sec_tgp_khitan_lo_04
+					
 			       ##########################################################						
 					####khitan_high_nobility_clothes	
-					1 = m_clothes_sec_tgp_khitan_hi_01	
-
+					2 = m_clothes_sec_tgp_khitan_hi_01	
+					2 = m_clothes_sec_tgp_khitan_hi_02	
+					2 = m_clothes_sec_tgp_khitan_hi_03
+					2 = m_clothes_sec_tgp_khitan_hi_04
+					2 = m_clothes_sec_tgp_khitan_hi_04
+					
 			       ##########################################################						
 					####khitan_royalty_clothes	
-					1 = m_clothes_sec_tgp_khitan_roy_01	
+					2 = m_clothes_sec_tgp_khitan_roy_01	
+					2 = m_clothes_sec_tgp_khitan_roy_03	
+					2 = m_clothes_sec_tgp_khitan_roy_04	
 					
 			       ##########################################################						
 					####khitan_imperial_clothes	
-					1 = m_clothes_sec_tgp_khitan_imp_01						
+					2 = m_clothes_sec_tgp_khitan_imp_01						
+					2 = m_clothes_sec_tgp_khitan_imp_04	
+					2 = m_clothes_sec_tgp_khitan_imp_04	
 					
 			       ##########################################################						
 					####khitan_war_nobility_clothes						
 					1 = m_clothes_sec_mpo_mongol_war_01
+
+			       ##########################################################						
+					####karluk_commoner_clothes					
+					2 = male_clothes_epe_karluk_nob_01_com
+					2 = male_clothes_epe_karluk_nob_02_com
+					2 = male_clothes_epe_karluk_nob_03_com
+					
+			       ##########################################################						
+					####karluk_low_nobility_clothes
+					2 = male_clothes_epe_karluk_nob_02_lo
+					2 = male_clothes_epe_karluk_nob_01_lo					
+					2 = male_clothes_epe_karluk_nob_03_lo
+					2 = male_clothes_epe_karluk_nob_04_lo	
+					2 = male_clothes_epe_fp3_karluk_nob_05_lo	
+					2 = male_clothes_epe_fp3_karluk_nob_06_lo						
+					
+			       ##########################################################						
+					####karluk_high_nobility_clothes	
+					2 = male_clothes_epe_karluk_nob_01_hi					
+					2 = male_clothes_epe_karluk_nob_02_hi					
+					2 = male_clothes_epe_karluk_nob_03_hi
+					2 = male_clothes_epe_karluk_nob_04_hi	
+					2 = male_clothes_epe_fp3_karluk_nob_05_hi	
+					2 = male_clothes_epe_fp3_karluk_nob_06_hi						
+					
+			       ##########################################################						
+					####karluk_royalty_clothes	
+					2 = male_clothes_epe_karluk_nob_04_roy	
+					2 = male_clothes_epe_karluk_nob_04_roy	
+					2 = male_clothes_epe_karluk_nob_05_roy	
 					
 				}
 				female = {
 			       ##########################################################						
 					####khitan_commoner_clothes					
-					1 = f_clothes_sec_mpo_mongol_com_01		
-
+					2 = f_clothes_sec_tgp_khitan_com_01
+					2 = f_clothes_sec_tgp_khitan_com_02
+					
 			       ##########################################################						
 					####khitan_low_nobility_clothes	
-					1 = f_clothes_sec_mpo_mongol_nob_01_lo	
+					2 = f_clothes_sec_tgp_khitan_lo_01	
+					2 = f_clothes_sec_tgp_khitan_lo_02	
+					2 = f_clothes_sec_tgp_khitan_lo_03
+					2 = f_clothes_sec_tgp_khitan_lo_04
+					2 = f_clothes_sec_tgp_khitan_lo_05
 					
 			       ##########################################################						
 					####khitan_high_nobility_clothes	
-					1 = f_clothes_sec_mpo_mongol_nob_01_hi	
-
+					2 = f_clothes_sec_tgp_khitan_hi_01	
+					2 = f_clothes_sec_tgp_khitan_hi_02	
+					2 = f_clothes_sec_tgp_khitan_hi_03
+					2 = f_clothes_sec_tgp_khitan_hi_04
+					2 = f_clothes_sec_tgp_khitan_hi_05
+					
 			       ##########################################################						
 					####khitan_royalty_clothes	
-					1 = f_clothes_sec_mpo_mongol_roy_01	
-
+					2 = f_clothes_sec_tgp_khitan_roy_01	
+					2 = f_clothes_sec_tgp_khitan_roy_02	
+					2 = f_clothes_sec_tgp_khitan_roy_05	
+	
+					
 			       ##########################################################						
 					####khitan_imperial_clothes	
-					1 = f_clothes_sec_mpo_mongol_imp_01	
-
+					2 = f_clothes_sec_tgp_khitan_roy_01						
+					2 = f_clothes_sec_tgp_khitan_roy_02	
+					2 = f_clothes_sec_tgp_khitan_roy_05	
+					
 			       ##########################################################						
 					####khitan_war_nobility_clothes						
-					1 = f_clothes_sec_mpo_mongol_war_01					
+					1 = f_clothes_sec_mpo_mongol_war_01
+
+			       ##########################################################						
+					####karluk_commoner_clothes					
+					2 = female_clothes_epe_karluk_nob_01_co
+					2 = female_clothes_epe_karluk_nob_02_co
+					2 = f_clothes_epe_karluk_nob_03_co
+					
+			       ##########################################################						
+					####karluk_low_nobility_clothes	
+					2 = female_clothes_epe_karluk_nob_01_lo		
+					2 = female_clothes_epe_karluk_nob_02_lo	
+					2 = f_clothes_epe_karluk_nob_03_lo		
+					2 = f_clothes_epe_mpo_karluk_nob_04_lo 						
+					2 = female_clothes_epe_fp3_karluk_nob_05_lo	
+					2 = female_clothes_epe_fp3_karluk_nob_06_lo					
+					
+			       ##########################################################						
+					####karluk_high_nobility_clothes
+					2 = female_clothes_epe_karluk_nob_01_hi		
+					2 = female_clothes_epe_karluk_nob_02_hi	
+					2 = f_clothes_epe_karluk_nob_03_hi	
+					2 = f_clothes_epe_mpo_karluk_nob_04_hi					
+					2 = female_clothes_epe_fp3_karluk_nob_05_hi	
+					2 = female_clothes_epe_fp3_karluk_nob_06_hi		
+					
+			       ##########################################################						
+					####karluk_royalty_clothes	
+					2 = f_clothes_epe_mpo_karluk_nob_04_roy	
+					2 = f_clothes_epe_mpo_karluk_nob_04_roy	
+					2 = f_clothes_epe_mpo_karluk_nob_05_roy						
 					
 				}
 				boy = male
 				girl = female				
 			}				
+
+			pam_benedictine_monks_01 = {
+				index = 152
+				male = {
+					1 = m_clothes_rel_pam_benedictine_monk_01_black_a
+					1 = m_clothes_rel_pam_benedictine_monk_01_black_b
+					1 = m_clothes_rel_pam_benedictine_monk_01_brown_a
+					1 = m_clothes_rel_pam_benedictine_monk_01_brown_b
+					1 = m_clothes_rel_pam_benedictine_monk_01_gray_a
+					1 = m_clothes_rel_pam_benedictine_monk_01_gray_b
+					1 = m_clothes_rel_pam_benedictine_monk_01_white_a
+					1 = m_clothes_rel_pam_benedictine_monk_01_white_b
+				}
+				female = {
+					1 = f_clothes_rel_pam_benedictine_monk_01_black_a
+					1 = f_clothes_rel_pam_benedictine_monk_01_black_b
+					1 = f_clothes_rel_pam_benedictine_monk_01_brown_a
+					1 = f_clothes_rel_pam_benedictine_monk_01_brown_b
+					1 = f_clothes_rel_pam_benedictine_monk_01_gray_a
+					1 = f_clothes_rel_pam_benedictine_monk_01_gray_b
+					1 = f_clothes_rel_pam_benedictine_monk_01_white_a
+					1 = f_clothes_rel_pam_benedictine_monk_01_white_b
+				}
+				boy = male
+				girl = female
+			}
+
+			pam_benedictine_monks_02 = {
+				index = 153
+				male = {
+					1 = m_clothes_rel_pam_benedictine_monk_02_black_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_black_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_black_white_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_black_white_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_brown_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_brown_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_brown_gray_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_brown_gray_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_gray_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_gray_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_white_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_white_b
+				}
+				female = {
+					1 = f_clothes_rel_pam_benedictine_monk_02_black_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_black_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_black_white_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_black_white_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_brown_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_brown_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_brown_gray_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_brown_gray_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_gray_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_gray_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_white_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_white_b
+				}
+				boy = male
+				girl = female
+			}	
+
+			pam_camaldolese_monks_01 = {
+				index = 154
+				male = {
+					1 = m_clothes_rel_pam_camaldolese_monk_01_white_a
+					1 = m_clothes_rel_pam_camaldolese_monk_01_white_b
+				}
+				female = {
+					1 = f_clothes_rel_pam_camaldolese_monk_01_white_a
+					1 = f_clothes_rel_pam_camaldolese_monk_01_white_b
+				}
+				boy = male
+				girl = female
+			}
+
+			religious_catholic_bishop_clothes = {
+				index = 155
+
+				male = {
+					1 = male_clothes_religious_catholic_high_01
+				}
+
+				female = {
+					1 = female_clothes_religious_catholic_high_01
+				}
+
+				boy = male
+				girl = female
+			}
+
+			religious_catholic_archbishop_clothes = {
+				index = 156
+
+				male = {
+					1 = male_clothes_religious_catholic_high_01
+					3 = male_clothes_religious_dde_catholic_high_01
+				}
+
+				female = {
+					1 = female_clothes_religious_catholic_high_01
+					3 = female_clothes_religious_dde_catholic_high_01
+				}
+
+				boy = male
+				girl = female
+			}
+
+			religious_catholic_prince_bishop_clothes = {
+				index = 157
+
+				male = {
+					3 = male_clothes_religious_catholic_high_01
+					1 = male_clothes_religious_dde_catholic_high_01
+				}
+
+				female = {
+					3 = female_clothes_religious_catholic_high_01
+					1 = female_clothes_religious_dde_catholic_high_01
+				}
+
+				boy = male
+				girl = female
+			}
+
+			religious_catholic_cardinal_clothes = {
+				index = 158
+
+				male = {
+					1 = m_clothes_rel_pam_cardinal
+				}
+
+				female = {
+					1 = f_clothes_rel_pam_cardinal
+				}
+
+				boy = male
+				girl = female
+			}			
+
+			pam_benedictine_monks_black = {
+				index = 159
+				male = {
+					1 = m_clothes_rel_pam_benedictine_monk_01_black_a
+					1 = m_clothes_rel_pam_benedictine_monk_01_black_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_black_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_black_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_black_white_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_black_white_b
+				}
+				female = {
+					1 = f_clothes_rel_pam_benedictine_monk_01_black_a
+					1 = f_clothes_rel_pam_benedictine_monk_01_black_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_black_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_black_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_black_white_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_black_white_b
+				}
+				boy = male
+				girl = female
+			}
+
+			pam_benedictine_monks_white = {
+				index = 160
+				male = {
+					1 = m_clothes_rel_pam_benedictine_monk_01_white_a
+					1 = m_clothes_rel_pam_benedictine_monk_01_white_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_white_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_white_b
+				}
+				female = {
+					1 = f_clothes_rel_pam_benedictine_monk_01_white_a
+					1 = f_clothes_rel_pam_benedictine_monk_01_white_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_white_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_white_b
+				}
+				boy = male
+				girl = female
+			}
+
+			pam_benedictine_monks_gray = {
+				index = 161
+				male = {
+					1 = m_clothes_rel_pam_benedictine_monk_01_gray_a
+					1 = m_clothes_rel_pam_benedictine_monk_01_gray_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_gray_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_gray_b
+				}
+				female = {
+					1 = f_clothes_rel_pam_benedictine_monk_01_gray_a
+					1 = f_clothes_rel_pam_benedictine_monk_01_gray_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_gray_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_gray_b
+				}
+				boy = male
+				girl = female
+			}
+
+			pam_benedictine_monks_brown = {
+				index = 162
+				male = {
+					1 = m_clothes_rel_pam_benedictine_monk_01_brown_a
+					1 = m_clothes_rel_pam_benedictine_monk_01_brown_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_brown_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_brown_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_brown_gray_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_brown_gray_b
+				}
+				female = {
+					1 = f_clothes_rel_pam_benedictine_monk_01_brown_a
+					1 = f_clothes_rel_pam_benedictine_monk_01_brown_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_brown_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_brown_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_brown_gray_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_brown_gray_b
+				}
+				boy = male
+				girl = female
+			}
+
+			pam_devoted_mixed_clothes = {
+				index = 163
+				male = {
+					1 = m_clothes_rel_pam_benedictine_monk_01_black_a
+					1 = m_clothes_rel_pam_benedictine_monk_01_black_b
+					1 = m_clothes_rel_pam_benedictine_monk_01_brown_a
+					1 = m_clothes_rel_pam_benedictine_monk_01_brown_b
+					1 = m_clothes_rel_pam_benedictine_monk_01_gray_a
+					1 = m_clothes_rel_pam_benedictine_monk_01_gray_b
+					1 = m_clothes_rel_pam_benedictine_monk_01_white_a
+					1 = m_clothes_rel_pam_benedictine_monk_01_white_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_black_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_black_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_black_white_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_black_white_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_brown_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_brown_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_brown_gray_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_brown_gray_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_gray_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_gray_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_white_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_white_b
+					1 = m_clothes_rel_pam_camaldolese_monk_01_white_a
+					1 = m_clothes_rel_pam_camaldolese_monk_01_white_b
+					1 = male_clothes_religious_catholic_devoted_01_dominican
+					1 = male_clothes_religious_catholic_devoted_02_franciscan
+					1 = male_clothes_religious_catholic_devoted_02_benedictine
+				}
+				female = {
+					1 = f_clothes_rel_pam_benedictine_monk_01_black_a
+					1 = f_clothes_rel_pam_benedictine_monk_01_black_b
+					1 = f_clothes_rel_pam_benedictine_monk_01_brown_a
+					1 = f_clothes_rel_pam_benedictine_monk_01_brown_b
+					1 = f_clothes_rel_pam_benedictine_monk_01_gray_a
+					1 = f_clothes_rel_pam_benedictine_monk_01_gray_b
+					1 = f_clothes_rel_pam_benedictine_monk_01_white_a
+					1 = f_clothes_rel_pam_benedictine_monk_01_white_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_black_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_black_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_black_white_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_black_white_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_brown_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_brown_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_brown_gray_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_brown_gray_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_gray_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_gray_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_white_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_white_b
+					1 = f_clothes_rel_pam_camaldolese_monk_01_white_a
+					1 = f_clothes_rel_pam_camaldolese_monk_01_white_b
+					1 = female_clothes_religious_catholic_devoted_01_dominican
+					1 = female_clothes_religious_catholic_devoted_02_franciscan
+					1 = female_clothes_religious_catholic_devoted_02_benedictine
+				}
+				boy = male
+				girl = female
+			}
+
+			religious_eastern_devoted_clothes = { # No Dominican robe: its black-and-white look is distinctly Latin
+				index = 164
+				male = {
+					1 = male_clothes_religious_catholic_devoted_02_franciscan
+					1 = male_clothes_religious_catholic_devoted_02_benedictine
+				}
+				female = {
+					1 = female_clothes_religious_catholic_devoted_02_franciscan
+					1 = female_clothes_religious_catholic_devoted_02_benedictine
+				}
+				boy = male
+				girl = female
+			}
+
+			pam_nestorian_monks = {
+				index = 165
+				male = {
+					1 = m_clothes_rel_pam_benedictine_monk_01_gray_a
+					1 = m_clothes_rel_pam_benedictine_monk_01_gray_b
+					1 = m_clothes_rel_pam_benedictine_monk_01_white_a
+					1 = m_clothes_rel_pam_benedictine_monk_01_white_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_gray_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_gray_b
+					1 = m_clothes_rel_pam_benedictine_monk_02_white_a
+					1 = m_clothes_rel_pam_benedictine_monk_02_white_b
+				}
+				female = {
+					1 = f_clothes_rel_pam_benedictine_monk_01_gray_a
+					1 = f_clothes_rel_pam_benedictine_monk_01_gray_b
+					1 = f_clothes_rel_pam_benedictine_monk_01_white_a
+					1 = f_clothes_rel_pam_benedictine_monk_01_white_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_gray_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_gray_b
+					1 = f_clothes_rel_pam_benedictine_monk_02_white_a
+					1 = f_clothes_rel_pam_benedictine_monk_02_white_b
+				}
+				boy = male
+				girl = female
+			}
+
+			pam_catholic_bishop = { # Customization only; the in-game pools are the three below
+				index = 166
+				male = {
+					1 = m_clothes_rel_pam_catholic_hi_01
+				}
+				female = {
+					1 = f_clothes_rel_pam_catholic_hi_01
+				}
+				boy = male
+				girl = female
+			}
+
+			pam_catholic_clergy_clothes = {
+				index = 167
+				male = {
+					1 = male_clothes_religious_catholic_high_01
+					1 = m_clothes_rel_pam_catholic_hi_01
+				}
+				female = {
+					1 = female_clothes_religious_catholic_high_01
+					1 = f_clothes_rel_pam_catholic_hi_01
+				}
+				boy = male
+				girl = female
+			}
+
+			pam_catholic_archbishop_clothes = {
+				index = 168
+				male = {
+					1 = male_clothes_religious_catholic_high_01
+					3 = male_clothes_religious_dde_catholic_high_01
+					1 = m_clothes_rel_pam_catholic_hi_01
+				}
+				female = {
+					1 = female_clothes_religious_catholic_high_01
+					3 = female_clothes_religious_dde_catholic_high_01
+					1 = f_clothes_rel_pam_catholic_hi_01
+				}
+				boy = male
+				girl = female
+			}
+
+			pam_catholic_prince_bishop_clothes = {
+				index = 169
+				male = {
+					3 = male_clothes_religious_catholic_high_01
+					1 = male_clothes_religious_dde_catholic_high_01
+					3 = m_clothes_rel_pam_catholic_hi_01
+				}
+				female = {
+					3 = female_clothes_religious_catholic_high_01
+					1 = female_clothes_religious_dde_catholic_high_01
+					3 = f_clothes_rel_pam_catholic_hi_01
+				}
+				boy = male
+				girl = female
+			}			
+
+			sahelian_clothes = {
+				index = 200
+
+				male = {
+			       ##########################################################						
+					####sahelian_commoner_clothes	
+					2 = m_clothes_sec_epe_east_african_com_01					
+					2 = m_clothes_epe_sahelian_01_com
+					2 = male_clothes_epe_sahelian_02_common
+					2 = male_clothes_epe_sahelian_03_common
+					2 = m_clothes_epe_sahelian_04_com
+					2 = male_clothes_epe_sahelian_05_common
+					2 = male_clothes_epe_sahelian_06_commoner
+					
+			       ##########################################################						
+					####sahelian_low_nobility_clothes	
+					2 = m_clothes_epe_sahelian_01_lo	
+					2 = male_clothes_epe_sahelian_02_low	
+					2 = male_clothes_epe_sahelian_03_low
+					2 = m_clothes_epe_sahelian_04_lo
+					2 = male_clothes_epe_sahelian_05_low
+					2 = male_clothes_epe_sahelian_06_low
+					
+			       ##########################################################						
+					####sahelian_high_nobility_clothes	
+					2 = m_clothes_epe_sahelian_01_hi	
+					2 = male_clothes_epe_sahelian_02_high	
+					2 = male_clothes_epe_sahelian_03_high
+					2 = m_clothes_epe_sahelian_04_hi
+					2 = male_clothes_epe_sahelian_05_high
+					2 = male_clothes_epe_sahelian_06_high
+					
+			       ##########################################################						
+					####sahelian_war_nobility_clothes					
+					
+					
+				}
+				female = {
+			       ##########################################################						
+					####sahelian_commoner_clothes	
+					77 = f_clothes_epe_east_african_com_01					
+					2 = female_clothes_epe_sahelian_01_common
+					2 = female_clothes_epe_sahelian_02_common
+					2 = female_clothes_epe_sahelian_03_common
+					2 = female_clothes_epe_sahelian_04_common
+					2 = female_clothes_epe_sahelian_05_common
+					2 = female_clothes_epe_sahelian_05_common
+					
+			       ##########################################################						
+					####sahelian_low_nobility_clothes	
+					2 = female_clothes_epe_sahelian_01_low	
+					2 = female_clothes_epe_sahelian_02_low	
+					2 = female_clothes_epe_sahelian_03_low
+					2 = female_clothes_epe_sahelian_04_low
+					2 = female_clothes_epe_sahelian_05_low
+					2 = female_clothes_epe_sahelian_05_low
+					
+			       ##########################################################						
+					####sahelian_high_nobility_clothes	
+					2 = female_clothes_epe_sahelian_01_high	
+					2 = female_clothes_epe_sahelian_02_high	
+					2 = female_clothes_epe_sahelian_03_high
+					2 = female_clothes_epe_sahelian_04_high
+					2 = female_clothes_epe_sahelian_05_high
+					2 = female_clothes_epe_sahelian_05_high
+					
+			       ##########################################################						
+					####sahelian_war_nobility_clothes	
+						
+					
+				}
+				boy = male
+				girl = female				
+			}
 
 			epe_scripted_character_clothes = {
 				index = 224
@@ -5793,14 +6354,14 @@
 					1 = male_clothes_secular_sub_saharan_nobility_02_high
 					1 = m_clothes_sec_mena_war_nob_01_lo
 					1 = male_clothes_religious_orthodox_high_01
-					1 = male_clothes_religious_orthodox_head_01_common
+					1 = male_clothes_religious_orthodox_head_01
 					1 = male_clothes_religious_muslim_high_01
 					1 = male_clothes_religious_dde_muslim_head_01_common
 					1 = male_clothes_religious_catholic_devoted_01_dominican
 					1 = male_clothes_religious_catholic_devoted_02_franciscan
 					1 = male_clothes_religious_catholic_devoted_02_benedictine
 					1 = male_clothes_religious_catholic_high_01
-					1 = male_clothes_religious_dde_catholic_high_01_common
+					1 = male_clothes_religious_dde_catholic_high_01
 					1 = male_clothes_religious_catholic_high_01
 					1 = male_clothes_religious_catholic_head_01
 					1 = male_clothes_religious_northern_high_01
@@ -5902,15 +6463,12 @@
 
 			cfp_bedchamber = {
 				index = 244
-
 				male = {
 					1 = cfp_male_clothes_western_bedchamber_01_common
 				}
-
 				female = {
 					1 = cfp_female_clothes_western_bedchamber_01_common
 				}
-
 				boy = male
 				girl = female
 			}
@@ -5958,7 +6516,6 @@
 				male = {
 					1 = male_clothes_secular_africa_east_cfp_war_mail_01
 				}
-
 				female = {
 					1 = female_clothes_secular_africa_east_cfp_war_mail_01
 				}
@@ -5971,7 +6528,6 @@
 				male = {
 					1 = male_clothes_secular_western_nudity_01
 				}
-
 				female = {
 					1 = female_clothes_secular_java_cfp_common_01
 				}
@@ -5997,7 +6553,6 @@
 				male = {	
 					1 = male_clothes_secular_java_cfp_royalty_01
 				}
-
 				female = {
 					1 = female_clothes_secular_java_cfp_royalty_01
 				}

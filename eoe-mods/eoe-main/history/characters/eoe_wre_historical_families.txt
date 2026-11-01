@@ -2,7 +2,7 @@
 	name = "EoE_Placidia"
 	female = yes
 	dynasty = 1022192
-	religion = "catholic"
+	rite = "roman_rite"
 	culture = "roman"
 	father = 145229
 	mother = 9800034
@@ -16,7 +16,7 @@
 	name = "EoE_Anicia_Juliana"
 	female = yes
 	dynasty = eoe_wre_anicii
-	religion = "orthodox"
+	rite = "greek_rite"
 	culture = "roman"
 	father = 9800007
 	mother = 9800020
@@ -28,7 +28,7 @@
 9800022 = {
 	name = "EoE_Procopius"
 	dynasty = eoe_wre_procopii
-	religion = "orthodox"
+	rite = "greek_rite"
 	culture = "roman"
 	disallow_random_traits = yes
 	380.1.1 = { birth = "380.1.1" }
@@ -39,7 +39,7 @@
 	name = "EoE_Marcia_Euphemia"
 	female = yes
 	dynasty = 1022190
-	religion = "orthodox"
+	rite = "greek_rite"
 	culture = "roman"
 	father = 70518
 	disallow_random_traits = yes
@@ -52,7 +52,7 @@
 	name = "EoE_Alypia"
 	female = yes
 	dynasty = eoe_wre_procopii
-	religion = "orthodox"
+	rite = "greek_rite"
 	culture = "roman"
 	father = 9800006
 	mother = 9800023
@@ -64,7 +64,7 @@
 9800025 = {
 	name = "EoE_Marcianus"
 	dynasty = eoe_wre_procopii
-	religion = "orthodox"
+	rite = "greek_rite"
 	culture = "roman"
 	father = 9800006
 	mother = 9800023
@@ -76,7 +76,7 @@
 9800026 = {
 	name = "EoE_Anthemiolus"
 	dynasty = eoe_wre_procopii
-	religion = "orthodox"
+	rite = "greek_rite"
 	culture = "roman"
 	father = 9800006
 	mother = 9800023
@@ -88,7 +88,7 @@
 9800027 = {
 	name = "EoE_Romulus_Anthemius"
 	dynasty = eoe_wre_procopii
-	religion = "orthodox"
+	rite = "greek_rite"
 	culture = "roman"
 	father = 9800006
 	mother = 9800023
@@ -100,7 +100,7 @@
 9800028 = {
 	name = "EoE_Agricola"
 	dynasty = eoe_wre_avitus
-	religion = "catholic"
+	rite = "roman_rite"
 	culture = "roman"
 	father = 9800003
 	disallow_random_traits = yes
@@ -111,7 +111,7 @@
 9800029 = {
 	name = "EoE_Ecdicius"
 	dynasty = eoe_wre_avitus
-	religion = "catholic"
+	rite = "roman_rite"
 	culture = "roman"
 	trait = education_martial_3
 	father = 9800003
@@ -124,7 +124,7 @@
 	name = "EoE_Papianilla"
 	female = yes
 	dynasty = eoe_wre_avitus
-	religion = "catholic"
+	rite = "roman_rite"
 	culture = "roman"
 	father = 9800003
 	disallow_random_traits = yes
@@ -136,7 +136,7 @@
 9800031 = {
 	name = "EoE_Sidonius_Apollinaris"
 	dynasty = eoe_wre_sidonius
-	religion = "catholic"
+	rite = "roman_rite"
 	culture = "roman"
 	trait = scholar
 	disallow_random_traits = yes
@@ -147,7 +147,7 @@
 9800032 = {
 	name = "EoE_Nepotianus"
 	dynasty = eoe_wre_nepos
-	religion = "catholic"
+	rite = "roman_rite"
 	culture = "roman"
 	disallow_random_traits = yes
 	395.1.1 = { birth = "395.1.1" }
@@ -158,7 +158,7 @@
 	name = "EoE_Licinia_Eudoxia"
 	female = yes
 	dynasty = 1022191
-	religion = "orthodox"
+	rite = "greek_rite"
 	culture = "roman"
 	father = 70533
 	disallow_random_traits = yes
@@ -171,7 +171,7 @@
 	name = "EoE_Eudocia"
 	female = yes
 	dynasty = 1022192
-	religion = "catholic"
+	rite = "roman_rite"
 	culture = "roman"
 	father = 145229
 	mother = 9800034

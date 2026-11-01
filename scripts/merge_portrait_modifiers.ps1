@@ -17,62 +17,83 @@ function Read-Text([string]$path) {
 
 function Parse-PortraitFile([string]$text) {
     $lines = $text -split "`n"
-    $result = @{
-        TopKey = $null
-        Usage = $null
-        InterfacePosition = $null
-        Blocks = [ordered]@{}   # template name -> block text
-        BlockOrder = [System.Collections.Generic.List[string]]::new()
-    }
+    $sections = [System.Collections.Generic.List[object]]::new()
 
     $i = 0
     while ($i -lt $lines.Count) {
-        $line = $lines[$i]
-        $trimmed = $line.Trim()
+        $trimmed = $lines[$i].Trim()
 
-        # Top-level key
-        if ($result.TopKey -eq $null -and $trimmed -match '^([A-Za-z_][\w]*)\s*=\s*\{') {
-            $result.TopKey = ($trimmed -split '=')[0].Trim()
+        # Top-level key: `name = { ... }`
+        if ($trimmed -match '^([A-Za-z_][\w]*)\s*=\s*\{') {
+            $keyName = $Matches[1]
             $i++
-            continue
-        }
+            $metadata = [System.Collections.Generic.List[string]]::new()
+            $blocks = [ordered]@{}          # subkey name -> block text
+            $blockOrder = [System.Collections.Generic.List[string]]::new()
 
-        # usage / interface_position (only before first add_accessory_modifiers)
-        if ($result.Blocks.Count -eq 0) {
-            if ($trimmed -match '^usage\s*=\s*(\w+)') {
-                $result.Usage = $Matches[1]
-                $i++
-                continue
-            }
-            if ($trimmed -match '^interface_position\s*=\s*(\d+)') {
-                $result.InterfacePosition = $Matches[1]
-                $i++
-                continue
-            }
-        }
+            while ($i -lt $lines.Count) {
+                $trimmed = $lines[$i].Trim()
 
-        # add_accessory_modifiers block
-        if ($trimmed -match '^add_accessory_modifiers\s*=\s*\{') {
-            $depth = 1
-            $start = $i
-            $i++
-            while ($i -lt $lines.Count -and $depth -gt 0) {
-                $depth += ([regex]::Matches($lines[$i], '\{')).Count - ([regex]::Matches($lines[$i], '\}')).Count
+                # Top-level closing brace
+                if ($trimmed -match '^\}\s*$') {
+                    $i++
+                    break
+                }
+
+                # Nested block: `subkey = { ... }` (covers add_accessory_modifiers AND dna_modifiers files)
+                if ($trimmed -match '^([A-Za-z_][\w]*)\s*=\s*\{') {
+                    $subKey = $Matches[1]
+                    $depth = 1
+                    $start = $i
+                    $i++
+                    while ($i -lt $lines.Count -and $depth -gt 0) {
+                        $depth += ([regex]::Matches($lines[$i], '\{')).Count - ([regex]::Matches($lines[$i], '\}')).Count
+                        $i++
+                    }
+                    $subLines = $lines[$start..($i - 1)]
+
+                    # Key add_accessory_modifiers blocks by their template name (matching original behavior);
+                    # key other nested blocks (e.g. headgear_base subkeys) by their subKey name.
+                    if ($subKey -eq 'add_accessory_modifiers') {
+                        $tplLine = $subLines | Where-Object { $_ -match '^\s*template\s*=\s*([A-Za-z_][\w]*)' } | Select-Object -First 1
+                        if ($tplLine) {
+                            $blockKey = ($tplLine.Trim() -split '=')[1].Trim()
+                        } else {
+                            $blockKey = $subKey
+                        }
+                    } else {
+                        $blockKey = $subKey
+                    }
+                    $blocks[$blockKey] = ($subLines -join "`n")
+                    if (-not $blockOrder.Contains($blockKey)) {
+                        $blockOrder.Add($blockKey)
+                    }
+                    continue
+                }
+
+                # Metadata: `key = scalarvalue` (usage, priority, selection_behavior, ...)
+                if ($trimmed -match '^([A-Za-z_][\w]*)\s*=\s*(.+)$') {
+                    $metadata.Add($trimmed.TrimEnd())
+                    $i++
+                    continue
+                }
+
+                # comments / blank lines
                 $i++
             }
-            $blockLines = $lines[$start..($i - 1)]
-            $tplLine = $blockLines | Where-Object { $_ -match '^\s*template\s*=\s*([A-Za-z_][\w]*)' } | Select-Object -First 1
-            if ($tplLine) {
-                $tplName = ($tplLine.Trim() -split '=')[1].Trim()
-                $result.Blocks[$tplName] = ($blockLines -join "`n")
-                $result.BlockOrder.Add($tplName)
-            }
+
+            $sections.Add([pscustomobject]@{
+                Key = $keyName
+                Metadata = $metadata
+                Blocks = $blocks
+                BlockOrder = $blockOrder
+            })
             continue
         }
 
         $i++
     }
-    return $result
+    return $sections
 }
 
 # --- Main ---
@@ -81,15 +102,19 @@ $textB = Read-Text $B
 $parseA = Parse-PortraitFile $textA
 $parseB = Parse-PortraitFile $textB
 
-$shared = @($parseA.Blocks.Keys | Where-Object { $parseB.Blocks.Contains($_) })
-$onlyA  = @($parseA.Blocks.Keys | Where-Object { -not $parseB.Blocks.Contains($_) })
-$onlyB  = @($parseB.Blocks.Keys | Where-Object { -not $parseA.Blocks.Contains($_) })
+$aKeys = @()
+foreach ($s in $parseA) { foreach ($n in $s.BlockOrder) { $aKeys += "$($s.Key)/$n" } }
+$bKeys = @()
+foreach ($s in $parseB) { foreach ($n in $s.BlockOrder) { $bKeys += "$($s.Key)/$n" } }
+$shared = @($aKeys | Where-Object { $bKeys -contains $_ })
+$onlyA  = @($aKeys | Where-Object { -not ($bKeys -contains $_) })
+$onlyB  = @($bKeys | Where-Object { -not ($aKeys -contains $_) })
 
 Write-Host "=== Portrait Modifier Analysis ==="
 Write-Host "  File A: $A"
 Write-Host "  File B: $B"
-Write-Host "  Top key: $($parseA.TopKey)"
-Write-Host "  Templates: A=$($parseA.Blocks.Count)  B=$($parseB.Blocks.Count)  shared=$($shared.Count)  A-only=$($onlyA.Count)  B-only=$($onlyB.Count)"
+Write-Host "  Sections: A=$($parseA.Count)  B=$($parseB.Count)"
+Write-Host "  Templates: A=$($aKeys.Count)  B=$($bKeys.Count)  shared=$($shared.Count)  A-only=$($onlyA.Count)  B-only=$($onlyB.Count)"
 
 if ($AnalyzeOnly) { return }
 
@@ -101,36 +126,69 @@ if (-not $Out) {
 $sb = [System.Text.StringBuilder]::new()
 $indent = "	"  # tab
 
-# Top-level header
-[void]$sb.AppendLine("$($parseA.TopKey) = {")
-if ($parseA.Usage) { [void]$sb.AppendLine("$indent usage = $($parseA.Usage)") }
-if ($parseA.InterfacePosition) { [void]$sb.AppendLine("$indent interface_position = $($parseA.InterfacePosition)") }
-[void]$sb.AppendLine()
+# Merge each top-level section present in A (base); B (Reno) wins for shared subkeys
+foreach ($sectionA in $parseA) {
+    $sectionB = @($parseB | Where-Object { $_.Key -eq $sectionA.Key }) | Select-Object -First 1
 
-# A's blocks in order; B (Reno) wins for shared templates
-foreach ($name in $parseA.BlockOrder) {
-    if ($parseB.Blocks.Contains($name)) {
-        [void]$sb.AppendLine($parseB.Blocks[$name])
-    } else {
-        [void]$sb.AppendLine($parseA.Blocks[$name])
+    # Header
+    [void]$sb.AppendLine("$($sectionA.Key) = {")
+
+    # Metadata: A's first, then B's unique metadata
+    foreach ($meta in $sectionA.Metadata) {
+        [void]$sb.AppendLine("$indent$meta")
     }
+    if ($sectionB) {
+        foreach ($meta in $sectionB.Metadata) {
+            if (-not ($sectionA.Metadata -contains $meta.Trim())) {
+                [void]$sb.AppendLine("$indent$meta")
+            }
+        }
+    }
+    [void]$sb.AppendLine()
+
+    # Blocks: A's (B wins for shared), then B-only
+    foreach ($name in $sectionA.BlockOrder) {
+        if ($sectionB -and $sectionB.Blocks.Contains($name)) {
+            [void]$sb.AppendLine($sectionB.Blocks[$name])
+        } else {
+            [void]$sb.AppendLine($sectionA.Blocks[$name])
+        }
+        [void]$sb.AppendLine()
+    }
+    if ($sectionB) {
+        foreach ($name in $sectionB.BlockOrder) {
+            if (-not $sectionA.Blocks.Contains($name)) {
+                [void]$sb.AppendLine($sectionB.Blocks[$name])
+                [void]$sb.AppendLine()
+            }
+        }
+    }
+
+    # Close section
+    [void]$sb.AppendLine("}")
     [void]$sb.AppendLine()
 }
 
-# B-only blocks appended
-foreach ($name in $parseB.BlockOrder) {
-    if (-not $parseA.Blocks.Contains($name)) {
-        [void]$sb.AppendLine($parseB.Blocks[$name])
+# Sections only in B (e.g. Reno's custom_headgear_2 second slot)
+foreach ($sectionB in $parseB) {
+    if (-not @($parseA | Where-Object { $_.Key -eq $sectionB.Key })) {
+        [void]$sb.AppendLine("$($sectionB.Key) = {")
+        foreach ($meta in $sectionB.Metadata) {
+            [void]$sb.AppendLine("$indent$meta")
+        }
+        [void]$sb.AppendLine()
+        foreach ($name in $sectionB.BlockOrder) {
+            [void]$sb.AppendLine($sectionB.Blocks[$name])
+            [void]$sb.AppendLine()
+        }
+        [void]$sb.AppendLine("}")
         [void]$sb.AppendLine()
     }
 }
-
-# Close top-level
-[void]$sb.AppendLine("}")
 
 # Tidy: collapse 3+ newlines to 2
 $output = $sb.ToString() -replace "(\n){3,}", "`n`n"
 
 [System.IO.File]::WriteAllText($Out, $output)
 Write-Host "Wrote merged file: $Out"
-Write-Host "  total templates: $($parseA.Blocks.Count + $onlyB.Count)  (A=$($parseA.Blocks.Count), B-only appended=$($onlyB.Count))"
+Write-Host "  total templates: $($aKeys.Count + $onlyB.Count)  (A=$($aKeys.Count), B-only appended=$($onlyB.Count))"

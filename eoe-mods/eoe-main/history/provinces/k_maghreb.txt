@@ -3,11 +3,11 @@
 ###c_marrakesh
 4718 = {	#MARRAKESH
 	culture = baranis
-	religion = ashari
+	rite = maliki
 	holding = castle_holding
 
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4713 = {	#AITIYAT
@@ -26,11 +26,11 @@
 ###c_tadla
 4709 = {	#TADLA
 	culture = baranis
-	religion = ashari
+	rite = maliki
 	holding = castle_holding
 
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4710 = {	#DAI
@@ -60,11 +60,11 @@
 ###c_fazaz
 4706 = {	#MRIRA
 	culture = baranis
-	religion = ashari
+	rite = maliki
 	holding = castle_holding
 
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4746 = {	#EL_BOROUJ
@@ -77,13 +77,13 @@
 ###c_tamasna
 4703 = {	#ANFA
 	culture = baranis
-	religion = najdat
+	rite = najdat
 	holding = castle_holding
 	1070.1.1 = {
-		religion = ashari
+		rite = maliki
 	}
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4702 = {	#FADALA		#modern Mohammedia
@@ -99,7 +99,7 @@
 ###c_asfi
 4720 = {	# 4720 - ASFI
 	culture = baranis
-	religion = najdat
+	rite = najdat
 	holding = castle_holding
 	1066.1.1 = {
 		buildings = {
@@ -109,10 +109,10 @@
 		}
 	}
 	1070.1.1 = {
-		religion = ashari
+		rite = maliki
 	}
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4721 = {	#AGHUZ
@@ -125,10 +125,10 @@
 ###tinmallal
 4716 = {	#TINMALLAL
 	culture = baranis
-	religion = ashari
+	rite = maliki
 	holding = castle_holding
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4715 = {	#TASGIMUT
@@ -142,13 +142,13 @@
 ###c_sous
 4724 = {	#TARUDANT
 	culture = baranis
-	religion = ashari
+	rite = maliki
 	holding = tribal_holding
 	1000.1.1 = {
 		holding = castle_holding
 	}
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4725 = {	#IGILLIZ
@@ -162,13 +162,13 @@
 4723 = {	#AGADIR
 	culture = baranis
 	#culture = masmuda
-	religion = ashari
+	rite = maliki
 	holding = tribal_holding
 	1000.1.1 = {
 		holding = castle_holding
 	}
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4726 = {	#MASSA
@@ -179,11 +179,11 @@
 4727 = {	#IFNI
 	culture = butr
 	#culture = tagelmust
-	religion = ashari
+	rite = maliki
 	holding = tribal_holding
 
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4728 = {	#NUL_LAMTA
@@ -205,11 +205,11 @@
 4735 = {	#TAZAGOURT
 	culture = butr
 	#culture = tagelmust
-	religion = ashari
+	rite = maliki
 	holding = tribal_holding
 
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4740 = {	#AL-TALHA
@@ -229,10 +229,10 @@
 ###c_sijilmasa
 4737 = {	#SIJILMASA
 	culture = butr
-	religion = sufri
+	rite = sufri
 	holding = castle_holding
 	1055.1.1 = {
-		religion = ashari
+		rite = maliki
 	}
 	1066.1.1 = {
 		buildings = {
@@ -241,7 +241,7 @@
 		}
 	}
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4738 = {	#TAFILALT
@@ -254,13 +254,13 @@
 ###c_tudgha
 4736 = {	#TUDGHA
 	culture = butr
-	religion = ashari
+	rite = maliki
 	holding = tribal_holding
 	1000.1.1 = {
 		holding = castle_holding
 	}
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4733 = {	#TASAGDAH
@@ -272,13 +272,13 @@
 ###c_ziz
 4739 = {	# 4739 - ZIZ
 	culture = butr
-	religion = sufri
+	rite = sufri
 	holding = castle_holding
 	1055.1.1 = {
-		religion = ashari
+		rite = maliki
 	}
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4742 = {	#GHAZWAN
@@ -289,7 +289,7 @@
 ###c_fes
 4694 = {	#FES
 	culture = baranis
-	religion = ashari
+	rite = maliki
 	holding = castle_holding
 	867.1.1 = {
 		buildings = {
@@ -306,7 +306,7 @@
 		}
 	}
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4688 = {	#WARGHA
@@ -325,22 +325,22 @@
 ###c_muluya
 4745 = {	#MISSOUR
 	culture = butr
-	religion = ashari
+	rite = maliki
 	holding = castle_holding
 
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 
 ###c_taza
 4677 = {	#TAZA
 	culture = baranis
-	religion = ashari
+	rite = maliki
 	holding = castle_holding
 
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4748 = {	#NADOR
@@ -350,11 +350,11 @@
 ###c_meknes
 4699 = {	#MEKNES
 	culture = baranis
-	religion = ashari
+	rite = maliki
 	holding = castle_holding
 
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4693 = {	#BAHT
@@ -370,11 +370,11 @@
 ###c_gharb
 4700 = {	#SALA
 	culture = baranis
-	religion = muwalladi
+	rite = maliki
 	holding = castle_holding
 
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4687 = {	#AL-BASRA
@@ -397,7 +397,7 @@
 ###c_tangiers
 4683 = {	#TANGIERS
 	culture = baranis
-	religion = muwalladi
+	rite = maliki
 	holding = castle_holding
 	867.1.1 = {
 		buildings = {
@@ -412,7 +412,7 @@
 		}
 	}
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4684 = {	#ASILA
@@ -428,7 +428,7 @@
 ###c_ceuta
 4682 = {	#SABTA
 	culture = baranis
-	religion = muwalladi
+	rite = maliki
 	holding = castle_holding
 	1066.1.1 = {
 		buildings = {
@@ -438,7 +438,7 @@
 		}
 	}
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4681 = {	#TITTAWAN
@@ -452,11 +452,11 @@
 4678 = {	#MELILLA
 	culture = baranis
 	#culture = sanhaja
-	religion = ashari
+	rite = maliki
 	holding = castle_holding
 
 	1139.1.1 = {
-		religion = masmudi
+		rite = masmudi
 	}
 }
 4679 = {	#NAKUR
@@ -467,7 +467,7 @@
 ###c_canarias
 8713 = {	#TENERIFE
 	culture = guanches
-	religion = north_african_acham_pagan
+	rite = north_african_acham_pagan
 	holding = tribal_holding
 }
 849 = {		#GRAN CANARIA
@@ -476,7 +476,7 @@
 ###c_fuerteventura
 8714 = {	#FUERTEVENTURA	
 	culture = guanches
-	religion = north_african_acham_pagan
+	rite = north_african_acham_pagan
 	holding = tribal_holding
 }
 8715 = {	#LANZAROTE
@@ -485,6 +485,6 @@
 ###c_madeira
 8716 = {	#MADEIRA
 	culture = guanches
-	religion = north_african_acham_pagan
+	rite = north_african_acham_pagan
 	holding = tribal_holding
 }

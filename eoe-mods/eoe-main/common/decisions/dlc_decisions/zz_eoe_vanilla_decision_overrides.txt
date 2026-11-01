@@ -34,6 +34,7 @@ reinstitute_grain_dole_decision = {
 				target = flag:reinstitute_grain_dole_decision
 			}
 		}
+		has_ep3_dlc_trigger = yes
 	}
 
 	is_valid = {
@@ -56,9 +57,7 @@ reinstitute_grain_dole_decision = {
 	}
 
 	is_valid_showing_failures_only = {
-		is_at_war = no
-		NOT = { exists = involved_activity }
-		is_imprisoned = no
+		is_available_at_peace = yes
 		custom_tooltip = {
 			NOT = {
 				title:c_byzantion = { has_county_modifier = panem_et_circenses_county_modifier }
@@ -127,7 +126,6 @@ reconfirm_grain_dole_decision = {
 	decision_group_type = roman
 
 	is_shown = {
-		has_ep3_dlc_trigger = yes
 		OR = {
 			has_title = title:e_byzantium
 			has_title = title:h_eastern_roman_empire
@@ -140,6 +138,8 @@ reconfirm_grain_dole_decision = {
 			name = unavailable_unique_decisions
 			target = flag:reinstitute_grain_dole_decision
 		}
+		is_roman_emperor_trigger = yes
+		has_ep3_dlc_trigger = yes
 	}
 
 	is_valid = {
@@ -162,9 +162,7 @@ reconfirm_grain_dole_decision = {
 	}
 
 	is_valid_showing_failures_only = {
-		is_at_war = no
-		NOT = { exists = involved_activity }
-		is_imprisoned = no
+		is_available_at_peace = yes
 		custom_tooltip = {
 			NOT = {
 				capital_county = { has_county_modifier = panem_et_circenses_county_modifier }

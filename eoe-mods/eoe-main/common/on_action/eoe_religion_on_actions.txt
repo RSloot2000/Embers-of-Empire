@@ -1,0 +1,27 @@
+﻿on_personal_tenet_gain = {
+    on_actions = {
+        eoe_on_personal_tenet_gain
+    }
+}
+
+eoe_on_personal_tenet_gain = {
+    effect = {
+		if = {
+			limit = {
+				faith.main_rite = {
+					has_tenet_status = {
+						tenet = scope:tenet
+						status = prohibited
+					}
+				}
+			}
+			custom_tooltip = {
+				text = on_personal_tenet_gain_secret_gain_effect_tt
+				on_personal_tenet_gain_secret_gain_effect = yes
+			}
+		}
+        eoe_tenet_gain_unyielding_defender_effect = yes
+        eoe_get_trait_poet_effect = yes
+		eoe_tenet_gain_random_positive_stress_loss_trait_effect = yes
+    }
+}

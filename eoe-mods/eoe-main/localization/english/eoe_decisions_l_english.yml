@@ -22,6 +22,8 @@
  julianism_tooltip:0 "$julianism_desc$"
  convert_orphism_desc:0 "Orphism"
  orphism_tooltip:0 "$orphism_desc$"
+ convert_mystery_eleusis_desc:0 "Mysteries of Eleusis"
+ mystery_eleusis_tooltip:0 "Amongst the various Mystery Cults, the Mysteries of Eleusis are probably the oldest known to mankind. Their practice reaches back to at least 1500 BCE.\nAt the core of their beliefs stands the worship of the Goddess Demeter and heir Daughter Persephone. As she returns from the grasps of Hades every spring, nature is reborn and her mother makes the fields green and the trees sprout anew."
  CHOOSE_RELIGION_BUTTON:0 "Survey the Paths"
  CHOOSE_HELLENIC_BUTTON:0 "Undergo the Rites"
 

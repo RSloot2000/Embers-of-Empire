@@ -102,7 +102,9 @@ foreach ($mod in $mods) {
         throw "Missing source descriptor: $source"
     }
 
-    if ($Clean -and (Test-Path $destination)) {
+    # Always clean the destination completely before uploading new contents,
+    # so files deleted from source do not linger as stale DEV copies.
+    if (Test-Path $destination) {
         $resolvedModDirectory = [IO.Path]::GetFullPath($ModDirectory).TrimEnd('\')
         $resolvedDestination = [IO.Path]::GetFullPath($destination)
         if (-not $resolvedDestination.StartsWith($resolvedModDirectory + '\', [StringComparison]::OrdinalIgnoreCase)) {

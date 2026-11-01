@@ -9,6 +9,14 @@ custom_cloaks = {
 
 	add_accessory_modifiers = {
 		gene = cloaks
+		template = pam_cloak_catholic_hi_01
+		is_valid_custom = {
+			has_pam_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = cloaks
 		template = ccp7_mino_com_01
 		is_valid_custom = {
 			has_cp7_dlc_trigger = yes

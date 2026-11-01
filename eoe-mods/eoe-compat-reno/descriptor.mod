@@ -8,5 +8,5 @@ tags={
 	"Map"
 }
 name="EoE + Renovatio"
-supported_version="1.19.0.6"
+supported_version="1.20.1.*"																																																																																																																																																																																																																									"
 remote_file_id="3802802624"

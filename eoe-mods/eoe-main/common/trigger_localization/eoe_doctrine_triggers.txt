@@ -1,0 +1,12 @@
+﻿only_one_divine_tenet_trigger = {
+	first_not = ONLY_ONE_DIVINE_TENET_TRIGGER
+	third_not = ONLY_ONE_DIVINE_TENET_TRIGGER
+}
+incompatible_tenet_sophrosynia_trigger = {
+	first_not = INCOMPATIBLE_TENET_SOPHROSYNIA_TRIGGER
+	third_not = INCOMPATIBLE_TENET_SOPHROSYNIA_TRIGGER
+}
+incompatible_tenet_bacchanalia_trigger = {
+	first_not = INCOMPATIBLE_TENET_BACCHANALIA_TRIGGER
+	third_not = INCOMPATIBLE_TENET_BACCHANALIA_TRIGGER
+}

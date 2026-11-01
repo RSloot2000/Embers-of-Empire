@@ -29,7 +29,7 @@ restore_roman_empire_decision = {
 			government_has_flag = government_is_feudal
 			government_has_flag = government_is_republic
 			 government_has_flag = government_is_clan
-			 government_allows = administrative
+			 government_has_flag = government_is_administrative
 		}
 		NOT = { primary_title = title:e_hre }
 		NOT = {  #Can only do it once.

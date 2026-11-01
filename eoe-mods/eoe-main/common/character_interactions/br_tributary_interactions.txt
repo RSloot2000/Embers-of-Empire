@@ -600,7 +600,7 @@
 					limit = {
 						scope:recipient = {
 							OR = {
-								government_allows = administrative
+								government_has_flag = government_is_administrative
 								government_is_japanese_trigger = yes
 								government_has_flag = government_is_nomadic
 							}

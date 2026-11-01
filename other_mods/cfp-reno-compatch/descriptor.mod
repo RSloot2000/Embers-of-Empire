@@ -1,11 +1,11 @@
-version="1.0.3"
+version="1.0.4"
 tags={
-	"1.19 'Scribe'"
+	"1.20 'Crozier'"
 	"Fixes"
 	"Compatibility"
 }
 name="CFP + Renovatio Compatibility Patch"
-supported_version="1.19.0.6"
+supported_version="1.20.1.*"
 remote_file_id="3802631920"
 dependencies={
 	"2220098919" # CFP

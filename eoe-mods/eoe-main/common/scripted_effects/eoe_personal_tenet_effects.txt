@@ -1,0 +1,53 @@
+﻿eoe_tenet_gain_unyielding_defender_effect = {
+	if = {
+		limit = {
+			has_personal_tenet_flag = eoe_tenet_gain_unyielding_defender
+			NOT = { 
+                has_trait = unyielding_defender
+            }
+		}
+        add_trait = unyielding_defender
+	}
+}
+
+eoe_get_trait_poet_effect = {
+	if = {
+		limit = {
+			has_personal_tenet_flag = eoe_get_trait_poet
+			NOT = { 
+                has_trait = lifestyle_poet
+            }
+		}
+        add_trait = lifestyle_poet
+	}
+}
+
+#eoe_tenet_gain_gardener_effect = {
+#	if = {
+#		limit = {
+#			has_personal_tenet_flag = eoe_tenet_gain_gardener
+#			NOT = { 
+#                has_trait = lifestyle_gardener
+#            }
+#		}
+#        add_trait = lifestyle_gardener
+#	}
+#}
+
+eoe_tenet_gain_random_positive_stress_loss_trait_effect = {
+	if = {
+		limit = {
+			has_personal_tenet_flag = eoe_tenet_gain_random_positive_stress_loss_trait
+			NOR = { 
+                has_trait = confider
+				has_trait = athletic
+				has_trait = journaller
+            }
+		}
+        random_list = {
+			34 = { add_trait = athletic }
+			33 = { add_trait = journaller }
+			33 = { add_trait = confider }
+		}
+	}
+}

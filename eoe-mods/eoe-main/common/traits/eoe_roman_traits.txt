@@ -105,14 +105,10 @@ blood_of_helios_1 = {
 
 	monthly_lifestyle_xp_gain_mult = -0.05
 
-	faith_modifier = { # LotR
-		#parameter = lotr_numenor_blood_bonuses
+	rite_modifier = {
+		parameter = eoe_helios_blood_bonuses
 		monthly_piety = 0.2
-		legitimacy_gain_mult = 0.025
-	}
-
-	culture_modifier = {
-		#parameter = no_lifestyle_xp_reduction_from_numenorean_blood
+		legitimacy_gain_mult = 0.02
 		monthly_lifestyle_xp_gain_mult = 0.05
 	}
 
@@ -166,16 +162,13 @@ blood_of_helios_2 = {
 
 	monthly_lifestyle_xp_gain_mult = -0.1
 
-	faith_modifier = { # LotR
-		#parameter = lotr_numenor_blood_bonuses
+	rite_modifier = {
+		parameter = eoe_helios_blood_bonuses
 		monthly_piety = 0.4
 		legitimacy_gain_mult = 0.05
-	}
-
-	culture_modifier = {
-		#parameter = no_lifestyle_xp_reduction_from_numenorean_blood
 		monthly_lifestyle_xp_gain_mult = 0.1
 	}
+
 	desc = {
 		first_valid = {
 			triggered_desc = {
@@ -226,16 +219,13 @@ blood_of_helios_3 = {
 
 	monthly_lifestyle_xp_gain_mult = -0.15
 
-	faith_modifier = { # LotR
-		#parameter = lotr_numenor_blood_bonuses
+	rite_modifier = {
+		parameter = eoe_helios_blood_bonuses
 		monthly_piety = 0.6
-		legitimacy_gain_mult = 0.075
-	}
-
-	culture_modifier = {
-		#parameter = no_lifestyle_xp_reduction_from_numenorean_blood
+		legitimacy_gain_mult = 0.07
 		monthly_lifestyle_xp_gain_mult = 0.15
 	}
+
 	desc = {
 		first_valid = {
 			triggered_desc = {
@@ -286,16 +276,13 @@ blood_of_helios_4 = {
 
 	monthly_lifestyle_xp_gain_mult = -0.20
 
-	faith_modifier = { # LotR
-		#parameter = lotr_numenor_blood_bonuses
+	rite_modifier = {
+		parameter = eoe_helios_blood_bonuses
 		monthly_piety = 0.8
-		legitimacy_gain_mult = 0.1
-	}
-
-	culture_modifier = {
-		#parameter = no_lifestyle_xp_reduction_from_numenorean_blood
+		legitimacy_gain_mult = 0.11
 		monthly_lifestyle_xp_gain_mult = 0.20
 	}
+
 	desc = {
 		first_valid = {
 			triggered_desc = {
@@ -346,16 +333,13 @@ blood_of_helios_5 = {
 
 	monthly_lifestyle_xp_gain_mult = -0.25
 
-	faith_modifier = { # LotR
-		#parameter = lotr_numenor_blood_bonuses
+	rite_modifier = {
+		parameter = eoe_helios_blood_bonuses
 		monthly_piety = 1
-		legitimacy_gain_mult = 0.125
-	}
-
-	culture_modifier = {
-		#parameter = no_lifestyle_xp_reduction_from_numenorean_blood
+		legitimacy_gain_mult = 0.12
 		monthly_lifestyle_xp_gain_mult = 0.25
 	}
+
 	desc = {
 		first_valid = {
 			triggered_desc = {
@@ -406,16 +390,13 @@ blood_of_helios_6 = {
 
 	monthly_lifestyle_xp_gain_mult = -0.30
 
-	faith_modifier = { # LotR
-		#parameter = lotr_numenor_blood_bonuses
+	rite_modifier = {
+		parameter = eoe_helios_blood_bonuses
 		monthly_piety = 1.2
 		legitimacy_gain_mult = 0.15
-	}
-
-	culture_modifier = {
-		#parameter = no_lifestyle_xp_reduction_from_numenorean_blood
 		monthly_lifestyle_xp_gain_mult = 0.30
 	}
+
 	desc = {
 		first_valid = {
 			triggered_desc = {
@@ -466,16 +447,13 @@ blood_of_helios_7 = {
 
 	monthly_lifestyle_xp_gain_mult = -0.35
 
-	faith_modifier = { # LotR
-		#parameter = lotr_numenor_blood_bonuses
+	rite_modifier = { 
+		parameter = eoe_helios_blood_bonuses
 		monthly_piety = 1.4
-		legitimacy_gain_mult = 0.175
-	}
-
-	culture_modifier = {
-		#parameter = no_lifestyle_xp_reduction_from_numenorean_blood
+		legitimacy_gain_mult = 0.17
 		monthly_lifestyle_xp_gain_mult = 0.35
 	}
+
 	desc = {
 		first_valid = {
 			triggered_desc = {
@@ -526,16 +504,13 @@ blood_of_helios_8 = {
 
 	monthly_lifestyle_xp_gain_mult = -0.40
 
-	faith_modifier = { # LotR
-		#parameter = lotr_numenor_blood_bonuses
+	rite_modifier = { 
+		parameter = eoe_helios_blood_bonuses
 		monthly_piety = 1.6
 		legitimacy_gain_mult = 0.2
-	}
-
-	culture_modifier = {
-		#parameter = no_lifestyle_xp_reduction_from_numenorean_blood
 		monthly_lifestyle_xp_gain_mult = 0.40
 	}
+
 	desc = {
 		first_valid = {
 			triggered_desc = {
@@ -586,16 +561,13 @@ blood_of_helios_9 = {
 
 	monthly_lifestyle_xp_gain_mult = -0.45
 
-	faith_modifier = { # LotR
-		#parameter = lotr_numenor_blood_bonuses
+	rite_modifier = { 
+		parameter = eoe_helios_blood_bonuses
 		monthly_piety = 1.8
-		legitimacy_gain_mult = 0.225
-	}
-
-	culture_modifier = {
-		#parameter = no_lifestyle_xp_reduction_from_numenorean_blood
+		legitimacy_gain_mult = 0.25
 		monthly_lifestyle_xp_gain_mult = 0.45
 	}
+
 	desc = {
 		first_valid = {
 			triggered_desc = {
@@ -646,16 +618,13 @@ blood_of_helios_10 = {
 
 	monthly_lifestyle_xp_gain_mult = -0.50
 
-	faith_modifier = {
-		#parameter = lotr_numenor_blood_bonuses
+	rite_modifier = {
+		parameter = eoe_helios_blood_bonuses
 		monthly_piety = 2
 		legitimacy_gain_mult = 0.25
-	}
-
-	culture_modifier = {
-		#parameter = no_lifestyle_xp_reduction_from_numenorean_blood
 		monthly_lifestyle_xp_gain_mult = 0.5
 	}
+
 	desc = {
 		first_valid = {
 			triggered_desc = {

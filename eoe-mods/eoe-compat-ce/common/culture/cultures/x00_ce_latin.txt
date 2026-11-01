@@ -544,7 +544,7 @@ african_roman = {
 
 	created = 2.1.1 
 
-	history_loc_override = afri_history_loc
+	history_loc_override = african_history_loc
 
 	ethos = ethos_spiritual
 	heritage = heritage_berber

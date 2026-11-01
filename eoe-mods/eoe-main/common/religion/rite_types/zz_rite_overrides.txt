@@ -1,0 +1,19 @@
+﻿hellenic_pagan = {
+	faith = hellenic_pagan
+    icon = hellenic
+
+	color = { 0.6 0.1 0.1 }
+
+	tenets = {
+		tenet_astrology
+		tenet_polis
+		tenet_esotericism
+	}
+
+	doctrines = {
+		doctrine_pilgrimage_local_rites
+	}
+
+	# TODO_PAM_DESIGN TIT-72804
+	cultures = { greek roman ancient_egyptian trojan macedonian carthaginian }
+}

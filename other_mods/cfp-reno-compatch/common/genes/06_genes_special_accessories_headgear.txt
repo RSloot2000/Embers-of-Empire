@@ -4,6 +4,7 @@
 
 			no_headgear = {
 				index = 0
+				set_tags = "no_headgear"				
 				male = {
 					1 = empty
 				}
@@ -185,7 +186,18 @@
 					1 = m_headgear_sec_tgp_japanese_war_nob_01
 					1 = m_headgear_rel_tgp_shinto_priest
 					1 = m_headgear_sec_tgp_southeast_nob_01
+					1 = m_headgear_sec_tgp_southeast_nob_02
+					1 = m_headgear_sec_tgp_southeast_nob_03
 					1 = m_headgear_sec_tgp_korean_imp_01
+
+					#ccp9
+					1 = m_headgear_ccp9_lia_hi_01
+					1 = m_headgear_ccp9_dal_hi_01
+					1 = m_headgear_ccp9_dal_lo_01
+					1 = m_headgear_ccp9_sil_roy_01
+                    1 = m_headgear_ccp9_uyg_hi_01
+					1 = m_headgear_ccp9_uyg_roy_01
+					1 = m_headgear_ccp9_jur_nob_01
 
 				}
 
@@ -355,7 +367,20 @@
 					1 = f_headgear_sec_tgp_chinese_war_nob_02
 					1 = f_headgear_sec_tgp_chinese_imp_01
 					1 = f_headgear_sec_tgp_southeast_nob_01
+					1 = f_headgear_sec_tgp_southeast_roy_01
 
+					#ccp9
+
+					1 = f_headgear_ccp9_lia_hi_01
+					1 = f_headgear_ccp9_lia_lo_01
+					1 = f_headgear_ccp9_lia_nob_01
+					1 = f_headgear_ccp9_sil_roy_01
+				    1 = f_headgear_ccp9_uyg_roy_01
+                    1 = f_headgear_ccp9_uyg_nob_01
+                    1 = f_headgear_ccp9_tan_nob_01
+					1 = f_headgear_ccp9_tan_roy_01
+					1 = f_headgear_ccp9_jur_nob_01
+					1 = f_headgear_ccp9_min_nob_01
 				}
 
 				boy = male
@@ -996,6 +1021,60 @@
 					###medieval abbasid(Era 2-4)					
 					2 = female_headgear_secular_dde_abbasid_royalty_01
 					2 = female_headgear_secular_dde_abbasid_royalty_01
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_epe_northern_war_low = {
+				index = 3000
+				male = {
+					1 = m_headgear_sec_northern_war_nob_01_lo
+					1 = male_headgear_secular_northern_war_nasal_02
+					1 = male_headgear_secular_northern_war_nasal_03
+					1 = male_headgear_secular_western_war_mail_coif_01
+					1 = male_headgear_secular_western_war_mail_coif_02
+					1 = male_headgear_secular_western_war_padded_hood_01
+				}
+				female = {
+					1 = f_headgear_sec_northern_war_nob_01_lo
+					1 = female_headgear_secular_northern_war_nasal_02
+					1 = female_headgear_secular_northern_war_nasal_03
+					1 = female_headgear_secular_western_war_mail_coif_01
+					1 = female_headgear_secular_western_war_mail_coif_02
+					1 = female_headgear_secular_western_war_padded_hood_01
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_epe_northern_war_high = {
+				index = 3001
+				male = {
+					1 = male_norse_gjermundbu_01t
+					1 = m_headgear_sec_northern_war_nob_01_hi
+					1 = male_headgear_secular_northern_war_nasal_01
+					1 = male_headgear_secular_northern_war_viking_02
+					1 = male_headgear_secular_northern_war_viking_04
+				}
+				female = {
+					1 = female_norse_gjermundbu_01t
+					1 = f_headgear_sec_northern_war_nob_01_hi
+					1 = female_headgear_secular_northern_war_nasal_01
+					1 = female_headgear_secular_northern_war_viking_02
+					1 = female_headgear_secular_northern_war_viking_04
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_epe_coppergate = {
+				index = 3002
+				male = {
+					1 = male_headgear_secular_northern_cfp_war_coppergate_01
+				}
+				female = {
+					1 = female_headgear_secular_northern_cfp_war_coppergate_01
 				}
 				boy = male
 				girl = female
@@ -1852,7 +1931,7 @@
 
 				}
 				female = {
-					1 = female_headgear_religious_catholic_devoted_01
+					1 = female_headgear_religious_orthodox_high_01
 
 				}
 				boy = male
@@ -1866,7 +1945,7 @@
 
 				}
 				female = {
-					1 = female_headgear_religious_catholic_devoted_01
+					1 = female_headgear_religious_orthodox_head_01
 
 				}
 				boy = male
@@ -6950,7 +7029,7 @@
 				male = {
 			       ##########################################################				
 					####ccp9_liao_commoner_headgear				
-					2 = empty			
+					2 = empty						
 				
 			       ##########################################################				
 					####ccp9_liao_high_nobility_headgear				
@@ -6988,6 +7067,10 @@
 			       ##########################################################				
 					####ccp9_tangut_royalty_headgear				
 					2 = m_headgear_sec_tgp_chinese_nob_01						
+
+			       ##########################################################				
+					####ccp9_jurchen_commoner_headgear				
+					2 = m_headgear_epe_ccp9_liao_nob_01	
 					
 			       ##########################################################				
 					####ccp9_jurchen_nobility_headgear				
@@ -7039,6 +7122,10 @@
 			       ##########################################################				
 					####ccp9_tangut_royalty_headgear				
 					2 = f_headgear_ccp9_tan_roy_01						
+
+			       ##########################################################				
+					####ccp9_jurchen_commoner_headgear				
+					2 = empty	
 					
 			       ##########################################################				
 					####ccp9_jurchen_nobility_headgear				
@@ -7092,51 +7179,481 @@
 				male = {
 			       ##########################################################						
 					####khitan_commoner						
-					1 = m_headgear_sec_mpo_mongol_com_01
+					2 = empty
+					2 = male_headgear_secular_chinese_nobility_01						
+					2 = m_headgear_sec_tgp_chinese_com_01
+					2 = m_headgear_sec_tgp_chinese_com_02	
 
 			       ##########################################################						
 					####khitan_low_nobility
-					2 = m_headgear_sec_mpo_mongol_nob_01
-					2 = m_headgear_sec_mpo_mongol_nob_01	
+					2 = male_headgear_secular_chinese_nobility_01
+					2 = male_headgear_secular_chinese_nobility_02	
+					2 = male_headgear_secular_chinese_nobility_03		
+					2 = m_headgear_sec_tgp_chinese_hi_nob_01	
 
 			       ##########################################################						
 					####khitan_high_nobility
-					2 = m_headgear_sec_mpo_mongol_nob_01
-					2 = m_headgear_sec_mpo_mongol_nob_01	
+					2 = male_headgear_secular_chinese_nobility_01
+					2 = male_headgear_secular_chinese_nobility_02	
+					2 = male_headgear_secular_chinese_nobility_03		
+					2 = m_headgear_sec_tgp_chinese_hi_nob_01	
 
 			       ##########################################################						
 					####khitan_royalty					
-					1 = m_headgear_sec_mpo_mongol_roy_01
+					2 = male_headgear_secular_steppe_royalty_01b
 
 			       ##########################################################						
 					####khitan_imperial					
-					1 = m_headgear_sec_mpo_mongol_imp_01
+					2 = male_headgear_secular_steppe_royalty_01
+					
+					
+			       ##########################################################				
+					####karluk_commoner 
+					2 = m_headgear_sec_mpo_mongol_com_01					
+					2 = male_headgear_secular_steppe_common_01
+				    2 = male_headgear_secular_mena_common_01
+				    2 = male_headgear_epe_white_mena_common_01					
+				    2 = male_headgear_epe_white_mena_nobility_02	
+				    2 = male_headgear_epe_white_mena_nobility_03								
+					2 = male_headgear_secular_dde_abbasid_common_01
+					2 = male_headgear_epe_white_abbasid_common_01					
+					2 = male_Turkic_Fur_Cap_01
+					2 = male_Turkic_Fur_Cap_02	
+					2 = male_Turkic_Fur_Cap_03
+					2 = male_Turkic_Fur_Cap_04	
+                    2 = male_Turkic_Fur_Cap_05	
+                    2 = male_headgear_karluk_qub_01_commoner
+					2 = male_headgear_karluk_qub_02_commoner					
+					2 = male_headgear_karluk_qub_03_commoner	
+					
+			       ##########################################################				
+					####karluk_low_nobility
+				    2 = male_headgear_epe_white_mena_common_01					
+				    2 = male_headgear_epe_white_mena_nobility_02	
+				    2 = male_headgear_epe_white_mena_nobility_03								
+					2 = male_headgear_secular_dde_abbasid_common_01
+					2 = male_headgear_epe_white_abbasid_common_01				
+					2 = male_headgear_secular_dde_abbasid_high_nobility_01				
+				    2 = male_headgear_epe_white_abbasid_high_01						
+					2 = m_headgear_secular_karluk_lo_noble_01					
+					2 = male_headgear_karluk_qalansuwwa_04_low
+					2 = male_headgear_karluk_qalansuwwa_05_low	
+					2 = male_headgear_karluk_qalansuwwa_06_low	
+					2 = male_headgear_secular_iranian_qalansuwwa_04_white
+					2 = male_headgear_secular_iranian_qalansuwwa_05_white
+					2 = male_headgear_secular_iranian_qalansuwwa_06_white					
+					2 = male_Turkic_Fur_Cap_01
+					2 = male_Turkic_Fur_Cap_02	
+					2 = male_Turkic_Fur_Cap_03
+					2 = male_Turkic_Fur_Cap_04	
+                    2 = male_Turkic_Fur_Cap_05
+                    2 = male_headgear_karluk_qub_01_low	
+                    2 = male_headgear_karluk_qub_02_low	
+                    2 = male_headgear_karluk_qub_03_low						
+					2 = m_headgear_sec_fp3_turkic_nob_01 #FP3 Turkic V Hat	
+
+			       ##########################################################				
+					####karluk_high_nobility	
+                    2 = m_headgear_secular_karluk_hi_noble_01						
+                    2 = male_Turkic_Fur_Cap_04	
+                    2 = male_Turkic_Fur_Cap_05
+                    2 = male_headgear_karluk_qub_01_high						
+                    2 = m_headgear_secular_epe_steppe_muslim_hi_noble_01_karluk	
+                    2 = m_headgear_secular_epe_steppe_muslim_hi_noble_01_white					
+					2 = male_headgear_secular_iranian_qalansuwwa_04_white
+					2 = male_headgear_secular_iranian_qalansuwwa_05_white
+					2 = male_headgear_secular_iranian_qalansuwwa_06_white					
+                    2 = male_headgear_karluk_qalansuwwa_04_high
+                    2 = male_headgear_karluk_qalansuwwa_05_high					
+                    2 = male_headgear_karluk_qalansuwwa_06_high
+					2 = m_headgear_sec_fp3_turkic_nob_01 #FP3 Turkic V Hat	
+					
+			       ##########################################################				
+					####karluk_royalty 					
+					2 = m_headgear_secular_epe_steppe_muslim_roy_01			
+					2 = m_headgear_secular_epe_steppe_muslim_roy_02
+					2 = male_headgear_secular_steppe_royalty_01					
+					2 = male_headgear_secular_steppe_royalty_01a
+					2 = male_headgear_secular_steppe_royalty_01b 
+					2 = male_Turkic_Fur_Cap_04	
+                    2 = male_Turkic_Fur_Cap_05					
+
+			       ##########################################################				
+					####karluk_imperial				
+					2 = m_headgear_secular_epe_steppe_muslim_roy_01			
+					2 = m_headgear_secular_epe_steppe_muslim_roy_02
+					2 = male_headgear_secular_steppe_royalty_01					
+					2 = male_headgear_secular_steppe_royalty_01a
+					2 = male_headgear_secular_steppe_royalty_01b 					
+					
 					
 				}
 				female = {
 			       ##########################################################						
-					####khitan_commoner					
-				    1 = f_headgear_sec_mpo_mongol_com_01
+					####khitan_commoner						
+					2 = empty
+					2 = empty						
+					2 = empty
+					2 = empty	
 
 			       ##########################################################						
-					####khitan_low_nobility					
-					2 = f_headgear_sec_mpo_mongol_nob_01
-					2 = f_headgear_sec_mpo_mongol_nob_02
+					####khitan_low_nobility
+					2 = empty
+					2 = empty	
+					2 = empty		
+					2 = empty	
 
 			       ##########################################################						
-					####khitan_high_nobility					
-					2 = f_headgear_sec_mpo_mongol_nob_01
-					2 = f_headgear_sec_mpo_mongol_nob_02
+					####khitan_high_nobility
+					2 = f_headgear_sec_tgp_chinese_hi_nob_01
+					2 = empty	
+					2 = empty		
+					2 = f_headgear_sec_tgp_chinese_hi_nob_02	
 
 			       ##########################################################						
 					####khitan_royalty					
-					1 = f_headgear_steppe_roy_01
+					2 = f_headgear_epe_m_steppe_roy_01
 
 			       ##########################################################						
 					####khitan_imperial					
-					1 = f_headgear_steppe_roy_01					
+					2 = f_headgear_epe_m_steppe_roy_01				
+
+			       ##########################################################				
+					####karluk_commoner
+				    2 = empty
+				    2 = f_headgear_sec_mpo_mongol_com_01					
+				    2 = f_headgear_sec_mpo_mongol_nob_01					
+				    2 = f_headgear_epe_karluk_veil_01_com	
+				    2 = f_headgear_epe_karluk_veil_01_com								
+					2 = f_headgear_epe_karluk_veil_02_com
+					2 = f_headgear_epe_karluk_veil_02_com					
+					2 = female_headgear_secular_mena_common_01
+					2 = female_headgear_karluk_qub_01_commoner
+					2 = female_headgear_karluk_qub_01_commoner	
+					2 = female_headgear_karluk_qub_01_commoner					
+					2 = female_headgear_karluk_qub_02_commoner	
+					2 = female_headgear_karluk_qub_02_commoner
+					2 = female_headgear_karluk_qub_02_commoner	
+                    2 = female_headgear_secular_steppe_common_01
+                    2 = female_headgear_secular_steppe_common_01					
 					
+			       ##########################################################				
+					####karluk_low_nobility
+				    2 = empty					
+				    2 = f_headgear_sec_mpo_mongol_nob_01	
+				    2 = f_headgear_sec_mpo_mongol_nob_01								
+					2 = f_headgear_epe_karluk_veil_01_lo
+					2 = f_headgear_epe_karluk_veil_01_lo				
+					2 = f_headgear_epe_karluk_veil_01_lo				
+				    2 = f_headgear_epe_karluk_veil_02_lo						
+					2 = f_headgear_epe_karluk_veil_02_lo
+					2 = f_headgear_epe_karluk_veil_02_lo					
+					2 = female_headgear_karluk_qub_01_low					
+					2 = female_headgear_karluk_qub_01_low
+					2 = female_headgear_karluk_qub_01_low
+					2 = female_headgear_karluk_qub_02_low
+					2 = female_headgear_karluk_qub_02_low
+					2 = female_headgear_karluk_qub_02_low
+					2 = f_headgear_secular_karluk_lo_noble_01						
+					2 = f_headgear_secular_karluk_lo_noble_01					
+					2 = f_headgear_secular_karluk_lo_noble_01					
+					2 = f_headgear_secular_karluk_lo_noble_01	
+					2 = f_headgear_secular_karluk_lo_noble_02
+					2 = f_headgear_secular_karluk_lo_noble_02	
+                    2 = f_headgear_secular_karluk_lo_noble_02
+					2 = f_headgear_secular_karluk_lo_noble_02 
+
+			       ##########################################################				
+					####karluk_high_nobility	
+                    2 = f_headgear_epe_karluk_veil_01_hi
+                    2 = f_headgear_epe_karluk_veil_01_hi					
+                    2 = f_headgear_epe_karluk_veil_02_hi						
+                    2 = f_headgear_epe_karluk_veil_02_hi					
+                    2 = female_headgear_karluk_qub_01_high	
+                    2 = female_headgear_karluk_qub_01_high				
+                    2 = female_headgear_karluk_qub_02_high	
+                    2 = female_headgear_karluk_qub_02_high						
+                    2 = f_headgear_secular_karluk_hi_noble_01	
+                    2 = f_headgear_secular_karluk_hi_noble_01				
+                    2 = f_headgear_secular_karluk_hi_noble_01
+                    2 = f_headgear_secular_karluk_hi_noble_02	
+                    2 = f_headgear_secular_karluk_hi_noble_02
 					
+			       ##########################################################				
+					####karluk_royalty				
+					2 = f_headgear_epe_karluk_roy_nob_01			
+					2 = f_headgear_epe_karluk_roy_nob_01
+					2 = f_headgear_epe_karluk_roy_nob_02					
+					2 = f_headgear_epe_karluk_roy_nob_02
+					2 = Female_Khanum_Headress_01_karluk 
+					2 = Female_Khanum_Headress_02_karluk	
+                    2 = Female_Khanum_Headress_02_karluk						
+
+			       ##########################################################				
+					####karluk_imperial					
+					2 = f_headgear_epe_karluk_roy_nob_01			
+					2 = f_headgear_epe_karluk_roy_nob_02
+					2 = f_headgear_epe_karluk_roy_nob_02					
+					2 = Female_Khanum_Headress_01_karluk
+					2 = Female_Khanum_Headress_02_karluk 							
+					
+				}
+				boy = male
+				girl = female
+			}
+
+			pam_nun_crown_01 = {
+				index = 187
+				male = {
+				#	1 = m_headgear_rel_pam_crown_01
+				}
+				female = {
+					1 = f_headgear_rel_pam_crown_01
+				}
+
+				boy = male
+				girl = female
+			}
+
+			catholic_archbishop_mitre = {
+				index = 188
+				male = {
+					1 = male_headgear_religious_dde_catholic_high_01
+				}
+				female = {
+					1 = female_headgear_religious_catholic_high_01
+				}
+				boy = male
+				girl = female
+			}
+
+			catholic_bishop_mitre = {
+				index = 189
+				male = {
+					1 = male_headgear_religious_catholic_high_01
+				}
+				female = {
+					1 = female_headgear_religious_catholic_high_01
+				}
+				boy = male
+				girl = female
+			}
+
+			catholic_head_costume_prop_female = {
+				index = 190
+				male = {
+					1 = male_headgear_religious_catholic_head_01
+				}
+				female = {
+					1 = female_headgear_religious_catholic_head_01
+				}
+				boy = male
+				girl = female
+			}
+
+			catholic_cardinal_hat = {
+				index = 191
+				male = {
+					1 = m_headgear_rel_pam_cardinal
+				}
+				female = {
+					1 = f_headgear_rel_pam_cardinal
+				}
+				boy = male
+				girl = female
+			}			
+
+			catholic_bishop_mitre_early = {
+				index = 192
+				male = {
+					1 = m_headgear_rel_pam_christian_priest_bishop_01
+				}
+				female = {
+					1 = f_headgear_rel_pam_christian_priest_bishop_01
+				}
+				boy = male
+				girl = female
+			}
+
+			catholic_bishop_mitre_late = {
+				index = 193
+				male = {
+					1 = m_headgear_rel_pam_christian_priest_bishop_02
+				}
+				female = {
+					1 = f_headgear_rel_pam_christian_priest_bishop_02
+				}
+				boy = male
+				girl = female
+			}
+
+			catholic_archbishop_mitre_pam_early = {
+				index = 194
+				male = {
+					25 = male_headgear_religious_dde_catholic_high_01
+					75 = m_headgear_rel_pam_christian_priest_bishop_01
+				}
+				female = {
+					1 = female_headgear_religious_catholic_high_01
+				}
+				boy = male
+				girl = female
+			}
+
+			catholic_archbishop_mitre_pam_late = {
+				index = 195
+				male = {
+					25 = male_headgear_religious_dde_catholic_high_01
+					75 = m_headgear_rel_pam_christian_priest_bishop_02
+				}
+				female = {
+					1 = female_headgear_religious_catholic_high_01
+				}
+				boy = male
+				girl = female
+			}
+
+			catholic_bishop_mitre_pam_early = {
+				index = 196
+				male = {
+					25 = male_headgear_religious_catholic_high_01
+					75 = m_headgear_rel_pam_christian_priest_bishop_01
+				}
+				female = {
+					1 = female_headgear_religious_catholic_high_01
+				}
+				boy = male
+				girl = female
+			}
+
+			catholic_bishop_mitre_pam_late = {
+				index = 197
+				male = {
+					25 = male_headgear_religious_catholic_high_01
+					75 = m_headgear_rel_pam_christian_priest_bishop_02
+				}
+				female = {
+					1 = female_headgear_religious_catholic_high_01
+				}
+				boy = male
+				girl = female
+			}			
+
+			clergy_veils_western = {
+				index = 198
+				male = {
+				}
+				female = {
+					10 = female_headgear_secular_western_nobility_01
+					10 = female_headgear_secular_western_nobility_01_2
+					10 = female_headgear_secular_western_nobility_02
+					10 = female_headgear_secular_western_nobility_03
+				}
+				boy = male
+				girl = female
+			}
+
+			clergy_veils_ep2_western_era1 = {
+				index = 199
+				male = {
+				}
+				female = {
+					10 = f_headgear_sec_ep2_western_era1_com_01
+					10 = f_headgear_sec_ep2_western_era1_com_02
+					10 = f_headgear_sec_ep2_western_era1_nob_01
+					10 = f_headgear_sec_ep2_western_era1_nob_02
+				}
+				boy = male
+				girl = female
+			}
+
+			clergy_veils_ep2_western_era3 = {
+				index = 200
+				male = {
+				}
+				female = {
+					10 = female_headgear_secular_western_nobility_01
+					10 = female_headgear_secular_western_nobility_01_2
+					10 = female_headgear_secular_western_nobility_02
+					10 = female_headgear_secular_western_nobility_03
+					10 = female_headgear_secular_dde_hre_common_01
+					10 = female_headgear_secular_dde_hre_common_02
+				}
+				boy = male
+				girl = female
+			}
+
+			clergy_veils_orthodox = {
+				index = 201
+				male = {
+				}
+				female = {
+					10 = female_headgear_secular_byzantine_common_01
+				}
+				boy = male
+				girl = female
+			}
+
+			ccp7_asian_conical_headgear = {
+				index = 230
+				male = {
+			       ##########################################################				
+					####ccp7_chinese_conical				
+					#3 = empty
+					2 = m_headgear_sec_ccp7_chinese_com_01
+					2 = m_headgear_sec_ccp7_chinese_com_01b
+					2 = m_headgear_sec_ccp7_chinese_com_01c	
+					2 = m_headgear_sec_ccp7_chinese_com_01d						
+				}
+				female = {
+			       ##########################################################				
+					####ccp7_chinese_conical				
+					#3 = empty
+					2 = f_headgear_sec_ccp7_chinese_com_01
+					2 = f_headgear_sec_ccp7_chinese_com_01b
+					2 = f_headgear_sec_ccp7_chinese_com_01c	
+					2 = f_headgear_sec_ccp7_chinese_com_01d						
+				}
+				boy = male
+				girl = female
+			}
+
+			sahelian_headgear = {
+				index = 231
+				male = {
+			       ##########################################################				
+					####sahelian_commoner				
+					#3 = empty
+					2 = m_headgear_sec_epe_sahelian_com_01
+					2 = m_headgear_sec_epe_sahelian_com_01b					
+					2 = m_headgear_sec_epe_sahelian_com_02	
+					2 = m_headgear_sec_epe_sahelian_com_03						
+				}
+				female = {
+			       ##########################################################				
+					####sahelian_commoner				
+					#3 = empty
+					2 = f_headgear_sec_ccp7_chinese_com_01
+				
+				}
+				boy = male
+				girl = female
+			}
+
+			sino_sogdian_headgear = {
+				index = 232
+				male = {
+			       ##########################################################				
+					####sino_sogdian_commoner				
+					#3 = empty	
+					2 = m_headgear_sogdian_chinese_nob_01
+					
+				}
+				female = {
+			       ##########################################################				
+					####sino_sogdian_commoner				
+					3 = empty
+				
 				}
 				boy = male
 				girl = female
@@ -7298,6 +7815,559 @@
 				boy = male
 				girl = female
 			}				
+
+			cfp_epe_cuman_war_mask = {
+				index = 3999
+				male = {
+					# CFP
+					1 = male_headgears_secular_turkic_war_cuman_01
+					1 = male_headgear_secular_turkic_cfp_war_kipchak_01
+					1 = male_headgears_secular_turkic_war_cuman_02
+					1 = male_headgear_secular_turkic_cfp_war_kipchak_02
+					# EPE
+					1 = male_kipchak_war_helmet_01
+				}
+				female = {
+					# CFP
+					1 = female_headgears_secular_turkic_war_cuman_01
+					1 = female_headgear_secular_turkic_cfp_war_kipchak_01
+					1 = female_headgears_secular_turkic_war_cuman_02
+					1 = female_headgear_secular_turkic_cfp_war_kipchak_02
+					# EPE
+					1 = female_kipchak_war_helmet_01
+				}
+			}
+
+			cfp_western_war = {
+				index = 4000
+				male = {
+					# era3
+					1 = male_headgear_secular_western_war_flat_top_01
+					1 = male_headgear_secular_western_war_topf_01
+					1 = male_headgear_secular_western_war_sugarloaf_01
+					# era4
+					1 = male_headgear_secular_western_war_kettle_hat_01
+					1 = male_headgear_secular_western_war_kettle_hat_02
+					1 = male_headgear_secular_western_war_kettle_hat_03
+					# high_nobility
+					1 = male_headgear_secular_western_war_high_nobility_01
+					1 = male_headgear_secular_dde_hre_war_high_nobility_01
+					1 = male_headgear_secular_dde_hre_war_high_nobility_02
+					# plate armor
+					1 = male_headgear_secular_western_cfp_war_great_bascinet_01 # fullplate
+					2 = male_headgear_secular_western_cfp_war_bascinet_01 # fullplate
+					2 = male_headgear_secular_western_cfp_war_pixane_01
+					1 = male_headgear_secular_western_cfp_war_bascinet_02
+					1 = male_headgear_secular_western_cfp_war_bascinet_03
+					2 = male_headgear_secular_western_cfp_war_great_bascinet_02
+					2 = male_headgear_secular_western_cfp_war_great_bascinet_03
+				}
+				female = {
+					# era3
+					1 = female_headgear_secular_western_war_flat_top_01
+					1 = female_headgear_secular_western_war_topf_01
+					1 = female_headgear_secular_western_war_sugarloaf_01
+					# era4
+					1 = female_headgear_secular_western_war_kettle_hat_01
+					1 = female_headgear_secular_western_war_kettle_hat_02
+					1 = female_headgear_secular_western_war_kettle_hat_03
+					# high_nobility
+					3 = empty
+					# plate armor
+					11 = female_headgear_secular_western_cfp_war_pixane_01
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_crusades_western = {
+				index = 4001
+				male = {
+					# white
+					4 = male_cloaks_secular_western_cfp_crusades_hood_01
+					1 = male_headgear_secular_western_pillbox_cfp_crusades_01
+					1 = male_headgear_secular_western_pillbox_cfp_crusades_03
+					# black
+					4 = male_cloaks_secular_western_cfp_crusades_hood_02
+					1 = male_headgear_secular_western_pillbox_cfp_crusades_02
+					1 = male_headgear_secular_western_pillbox_cfp_crusades_04
+					#commoner
+					1 = male_cloaks_secular_western_cfp_crusades_hood_03 
+				}
+				female = {
+					# white
+					1 = female_cloaks_secular_western_cfp_crusades_hood_01
+					# black
+					1 = female_cloaks_secular_western_cfp_crusades_hood_02
+					#commoner					
+					1 = female_cloaks_secular_western_cfp_crusades_hood_03
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_northern = {
+				index = 247
+				male = {
+					1 = male_headgear_secular_latin_war_norman_01
+					1 = male_headgear_secular_latin_war_norman_02
+					1 = male_headgear_secular_northern_royalty_suttonhoo_01
+				}
+				female = {
+					1 = female_headgear_secular_latin_war_norman_01
+					1 = female_headgear_secular_latin_war_norman_02
+					1 = female_headgear_secular_northern_royalty_suttonhoo_01
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_hungarian = {
+				index = 248
+				male = {
+					1 = male_headgear_secular_hungarian_high_nobility_01
+					1 = male_headgear_secular_hungarian_royalty_01					
+					# war
+					4 = male_headgears_secular_hungarian_war_helmet_01
+					1 = male_headgears_secular_slavic_war_helmet_01
+					1 = male_headgears_secular_slavic_war_helmet_02
+				}
+				female = {
+					1 = female_headgear_secular_hungarian_high_nobility_01
+					1 = female_headgear_secular_hungarian_royalty_01
+					# war
+					4 = female_headgears_secular_hungarian_war_helmet_01
+					1 = female_headgears_secular_slavic_war_helmet_01
+					1 = female_headgears_secular_slavic_war_helmet_02
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_turkic = {
+				index = 249
+				male = {
+					5 = male_headgears_secular_turkic_royalty_01
+					5 = male_headgears_secular_turkic_royalty_02
+					# war
+					1 = male_headgears_secular_turkic_war_cuman_01
+					1 = male_headgear_secular_turkic_cfp_war_kipchak_01
+					1 = male_headgears_secular_turkic_war_cuman_02
+					1 = male_headgear_secular_turkic_cfp_war_kipchak_02
+				}
+				female = {
+					10 = female_headgear_secular_indian_royalty_01
+					# war
+					1 = female_headgears_secular_turkic_war_cuman_01
+					1 = female_headgear_secular_turkic_cfp_war_kipchak_01
+					1 = female_headgears_secular_turkic_war_cuman_02
+					1 = female_headgear_secular_turkic_cfp_war_kipchak_02
+					
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_ruthenian = {
+				index = 250
+				male = {
+					1 = male_headgear_secular_ruthenian_cfp_common_01
+					1 = male_headgear_secular_ruthenian_cfp_low_01
+					1 = male_headgear_secular_ruthenian_cfp_high_01
+					1 = male_headgear_secular_ruthenian_cfp_royalty_01
+					1 = male_headgear_secular_ruthenian_cfp_imperial_01
+				}
+				female = {
+					1 = female_headgear_secular_ruthenian_cfp_common_01
+					1 = female_headgear_secular_ruthenian_cfp_low_01
+					1 = female_headgear_secular_ruthenian_cfp_high_01
+					1 = female_headgear_secular_ruthenian_cfp_royalty_01
+					1 = female_headgear_secular_ruthenian_cfp_imperial_01
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_slavic = {
+				index = 251
+				male = {
+					1 = male_headgear_secular_slavic_cfp_monomakh_01
+					1 = male_headgear_secular_slavic_cfp_skanderbeg_01
+					1 = male_headgear_secular_slavic_royalty_01
+					1 = male_headgear_secular_slavic_cfp_royalty_02
+					# war
+					4 = male_headgears_secular_slavic_war_helmet_01
+					4 = male_headgears_secular_slavic_war_helmet_02
+					4 = male_headgear_secular_ruthenian_cfp_war_01
+					2 = male_headgear_secular_slavic_cfp_war_type4_01
+				}
+				female = {
+					1 = female_headgear_secular_slavic_cfp_monomakh_01
+					1 = female_headgear_secular_slavic_cfp_skanderbeg_01
+					1 = female_headgear_secular_slavic_royalty_01
+					1 = female_headgear_secular_slavic_cfp_royalty_02
+					# war
+					4 = female_headgears_secular_slavic_war_helmet_01
+					4 = female_headgears_secular_slavic_war_helmet_02
+					4 = female_headgear_secular_ruthenian_cfp_war_01
+					2 = female_headgear_secular_slavic_cfp_war_type4_01
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_latin = {
+				index = 252
+				male = {
+					# commoner
+					1 = male_headgear_secular_latin_cfp_phrygian_common_01
+					1 = male_headgear_secular_latin_cfp_wicker_common_01
+					1 = male_headgear_secular_byzantine_pannonian_common_01
+					# nobles
+					1 = male_headgear_secular_latin_cfp_nobility_01
+					1 = male_headgear_secular_latin_cfp_high_nobility_01
+					1 = male_headgear_secular_latin_cfp_pannonian_high_01
+					# war
+					1 = male_headgear_secular_latin_war_flat_top_01
+					1 = male_headgear_secular_latin_war_flat_top_02
+					1 = male_headgear_secular_latin_war_curved_01
+					1 = male_headgear_secular_latin_war_curved_02
+					# venetian
+					1 = male_headgear_secular_latin_cfp_venetian_doge_01
+				}
+				female = {
+					# commoner
+					3 = empty
+					# nobles
+					1 = empty
+					1 = female_headgear_secular_latin_cfp_high_nobility_01
+					1 = female_headgear_secular_latin_cfp_hennin_high_01
+					# war
+					1 = female_headgear_secular_latin_war_flat_top_01
+					1 = female_headgear_secular_latin_war_flat_top_02
+					1 = female_headgear_secular_latin_war_curved_01
+					1 = female_headgear_secular_latin_war_curved_02
+					# nobles
+					1 = empty
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_iberian = {
+				index = 253
+				male = {
+					1 = male_headgear_secular_iberian_cfp_bonnet_common_01
+					1 = male_headgear_secular_iberian_cfp_bonnet_low_01
+					1 = male_headgear_secular_iberian_cfp_bonnet_high_01
+					1 = male_headgear_secular_iberian_cfp_aragonese_royalty_01
+					1 = male_headgear_secular_iberian_cfp_castilian_royalty_01
+					1 = male_headgear_secular_iberian_cfp_war_aragonese_royalty_01
+					# war
+					1 = male_headgear_secular_iberian_cfp_war_cervelliere_01
+					1 = male_headgear_secular_iberian_cfp_war_nasal_01
+				}
+				female = {
+					1 = female_headgear_secular_iberian_cfp_bonnet_common_01
+					1 = female_headgear_secular_iberian_cfp_bonnet_low_01
+					1 = female_headgear_secular_iberian_cfp_bonnet_high_01
+					1 = female_headgear_secular_iberian_cfp_aragonese_royalty_01
+					1 = female_headgear_secular_iberian_cfp_castilian_royalty_01
+					1 = female_headgear_secular_iberian_cfp_war_aragonese_royalty_01
+					# war
+					1 = female_headgear_secular_iberian_cfp_war_cervelliere_01
+					1 = female_headgear_secular_iberian_cfp_war_nasal_01
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_mena_war = {
+				index = 254
+				male = {
+					1 = male_headgear_secular_mena_cfp_war_mail_coif_01
+					1 = male_headgear_secular_mena_cfp_war_mail_coif_02
+					1 = male_headgear_secular_mena_cfp_war_striped_01
+					# high
+					1 = male_headgear_secular_mena_cfp_war_turban_01
+					1 = male_headgear_secular_mena_cfp_war_mamluk_01
+				}
+				female = {
+					1 = female_headgear_secular_mena_cfp_war_mail_coif_01
+					1 = female_headgear_secular_mena_cfp_war_mail_coif_02
+					1 = female_headgear_secular_mena_cfp_war_striped_01
+					# high
+					1 = female_headgear_secular_mena_cfp_war_turban_01
+					1 = female_headgear_secular_mena_cfp_war_mamluk_01
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_andalusian_war = {
+				index = 255
+				male = {
+					1 = m_headgear_sec_fp2_iberian_muslim_war_nob_01_lo # CFP + EPE added
+					1 = male_headgear_secular_andalusian_cfp_war_turban_01
+					1 = male_headgear_secular_andalusian_cfp_war_nasal_01
+					1 = male_headgear_secular_andalusian_cfp_war_sallet_01
+					1 = m_headgear_sec_fp2_iberian_muslim_war_nob_01_hi # CFP + EPE added
+				}
+				female = {
+					1 = f_headgear_sec_fp2_iberian_muslim_war_nob_01_lo # CFP + EPE added
+					1 = female_headgear_secular_andalusian_cfp_war_turban_01
+					1 = female_headgear_secular_andalusian_cfp_war_nasal_01
+					1 = female_headgear_secular_andalusian_cfp_war_sallet_01
+					1 = f_headgear_sec_fp2_iberian_muslim_war_nob_01_hi # CFP + EPE added
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_egyptian_common = {
+				index = 256
+				male = {
+					1 = male_headgear_secular_mena_cfp_zamt_01
+				}
+				female = {
+					1 = empty
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_oghuz = {
+				index = 257
+				male = {
+					# low
+					5 = empty
+					10 = male_headgears_secular_turkic_low_nobility_01
+					# high
+					5 = male_headgears_secular_turkic_high_nobility_01
+					5 = male_headgears_secular_turkic_high_nobility_02
+					
+				}
+				female = {
+					# low
+					5 = empty
+					10 = female_headgear_secular_steppe_common_01
+					10 = female_headgears_secular_turkic_low_nobility_01
+					# high
+					2 = female_headgear_secular_byzantine_common_01
+					3 = female_headgears_secular_turkic_high_nobility_01
+					5 = female_headgears_secular_turkic_high_nobility_02
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_iranian = {
+				index = 258
+				male = {
+					1 = empty
+					2 = male_headgear_secular_iranian_cfp_panel_common_01
+					#war
+					1 = male_headgear_secular_iranian_cfp_war_khud_01
+					1 = male_headgear_secular_iranian_cfp_war_khud_02
+					1 = male_headgear_secular_iranian_cfp_war_ilkanate_01
+					
+				}
+				female = {
+					1 = empty
+					2 = female_headgear_secular_iranian_cfp_panel_common_01
+					# war
+					1 = female_headgear_secular_iranian_cfp_war_khud_01
+					1 = female_headgear_secular_iranian_cfp_war_khud_02
+					1 = female_headgear_secular_iranian_cfp_war_ilkanate_01
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_african_nobility = {
+				index = 259
+				male = {
+					1 = male_headgear_secular_africa_west_cfp_low_nobility_01
+					1 = male_headgear_secular_africa_west_cfp_low_nobility_02
+					1 = male_headgear_secular_africa_west_cfp_high_nobility_01
+					1 = male_headgear_secular_africa_central_cfp_low_nobility_01
+					1 = male_headgear_secular_africa_central_cfp_low_nobility_02
+					1 = male_headgear_secular_africa_central_cfp_high_nobility_01
+				}
+				female = {
+					1 = female_headgear_secular_africa_west_cfp_low_nobility_01
+					1 = female_headgear_secular_africa_west_cfp_low_nobility_02
+					1 = female_headgear_secular_africa_west_cfp_high_nobility_01
+					1 = empty
+					1 = female_headgear_secular_africa_central_cfp_low_nobility_01
+					1 = female_headgear_secular_africa_central_cfp_high_nobility_01
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_east_african_nobility = {
+				index = 260
+				male = {
+					2 = empty
+					1 = male_headgear_secular_africa_east_cfp_high_nobility_01 # high
+					1 = male_headgear_secular_africa_east_cfp_high_nobility_03 # high
+				}
+				female = {
+					1 = female_headgear_secular_africa_east_cfp_common_01
+					1 = female_headgear_secular_africa_east_cfp_low_nobility_01 # low
+					2 = female_headgear_secular_africa_east_cfp_high_nobility_01 # high
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_east_african_crowns = {
+				index = 261
+				male = {
+					1 = male_headgear_secular_africa_east_cfp_royalty_01
+					1 = male_headgear_secular_africa_east_cfp_imperial_01
+				}
+				female = {
+					1 = female_headgear_secular_africa_east_cfp_royalty_01
+					1 = female_headgear_secular_africa_east_cfp_imperial_01
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_african_war = {
+				index = 262
+				male = {
+					1 = male_headgear_secular_africa_west_cfp_helmet_01
+					1 = male_headgear_secular_africa_east_cfp_helmet_01
+					1 = male_headgears_secular_africa_central_cfp_war_padded_01
+					1 = male_headgears_secular_africa_central_cfp_war_padded_02
+				}
+				female = {
+					1 = female_headgear_secular_africa_west_cfp_helmet_01
+					1 = female_headgear_secular_africa_east_cfp_helmet_01
+					1 = female_headgears_secular_africa_central_cfp_war_padded_01
+					1 = female_headgears_secular_africa_central_cfp_war_padded_02
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_javanese = {
+				index = 263
+				male = {
+					1 = male_headgear_secular_java_cfp_high_nobility_01
+					1 = male_headgear_secular_java_cfp_royalty_01
+				}
+				female = {
+					1 = female_headgear_secular_java_cfp_high_nobility_01
+					1 = female_headgear_secular_java_cfp_royalty_01
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_indian = {
+				index = 264
+				male = {
+				# high
+					1 = male_headgear_secular_indian_cfp_high_nobility_01
+					1 = male_headgear_secular_indian_cfp_high_nobility_02
+				# war
+					1 = male_headgear_secular_indian_cfp_war_tibetan_01
+					1 = male_headgear_secular_indian_cfp_war_timurid_01
+				}
+				female = {
+				# high
+					2 = empty
+				# war
+					1 = female_headgear_secular_indian_cfp_war_tibetan_01
+					1 = female_headgear_secular_indian_cfp_war_timurid_01
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_religious = {
+				index = 265
+				male = {
+					# african
+					2 = male_headgear_religious_african_high_01
+					1 = male_headgear_religious_african_cfp_mask_01
+					1 = male_headgear_religious_african_cfp_mask_02
+					1 = male_headgear_religious_african_cfp_mask_03
+					1 = male_headgear_religious_african_cfp_mask_04
+					# catholic
+					1 = male_headgear_religious_catholic_cfp_tribal_01
+					1 = male_headgear_religious_catholic_cfp_cardinal_01
+					1 = male_headgear_religious_catholic_cfp_head_01
+					1 = male_headgear_religious_catholic_cfp_pilgrim_01
+					1 = male_headgear_religious_catholic_cfp_pilgrim_02
+					# orthodox
+					1 = male_headgear_religious_orthodox_cfp_koukoulion_01
+					# muslim_high_turkic
+					1 = male_headgear_religious_muslim_cfp_caliph_01
+					# jewish
+					1 = male_headgear_religious_jewish_cfp_judenhut_01 # western
+					1 = male_headgear_religious_jewish_cfp_sudra_01 # mena
+					1 = male_headgear_religious_jewish_cfp_judenhut_02 # andalusian
+					# hindu
+					1 = male_headgear_religious_hindu_cfp_mask_01
+					
+				}
+				female = {
+					# african
+					2 = female_headgear_religious_african_high_01
+					1 = female_headgear_religious_african_cfp_mask_01
+					1 = female_headgear_religious_african_cfp_mask_02
+					1 = female_headgear_religious_african_cfp_mask_03
+					1 = female_headgear_religious_african_cfp_mask_04
+					# catholic
+					5 = empty
+					# orthodox
+					1 = empty
+					# muslim_high_turkic
+					1 = empty
+					# jewish
+					3 = empty
+					# hindu
+					1 = female_headgear_religious_hindu_cfp_mask_01
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_fantasy_witches = {
+				index = 266
+				male = {
+					1 = male_headgear_fantasy_cfp_wizard_hat_01
+					1 = male_headgear_fantasy_cfp_enchanter_hat_01
+				}
+				female = {
+					1 = female_headgear_fantasy_cfp_celtic_circlet_01
+					1 = female_headgear_fantasy_cfp_wizard_hat_01
+					1 = female_headgear_fantasy_cfp_enchanter_hat_01
+				}
+				boy = male
+				girl = female
+			}
+
+			cfp_laurel = {
+				index = 267
+				male = {
+					1 = male_headgear_secular_rre_laurelwreath_01
+					1 = male_headgear_secular_rre_laurelwreath_02
+					1 = male_headgear_secular_rre_laurelwreath_03
+				}
+				female = {
+					1 = female_headgear_secular_rre_laurelwreath_01
+					1 = female_headgear_secular_rre_laurelwreath_02
+					1 = female_headgear_secular_rre_laurelwreath_03
+				}
+				boy = male
+				girl = female
+			}
 
 			renov_roman_headgear = {
 				index = 254
@@ -7479,7 +8549,7 @@
 				}
 				boy = male
 				girl = female
-			}
+			}			
             }
             clothes_hoods = {
                 no_clothes_hood = {

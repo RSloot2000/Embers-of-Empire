@@ -779,40 +779,28 @@
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_standing.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_mosaic.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_horses.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_carriage.dds"
 		}
@@ -1262,40 +1250,28 @@
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_standing.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_mosaic.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_horses.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_carriage.dds"
 		}
@@ -1684,40 +1660,28 @@
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_standing.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_mosaic.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_horses.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_carriage.dds"
 		}
@@ -2241,40 +2205,28 @@
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_standing.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_mosaic.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_horses.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_carriage.dds"
 		}
@@ -2764,40 +2716,28 @@
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_standing.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_mosaic.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_horses.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_carriage.dds"
 		}
@@ -3207,40 +3147,28 @@
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_standing.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_mosaic.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_horses.dds"
 		}
 
 		special_selection = {
 			trigger = {
-				OR = {
-                    scope:faith = faith:sol_invictus
-                    scope:faith = faith:julianism
-                }
+                scope:faith = faith:solar_faith
 			}
 			10 = "lux_sol_invictus_carriage.dds"
 		}

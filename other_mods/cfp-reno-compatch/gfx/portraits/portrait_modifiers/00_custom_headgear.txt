@@ -1,36 +1,87 @@
 custom_headgear = {
-	 usage = customization
-	 interface_position = 4
+	usage = customization
+	interface_position = 4
 
 	add_accessory_modifiers = {
-		gene = headgear_2
+		gene = headgear
 		template = no_headgear
-	}	
+	}
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = all_headgear_no_dlc
-	}	
+		template = pam_nun_crown_01
+		is_valid_custom = {
+			has_pam_dlc_trigger = yes
+		}
+	}
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = sp5_headgears
+		template = catholic_cardinal_hat
+		is_valid_custom = {
+			has_pam_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = catholic_bishop_mitre_early
+		is_valid_custom = {
+			has_pam_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = catholic_bishop_mitre_late
+		is_valid_custom = {
+			has_pam_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = sp5_crowns
 		is_valid_custom = {
 			has_sp5_dlc_triggers = yes
 		}
 	}
 
-    add_accessory_modifiers = {
-        gene = headgear
-        template = ccp9_celestial_court_headgear
-        is_valid_custom = {
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp9_commoner_headgear
+		is_valid_custom = {
 			has_cp9_dlc_trigger = yes
-		} 
-    }
+		}
+	}
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = ccp7_emishi_nivkh_headgear
+		template = ccp9_low_nobility_headgear
+		is_valid_custom = {
+			has_cp9_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp9_high_nobility_headgear
+		is_valid_custom = {
+			has_cp9_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp9_royalty_headgear
+		is_valid_custom = {
+			has_cp9_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp7_emishi_com
 		is_valid_custom = {
 			has_cp7_dlc_trigger = yes
 		}
@@ -38,7 +89,47 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = tgp_chinese_headgear
+		template = ccp7_emishi_lo_nob
+		is_valid_custom = {
+			has_cp7_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp7_emishi_hi_nob
+		is_valid_custom = {
+			has_cp7_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp7_ainu_sapanpe
+		is_valid_custom = {
+			has_cp7_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp7_emishi_war_nob
+		is_valid_custom = {
+			has_cp7_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp7_nivkh_com
+		is_valid_custom = {
+			has_cp7_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_chinese_imperial
 		is_valid_custom = {
 			has_tgp_dlc_trigger = yes
 		}
@@ -46,7 +137,7 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = tgp_japanese_headgear
+		template = tgp_chinese_era2_imperial
 		is_valid_custom = {
 			has_tgp_dlc_trigger = yes
 		}
@@ -54,7 +145,7 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = tgp_korean_headgear
+		template = tgp_chinese_era1_war_nobility
 		is_valid_custom = {
 			has_tgp_dlc_trigger = yes
 		}
@@ -62,7 +153,7 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = tgp_southeast_headgear
+		template = tgp_chinese_era2_war_nobility
 		is_valid_custom = {
 			has_tgp_dlc_trigger = yes
 		}
@@ -70,7 +161,7 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = tgp_ainu_headgear
+		template = tgp_chinese_era1_nobility
 		is_valid_custom = {
 			has_tgp_dlc_trigger = yes
 		}
@@ -78,23 +169,143 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = tgp_uyghur_headgear
+		template = tgp_chinese_era2_nobility
 		is_valid_custom = {
 			has_tgp_dlc_trigger = yes
-		}		
-	}		
+		}
+	}
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = tgp_sino_iranian_headgear
+		template = tgp_chinese_high_nobility
 		is_valid_custom = {
 			has_tgp_dlc_trigger = yes
-		}		
-	}		
+		}
+	}
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = mpo_mongol_headgear
+		template = tgp_chinese_commoner
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_chinese_royalty
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_japanese_imperial
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_japanese_royalty
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_japanese_nobility
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_japanese_war_nobility
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+		add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_japanese_war_high_nobility
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_japanese_high_nobility
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_japanese_commoner
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_japanese_shogun
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_southeast_nobility
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_southeast_royal
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_korean_imperial
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_korean_nobility
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_korean_commoner
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = mpo_mongol_commoner
 		is_valid_custom = {
 			has_mpo_dlc_trigger = yes
 		}
@@ -102,7 +313,39 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = sp4_royalty_headgears
+		template = mpo_mongol_nobility
+		is_valid_custom = {
+			has_mpo_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = mpo_mongol_royalty
+		is_valid_custom = {
+			has_mpo_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = mpo_mongol_imperial
+		is_valid_custom = {
+			has_mpo_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = mpo_mongol_war_nobility
+		is_valid_custom = {
+			has_mpo_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = sp4_mena_royalty
 		is_valid_custom = {
 			has_sp4_dlc_trigger = yes
 		}
@@ -110,7 +353,23 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = ccp4_sami_headgear
+		template = sp4_rus_royalty
+		is_valid_custom = {
+			has_sp4_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = sp4_western_royalty
+		is_valid_custom = {
+			has_sp4_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp4_sami_common
 		is_valid_custom = {
 			has_cp4_dlc_trigger = yes
 		}	
@@ -118,11 +377,59 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = ccp4_khanty_headgear
+		template = ccp4_sami_low_nobility
 		is_valid_custom = {
 			has_cp4_dlc_trigger = yes
 		}	
 	}	
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp4_sami_high_nobility
+		is_valid_custom = {
+			has_cp4_dlc_trigger = yes
+		}	
+	}	
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp4_khanty_common
+		is_valid_custom = {
+			has_cp4_dlc_trigger = yes
+		}	
+	}	
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp4_khanty_low_nobility
+		is_valid_custom = {
+			has_cp4_dlc_trigger = yes
+		}	
+	}	
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp4_khanty_high_nobility
+		is_valid_custom = {
+			has_cp4_dlc_trigger = yes
+		}	
+	}	
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp4_khanty_war
+		is_valid_custom = {
+			has_cp4_dlc_trigger = yes
+		}	
+	}	
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp4_religious_siberian_commoner
+		is_valid_custom = {
+			has_cp4_dlc_trigger = yes
+		}	
+	}
 
 	add_accessory_modifiers = {
 		gene = headgear
@@ -198,15 +505,50 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = pol_west_slav_headgear
+		template = pol_common
 		is_valid_custom = {
 			has_pol_dlc_trigger = yes
 		}
 	}
 
 	add_accessory_modifiers = {
-		gene = additive_headgear
-		template = fp4_western_era2_veils
+		gene = headgear
+		template = pol_low_nobility
+		is_valid_custom = {
+			has_pol_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = pol_high_nobility
+		is_valid_custom = {
+			has_pol_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = pol_royalty
+		is_valid_custom = {
+			has_pol_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = pol_imperial
+		is_valid_custom = {
+			has_pol_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = pol_war
+		is_valid_custom = {
+			has_pol_dlc_trigger = yes
+		}
 	}
 
 	add_accessory_modifiers = {
@@ -236,6 +578,94 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
+		template = ep3_byzantine_era1_commoner
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ep3_byzantine_era1_low_nobility
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ep3_byzantine_era1_high_nobility
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ep3_byzantine_era1_royalty
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ep3_byzantine_era1_imperial
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ep3_byzantine_era1_war_nobility
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ep3_byzantine_era2_low_nobility
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ep3_byzantine_era2_high_nobility
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ep3_byzantine_era2_royalty
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ep3_byzantine_era2_imperial
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ep3_byzantine_era2_war_nobility
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
 		template = fp4_western_common
 		is_valid_custom = {
 			has_ce1_dlc_trigger = yes
@@ -245,6 +675,9 @@ custom_headgear = {
 	add_accessory_modifiers = {
 		gene = headgear
 		template = fp4_western_era3_common
+		is_valid_custom = {
+			has_ce1_dlc_trigger = yes
+		}
 	}
 
 	add_accessory_modifiers = {
@@ -337,8 +770,25 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = fp3_iranian_common
+		template = fp3_iranian_imperial
+		is_valid_custom = {
+			OR = {
+			    has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
 	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = fp3_iranian_royalty
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}	
 
 	add_accessory_modifiers = {
 		gene = headgear
@@ -350,23 +800,7 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = fp3_iranian_high_nobility
-		is_valid_custom = {
-			has_fp3_dlc_trigger = yes
-		}
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear
-		template = fp3_iranian_royalty
-		is_valid_custom = {
-			has_fp3_dlc_trigger = yes
-		}
-	}	
-
-	add_accessory_modifiers = {
-		gene = headgear
-		template = fp3_iranian_imperial
+		template = fp3_iranian_nobility
 		is_valid_custom = {
 			has_fp3_dlc_trigger = yes
 		}
@@ -382,22 +816,23 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = eastern_turkic_headgear
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear
-		template = western_turkic_headgear
+		template = fp3_turkic_low_nobility
 		is_valid_custom = {
-			has_fp3_dlc_trigger = yes
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
 		}
 	}
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = seljuk_turkic_headgear
+		template = fp3_turkic_nobility
 		is_valid_custom = {
-			has_fp3_dlc_trigger = yes
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
 		}
 	}
 
@@ -484,30 +919,6 @@ custom_headgear = {
 	add_accessory_modifiers = {
 		gene = headgear
 		template = ep2_western_era1_common
-		is_valid_custom = {
-			has_ep2_dlc_trigger = yes
-		}
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear
-		template = western_wedding
-		is_valid_custom = {
-			has_ep2_dlc_trigger = yes
-		}
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear
-		template = mena_wedding
-		is_valid_custom = {
-			has_ep2_dlc_trigger = yes
-		}
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear
-		template = byzantine_wedding
 		is_valid_custom = {
 			has_ep2_dlc_trigger = yes
 		}
@@ -677,7 +1088,10 @@ custom_headgear = {
 		gene = headgear
 		template = ep1_steppe_royalty
 		is_valid_custom = {
+			OR = {
 			has_ep1_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
 		}
 	}
 
@@ -841,10 +1255,7 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = byzantine_low_nobility
-		is_valid_custom = {
-			has_ep3_dlc_trigger = yes   # Has DLC items in it so it needs the trigger, or needs to be split out into it's own thing with a DLC trigger
-		}
+		template = byzantine_nobility
 	}
 
 	add_accessory_modifiers = {
@@ -1070,18 +1481,6 @@ custom_headgear = {
 	}
 
 	add_accessory_modifiers = {
-		# CFP Unlocked vanilla
-		gene = headgear
-		template = mena_stealth
-	}
-
-	add_accessory_modifiers = {
-		# CFP Unlocked vanilla
-		gene = headgear
-		template = western_stealth
-	}
-
-	add_accessory_modifiers = {
 		gene = headgear
 		template = religious_catholic_devoted
 	}
@@ -1148,11 +1547,6 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = religious_northern_high
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear
 		template = monarchs_journey_low
 
 		weight = {
@@ -1185,9 +1579,184 @@ custom_headgear = {
 
 	add_accessory_modifiers = {
 		gene = headgear
-		template = reward_western_royalty
+		template = all_headgear_no_dlc
+	}	
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = sp5_headgears
 		is_valid_custom = {
-			has_reward_item = newsletter_crown
+			has_sp5_dlc_triggers = yes
+		}
+	}
+
+    add_accessory_modifiers = {
+        gene = headgear
+        template = ccp9_celestial_court_headgear
+        is_valid_custom = {
+			has_cp9_dlc_trigger = yes
+		} 
+    }
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp7_emishi_nivkh_headgear
+		is_valid_custom = {
+			has_cp7_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp7_asian_conical_headgear
+		is_valid_custom = {
+			has_cp7_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_chinese_headgear
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_japanese_headgear
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_korean_headgear
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_southeast_headgear
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_ainu_headgear
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_uyghur_headgear
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}		
+	}		
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = tgp_sino_iranian_headgear
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}		
+	}		
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = khitan_karluk_headgear
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = mpo_mongol_headgear
+		is_valid_custom = {
+			has_mpo_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = sp4_royalty_headgears
+		is_valid_custom = {
+			has_sp4_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp4_sami_headgear
+		is_valid_custom = {
+			has_cp4_dlc_trigger = yes
+		}	
+	}	
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = ccp4_khanty_headgear
+		is_valid_custom = {
+			has_cp4_dlc_trigger = yes
+		}	
+	}	
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = pol_west_slav_headgear
+		is_valid_custom = {
+			has_pol_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = fp3_iranian_common
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = fp3_iranian_high_nobility
+		is_valid_custom = {
+			OR = {
+			    has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = eastern_turkic_headgear
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = western_turkic_headgear
+		is_valid_custom = {
+			has_fp3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = seljuk_turkic_headgear
+		is_valid_custom = {
+			has_fp3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = headgear
+		template = byzantine_low_nobility
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes   # Has DLC items in it so it needs the trigger, or needs to be split out into it's own thing with a DLC trigger
 		}
 	}
 
@@ -1260,215 +1829,26 @@ custom_headgear = {
 	}		
 
 	add_accessory_modifiers = {
+		gene = headgear
+		template = renov_roman_headgear
+	}
+
+}
+
+custom_headgear_2 = {
+	usage = customization
+	interface_position = 10
+
+	add_accessory_modifiers = {
 		gene = headgear_2
 		template = no_headgear
 	}	
 
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_western_war
-	}
+}
 
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_crusades_western
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_northern
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_hungarian
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_turkic
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_ruthenian
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_slavic
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_latin
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_iberian
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_mena_war
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_andalusian_war
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_egyptian_common
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_oghuz
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_iranian
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_african_nobility
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_east_african_nobility
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_east_african_crowns
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_african_war
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_javanese
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_indian
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_religious
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_egyptian_common
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_mena_war
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_mena_war_high
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_iranian_common
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_iranian_war_high_medieval
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_oghuz_low_nobility
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_oghuz_high_nobility
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_turkic_royalty
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_turkic_war
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_turkic_war_fullplate
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_african_nobility
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_east_african_nobility
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_east_african_crowns
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_african_war
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_indian_high_nobility
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_indian_war
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_javanese
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_laurel
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear_2
-		template = cfp_fantasy_witches
-		is_valid_custom = {
-			OR = {
-				has_game_rule = barbershop_cfp_fantasy
-				has_game_rule = ai_cfp_fantasy
-			}
-		}
-	}
+custom_additive_headgear = {
+	usage = customization
+	interface_position = 11
 
 	add_accessory_modifiers = {
 		gene = additive_headgear
@@ -1515,14 +1895,5 @@ custom_headgear = {
 		template = pol_crown
 	}
 
-	add_accessory_modifiers = {
-		gene = headgear
-		template = renov_roman_headgear
-	}
-
-	add_accessory_modifiers = {
-		gene = headgear
-		template = renov_roman_additive_headgear
-	}
-
 }
+

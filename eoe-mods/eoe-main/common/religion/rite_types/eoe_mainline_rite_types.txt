@@ -1,0 +1,84 @@
+﻿imperial_rite = {
+	name = imperial_rite
+	desc = imperial_rite_desc
+	faith = roman_pagan_faith
+
+	color = { 117 64 105 }
+	icon = imperial
+
+    tenets = {
+		tenet_jupiter
+		tenet_pantheon_syncretism
+		tenet_renovatio_imperii
+    }
+	doctrines = {
+		doctrine_temporal_head
+		doctrine_theocracy_lay_clergy
+		doctrine_clerical_function_taxation
+        special_doctrine_is_hellenic_faith
+	}
+    #localization = { # Doesn't work for some reason
+	#	ReligiousHeadName = imperial_religious_head_title
+    #    ReligiousHeadNameFemale = imperial_religious_head_title_female
+    #    ReligiousHeadTitleName = imperial_religious_head_title_name
+    #}
+}
+
+sol_invictus = {
+	name = sol_invictus
+	desc = sol_invictus_desc
+	faith = solar_faith
+
+	color = { 1.0 0.45 0.0 }
+	icon = sol_invictus
+
+	tenets = {
+		tenet_helios_sol_invictus
+		tenet_renovatio_imperii
+		tenet_imperator
+	}
+	doctrines = {
+		doctrine_temporal_head
+		doctrine_theocracy_lay_clergy
+		doctrine_pluralism_righteous
+		doctrine_clerical_function_taxation
+		doctrine_henotheist
+        special_doctrine_is_hellenic_faith
+	}
+}
+
+mystery_eleusis = {
+	name = mystery_eleusis
+	desc = mystery_eleusis_desc
+	faith = mystery_cults
+
+	color = { 22 65 124 }
+	icon = eoe_eleusis
+
+	tenets = {
+		tenet_ceres
+		tenet_polis
+		tenet_sophrosynia
+	}
+	doctrines = {
+        special_doctrine_is_hellenic_faith
+	}
+}
+
+indo_hellenism = {
+	name = indo_hellenism
+	desc = indo_hellenism_desc
+	faith = eastern_hellenism
+
+	color = { 240 134 80 }
+	icon = indo_hellenic 
+
+	tenets = {
+		tenet_eastern_syncretism
+		tenet_herakles_buddhist
+		tenet_esotericism
+	}
+	doctrines = {
+		doctrine_mythic_literary
+	}
+}

@@ -3,11 +3,11 @@
 	
 	# Misc
 	culture = kurdish
-	religion = nestorian
+	rite = nestorian
 	
 	# History
-	867.1.1 = { religion = ashari }
-	1200.1.1 = { religion = yazidi }
+	867.1.1 = { rite = hanafi }
+	1200.1.1 = { rite = yazidi }
 
 }
 
@@ -16,11 +16,11 @@
 	
 	# Misc
 	culture = assyrian
-	religion = nestorian
+	rite = nestorian
 	
 	# History
-	1120.1.1 = { religion = ashari }
-	1200.1.1 = { religion = yazidi }
+	1120.1.1 = { rite = hanafi }
+	1200.1.1 = { rite = yazidi }
 
 }
 
@@ -29,11 +29,12 @@
 	
 	# Misc
 	culture = kurdish
-	religion = nestorian
+	rite = nestorian
+	holding = church_holding
 	
 	# History
-	867.1.1 = { religion = ashari }
-	1200.1.1 = { religion = yazidi }
+	867.1.1 = { rite = hanafi }
+	1200.1.1 = { rite = yazidi }
 
 }
 
@@ -42,7 +43,7 @@
 	
 	# Misc
 	culture = kurdish
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 
@@ -53,7 +54,7 @@
 	
 	# Misc
 	culture = kurdish
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 
@@ -62,7 +63,7 @@
 # 4815 - HAKKARI
 4815 = {	# Misc
 	culture = assyrian
-	religion = nestorian
+	rite = nestorian
 	
 	# History
 	
@@ -74,7 +75,7 @@
 	
 	# Misc
 	culture = kurdish
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 
@@ -85,7 +86,7 @@
 	
 	# Misc
 	culture = kurdish
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 
@@ -96,11 +97,11 @@
 	
 	# Misc
 	culture = kurdish
-	religion = nestorian
+	rite = nestorian
 	
 	# History
-	867.1.1 = { religion = ashari }
-	1200.1.1 = { religion = yazidi }
+	867.1.1 = { rite = hanafi }
+	1200.1.1 = { rite = yazidi }
 
 }
 
@@ -109,11 +110,11 @@
 	
 	# Misc
 	culture = kurdish
-	religion = nestorian
+	rite = nestorian
 	
 	# History
-	867.1.1 = { religion = ashari }
-	1200.1.1 = { religion = yazidi }
+	867.1.1 = { rite = hanafi }
+	1200.1.1 = { rite = yazidi }
 
 }
 
@@ -122,11 +123,11 @@
 	
 	# Misc
 	culture = kurdish
-	religion = nestorian
+	rite = nestorian
 	
 	# History
-	867.1.1 = { religion = ashari }
-	1200.1.1 = { religion = yazidi }
+	867.1.1 = { rite = hanafi }
+	1200.1.1 = { rite = yazidi }
 
 }
 
@@ -135,11 +136,11 @@
 	
 	# Misc
 	culture = kurdish
-	religion = nestorian
+	rite = nestorian
 	
 	# History
-	867.1.1 = { religion = ashari }
-	1200.1.1 = { religion = yazidi }
+	867.1.1 = { rite = hanafi }
+	1200.1.1 = { rite = yazidi }
 
 }
 
@@ -148,7 +149,7 @@
 	
 	# Misc
 	culture = assyrian
-	religion = nestorian
+	rite = nestorian
 	holding = castle_holding
 	# History
 	1066.1.1 = {
@@ -158,8 +159,8 @@
 			pastures_01
 		}
 	}
-	1120.1.1 = { religion = ashari }
-	1200.1.1 = { religion = yazidi }
+	1120.1.1 = { rite = hanafi }
+	1200.1.1 = { rite = yazidi }
 
 }
 
@@ -168,11 +169,11 @@
 	
 	# Misc
 	culture = kurdish
-	religion = nestorian
+	rite = nestorian
 	
 	# History
-	867.1.1 = { religion = ashari }
-	1200.1.1 = { religion = yazidi }
+	867.1.1 = { rite = hanafi }
+	1200.1.1 = { rite = yazidi }
 
 }
 
@@ -181,7 +182,7 @@
 	
 	# Misc
 	culture = kurdish
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 
@@ -192,17 +193,17 @@
 	
 	# Misc
 	culture = levantine
-	religion = nestorian
+	rite = nestorian
 	
 	# History
-	867.1.1 = { religion = ashari }
+	867.1.1 = { rite = hanafi }
 
 }
 
 # 4845 - NASIBIN
 4845 = {	# Misc
 	culture = kurdish
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 	
@@ -212,12 +213,12 @@
 # 4848 - SINJAR
 4848 = {	#Misc
 	culture = assyrian
-	religion = nestorian
+	rite = nestorian
 	
 	# History
 	1120.1.1 = {
 		culture = levantine
-		religion = ashari
+		rite = hanafi
 	}
 
 }
@@ -231,8 +232,8 @@
 	
 	# History
 	1120.1.1 = {
-		culture = levantine
-		religion = ashari
+	    culture = assyrian
+	    rite = nestorian
 	}
 }
 #
@@ -241,10 +242,10 @@
 	
 	# Misc
 	culture = levantine
-	religion = nestorian
+	rite = nestorian
 	
 	# History
-	867.1.1 = { religion = ashari }
+	867.1.1 = { rite = hanafi }
 
 }
 
@@ -253,10 +254,10 @@
 	
 	# Misc
 	culture = levantine
-	religion = nestorian
+	rite = nestorian
 	
 	# History
-	867.1.1 = { religion = ashari }
+	867.1.1 = { rite = hanafi }
 
 }
 
@@ -265,10 +266,10 @@
 	
 	# Misc
 	culture = levantine
-	religion = nestorian
+	rite = nestorian
 	
 	# History
-	867.1.1 = { religion = ashari }
+	867.1.1 = { rite = hanafi }
 
 }
 
@@ -277,7 +278,7 @@
 	
 	#Misc
 	culture = levantine
-	religion = ashari
+	rite = hanafi
 	
 	# History
 
@@ -288,7 +289,7 @@
 	
 	#Misc
 	culture = levantine
-	religion = ashari
+	rite = hanafi
 	
 	# History
 
@@ -297,12 +298,12 @@
 # 4855 - TALL_BASMA
 4855 = {	# Misc
 	culture = armenian
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 	1086.1.1 = {
 		culture = kurdish
-		religion = ashari
+		rite = hanafi
 	}
 
 }
@@ -312,7 +313,7 @@
 	
 	#Misc
 	culture = levantine
-	religion = ashari
+	rite = hanafi
 	
 	# History
 
@@ -323,7 +324,7 @@
 	
 	# Misc
 	culture = kurdish
-	religion = armenian_apostolic
+	rite = armenian_apostolic
 	
 	# History
 
@@ -334,7 +335,8 @@
 	
 	#Misc
 	culture = levantine
-	religion = ashari
+	rite = hanafi
+	holding = church_holding
 	
 	# History
 
@@ -343,12 +345,12 @@
 # 4859 - MAYYAFARIQIN
 4859 = {	# Misc
 	culture = armenian
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 	1086.1.1 = {
 		culture = kurdish
-		religion = ashari
+		rite = hanafi
 	}
 
 }
@@ -358,13 +360,15 @@
 	
 	# Misc
 	culture = armenian
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
-	873.1.1 = { religion = paulician }
-	970.1.1 = { religion = armenian_apostolic }
+	873.1.1 = { rite = paulician_rite }
+	970.1.1 = {
+		rite = armenian_rite
+	}
 	1097.8.26 = {
-		religion = ashari
+		rite = hanafi
 		culture = kurdish
 	}
 
@@ -375,12 +379,12 @@
 	
 	# Misc
 	culture = armenian
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 	1164.1.1 = {
 		culture = kurdish
-		religion = ashari
+		rite = hanafi
 	}
 
 }
@@ -390,12 +394,12 @@
 	
 	# Misc
 	culture = armenian
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 	1164.1.1 = {
 		culture = turkish
-		religion = ashari
+		rite = hanafi
 	}
 
 }
@@ -405,12 +409,12 @@
 	
 	# Misc
 	culture = armenian
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 	1164.1.1 = {
 		culture = kurdish
-		religion = ashari
+		rite = hanafi
 	}
 
 }
@@ -420,12 +424,18 @@
 	
 	# Misc
 	culture = armenian
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
+	867.1.1 = {
+		rite = antiochian_rite
+	}
+	1066.1.1 = {
+		rite = armenian_rite
+	}
 	1144.1.1 = {
 		culture = levantine
-		religion = ashari
+		rite = hanafi
 	}
 
 }
@@ -433,13 +443,13 @@
 # 4870 - HARRAN
 4870 = {	# Misc
 	culture = levantine
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 	1098.1.1 = { culture = armenian }
 	1170.1.1 = {
 		culture = levantine
-		religion = ashari
+		rite = hanafi
 	}
 
 }
@@ -449,12 +459,12 @@
 	
 	# Misc
 	culture = armenian
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 	1164.1.1 = {
 		culture = kurdish
-		religion = ashari
+		rite = hanafi
 	}
 
 }
@@ -464,12 +474,12 @@
 	
 	# Misc
 	culture = armenian
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 	1164.1.1 = {
 		culture = kurdish
-		religion = ashari
+		rite = hanafi
 	}
 
 }
@@ -479,10 +489,13 @@
 	
 	# Misc
 	culture = levantine
-	religion = orthodox
+	rite = roman_rite
 	
 	# History
-	1270.1.1 = { religion = ashari }
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1270.1.1 = { rite = hanafi }
 
 }
 
@@ -491,13 +504,13 @@
 	
 	# Misc
 	culture = levantine
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 	1098.1.1 = { culture = armenian }
 	1170.1.1 = {
 		culture = levantine
-		religion = ashari
+		rite = hanafi
 	}
 
 }
@@ -507,11 +520,16 @@
 	
 	# Misc
 	culture = assyrian # For the Syrian Melkites
-	religion = orthodox
+	rite = armenian_rite
 	
-	# History
+	867.1.1 = {
+		rite = antiochian_rite
+	}
+	1066.1.1 = {
+		rite = armenian_rite
+	}
 	1120.1.1 = { culture = levantine }
-	1270.1.1 = { religion = ashari }
+	1270.1.1 = { rite = hanafi }
 
 }
 
@@ -520,7 +538,7 @@
 	
 	# Misc
 	culture = levantine
-	religion = ashari
+	rite = hanafi
 	
 	# History
 
@@ -531,7 +549,7 @@
 	
 	# Misc
 	culture = levantine
-	religion = ashari
+	rite = hanafi
 	
 	# History
 
@@ -542,13 +560,13 @@
 	
 	# Misc
 	culture = levantine
-	religion = armenian_apostolic
+	rite = armenian_rite
 	
 	# History
 	1098.1.1 = { culture = armenian }
 	1170.1.1 = {
 		culture = levantine
-		religion = ashari
+		rite = hanafi
 	}
 
 }
@@ -558,7 +576,7 @@
 	
 	#Misc
 	culture = levantine
-	religion = ashari
+	rite = hanafi
 	
 	# History
 
@@ -569,7 +587,7 @@
 	
 	#Misc
 	culture = levantine
-	religion = ashari
+	rite = hanafi
 	
 	# History
 
@@ -580,7 +598,7 @@
 	
 	#Misc
 	culture = levantine
-	religion = ashari
+	rite = hanafi
 	
 	# History
 
@@ -591,7 +609,7 @@
 	
 	#Misc
 	culture = levantine
-	religion = ashari
+	rite = hanafi
 	
 	# History
 
@@ -602,7 +620,7 @@
 	
 	# Misc
 	culture = levantine
-	religion = nestorian
+	rite = nestorian
 	
 	# History
 	
@@ -612,27 +630,27 @@
 # 4885 - HADITHAT-ANA
 4885 = {	# Misc
 	culture = levantine
-	religion = azariqa
+	rite = azariqa
 	
 	# History
-	870.1.1 = { religion = ashari }
+	870.1.1 = { rite = hanafi }
 }
 
 # 4886 - AL-HADITHA-FURAT
 4886 = {	# Misc
 	culture = levantine
-	religion = azariqa
+	rite = azariqa
 	holding = castle_holding
 	
 	# History
 	867.1.1 = {
-		# Just to make the Azariqas last a little longer.
+		# Just to make the kharijites last a little longer.
 		buildings = {
 			watchtowers_02
 			military_camps_02
 		}
 	}
-	870.1.1 = { religion = ashari }
+	870.1.1 = { rite = hanafi }
 
 }
 
@@ -641,7 +659,7 @@
 	
 	# Misc
 	culture = levantine
-	religion = nestorian
+	rite = nestorian
 	
 	# History
 
@@ -652,7 +670,7 @@
 	
 	# Misc
 	culture = levantine
-	religion = nestorian
+	rite = nestorian
 	
 	# History
 	
@@ -662,7 +680,7 @@
 # 4889 - AL-RAHBA
 4889 = {	# Misc
 	culture = levantine
-	religion = ashari
+	rite = hanafi
 	
 	# History
 	
@@ -674,7 +692,7 @@
 	
 	# Misc
 	culture = levantine
-	religion = ashari
+	rite = hanafi
 	
 	# History
 

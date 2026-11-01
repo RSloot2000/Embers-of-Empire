@@ -8,5 +8,5 @@ tags={
 	"Map"
 }
 name="EoE + Immersive Toponyms"
-supported_version="1.19.0.6"
+supported_version="1.20.1.1"
 remote_file_id="3679849283"

@@ -3,7 +3,7 @@
 naples = {
 	county = c_napoli
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_naples_effect_name
 		stewardship = 1
 		coastal_advantage = 5
@@ -13,7 +13,7 @@ naples = {
 milan = {
 	county = c_lombardia
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_milan_effect_name
 		development_growth_factor = 0.15
 	}
@@ -22,7 +22,7 @@ milan = {
 roma = {
 	county = c_roma
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_roma_effect_name
 		development_growth_factor = 0.1
 		cultural_head_fascination_mult = 0.1
@@ -33,7 +33,7 @@ aternum = {
 	county = c_lanciano
 	barony = b_cluieli
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_aternum_effect_name
 		holy_order_hire_cost_mult = -0.5
 	}
@@ -42,9 +42,47 @@ aternum = {
 ravenna = {
 	county = c_ravenna
 	
-	character_modifier = {
-		name = holy_site_ravenna_effect_name
-		church_holding_build_gold_cost = -0.25
+	county_holder_character_modifier = {
+		knight_effectiveness_mult = 0.05
+	}
+
+	county_modifier_scaled = {
+		scale = holy_site_total_artifact_rarity
+		build_speed = -0.01
+		defender_holding_advantage = 0.5
+	}
+
+	faith_character_modifier = {
+		prowess_per_piety_level = 1
+	}
+
+	faith_character_modifier_scaled = {
+		scale = holy_site_total_artifact_rarity
+		knight_effectiveness_mult = 0.015
+		monthly_prestige_gain_mult = 0.01
+	}
+}
+
+cyprus = {
+	county = c_nicosia
+
+	county_holder_character_modifier = {
+		fertility = 0.05
+	}
+	
+	county_modifier_scaled = {
+		scale = holy_site_total_artifact_rarity
+		county_fertility_growth_mult = 0.01
+	}
+
+	faith_character_modifier = {
+		fertility = 0.1
+	}
+
+	faith_character_modifier_scaled = {
+		scale = holy_site_total_artifact_rarity
+		fertility = 0.01
+		monthly_lifestyle_xp_gain_mult = 0.01
 	}
 }
 
@@ -54,35 +92,50 @@ risinium = {
 	county = c_travunia
 	barony = b_risan
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_risinium_effect_name
 		embarkation_cost_mult = -0.2
 		monthly_war_income_mult = 0.1
 	}
 }
 
-carthage = {
-	county = c_tunis
-	barony = b_tunis
-	
-	character_modifier = {
-		name = holy_site_carthage_effect_name
-		#same_faith_opinion = 10
-		#dread_baseline_add = 10
-		naval_movement_speed_mult = 0.25
-		embarkation_cost_mult = -0.2
-	}
-}
+#carthage = {
+#	county = c_tunis
+#	barony = b_tunis
+#	
+#	faith_character_modifier = {
+#		name = holy_site_carthage_effect_name
+#		#same_faith_opinion = 10
+#		#dread_baseline_add = 10
+#		naval_movement_speed_mult = 0.25
+#		embarkation_cost_mult = -0.2
+#	}
+#}
 
 ephesos = {
 	county = c_ionia
 	barony = b_ephesos
 	
-	character_modifier = {
+	county_holder_character_modifier = {
+		prowess = 1
+	}
+
+	county_modifier_scaled = {
+		scale = holy_site_total_artifact_rarity
+		development_growth_factor = 0.01
+		monthly_county_control_growth_factor = 0.01
+	}
+
+	faith_character_modifier = {
 		name = holy_site_ephesos_effect_name
 		#same_faith_opinion = 10
 		prowess_per_piety_level = 1
 		martial = 2
+	}
+
+	faith_character_modifier_scaled = {
+		scale = holy_site_total_artifact_rarity
+		monthly_prestige_gain_mult = 0.01
 	}
 }
 
@@ -90,7 +143,7 @@ oenoanda = {
 	county = c_caria
 	barony = b_telmessos
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_oenoanda_effect_name
 		different_faith_county_opinion_mult = -0.15
 		stress_gain_mult = -0.15
@@ -99,7 +152,7 @@ oenoanda = {
 
 harran = {
 	county = c_harran
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_harran_effect_name
 		monthly_lifestyle_xp_gain_mult = 0.05
 		learning = 1
@@ -111,7 +164,7 @@ harran = {
 siwa = {
 	county = c_siwa
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_siwa_effect_name
 		learning_per_piety_level = 1
 		same_faith_opinion = 10
@@ -121,7 +174,7 @@ siwa = {
 thebes = {
 	county = c_qus
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_thebes_effect_name
 		monthly_piety_gain_mult = 0.05
 	}
@@ -133,7 +186,7 @@ causeaway = {
 	county = c_inner_hebrides
 	barony = b_arran
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_fortriu_effect_name
 		embarkation_cost_mult = -0.75
 		naval_movement_speed_mult = 0.25
@@ -150,7 +203,7 @@ fortriu = {
 	county = c_moray
 	# barony = b_moray # No such barony
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_fortriu_effect_name
 		monthly_county_control_growth_factor = 0.1
 		dread_baseline_add = 5
@@ -164,7 +217,7 @@ stonehenge = {
 	county = c_wiltshire
 	barony = b_salisbury
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_stonehenge_effect_name
 		monthly_piety_gain_mult = 0.2
 		dread_baseline_add = 5
@@ -175,7 +228,7 @@ anglesey = {
 	county = c_anglesey
 	# barony = b_anglesey # No such barony
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_ynis_mon_effect_name
 		fertility = 0.1
 	}
@@ -185,7 +238,7 @@ hexham = {
 	county = c_northumberland
 	barony = b_hexham
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_hadrians_wall_effect_name
 		defender_advantage = 5
 		diplomacy = 1
@@ -196,7 +249,7 @@ tara = {
 	county = c_dublin
 	barony = b_dublin
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_tara_effect_name
 		monthly_county_control_growth_factor = 0.1
 		dread_baseline_add = 5
@@ -209,7 +262,7 @@ tara = {
 dijon = {
 	county = c_dijon
 
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_dijon_effect_name
 		close_relative_opinion = 5
 		monthly_piety_gain_mult = 0.1
@@ -219,7 +272,7 @@ dijon = {
 orleans = {
 	county = c_orleans
 
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_orleans_effect_name
 		retreat_losses = -0.2
 		levy_reinforcement_rate_same_faith = 0.2
@@ -229,7 +282,7 @@ orleans = {
 auvergne = {
 	county = c_auvergne
 
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_auvergne_effect_name
 		martial = 1
 		learning = 1
@@ -240,7 +293,7 @@ auvergne = {
 lombardia = {
 	county = c_lombardia
 
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_lombardia_effect_name
 		councillor_opinion = 5
 		county_opinion_add = 5
@@ -250,7 +303,7 @@ lombardia = {
 yperen = {
 	county = c_yperen
 
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_yperen_effect_name
 		monthly_tyranny = -0.1
 		tyranny_gain_mult = -0.2
@@ -261,7 +314,7 @@ brigantium = {
 	county = c_coruna
 	barony = b_corunna
 	
-	character_modifier = {
+	faith_character_modifier = {
 		domain_tax_mult = 0.01
 		vassal_tax_contribution_mult = 0.03
 	}
@@ -272,7 +325,7 @@ baduhena = {
 	county = c_oldenburg
 	barony = b_leer
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_baduhena_effect_name
 		diplomacy_per_piety_level = 1
 	}
@@ -281,7 +334,7 @@ nerthus = {
 	county = c_sjaelland
 	barony = b_roskilde
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_nerthus_effect_name
 		fertility = 0.10
 		monthly_lifestyle_xp_gain_mult = 0.15
@@ -291,7 +344,7 @@ semnones = {
 	county = c_luneburg
 	barony = b_celle
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_semnones_effect_name
 		dread_baseline_add = 5
 	}
@@ -300,7 +353,7 @@ irminsul = {
 	county = c_wittenberg
 	barony = b_wittenberg
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_irminsul_effect_name
 		prowess_per_piety_level = 1
 		max_combat_roll = 4
@@ -310,7 +363,7 @@ oium = {
 	county = c_oleshye
 	barony = b_oleshye
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_oium_effect_name
 		levy_size = 0.05
 		monthly_county_control_growth_factor = 0.1
@@ -320,7 +373,7 @@ gotland = {
 	county = c_gutland
 	# barony = b_wisbu # No such barony
 	
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_gotland_effect_name
 		different_culture_opinion = 10
 		cultural_head_acceptance_gain_mult = 0.15
@@ -331,7 +384,7 @@ esztergom = {
 	county = c_esztergom
 	barony = b_esztergom
 
-	character_modifier = {
+	faith_character_modifier = {
 		name = holy_site_esztergom_effect_name
 		county_opinion_add = 10
 	}
@@ -341,7 +394,7 @@ alesia = {
 	county = c_tonnerrois
 	barony = b_montbard
 
-	character_modifier = {
+	faith_character_modifier = {
 		monthly_prestige_gain_mult = 0.1
 	}
 	parameters = {
@@ -352,7 +405,7 @@ alesia = {
 vannes = {
 	county = c_vannes
 
-	character_modifier = {
+	faith_character_modifier = {
 		martial_per_piety_level = 1
 	}
 }
@@ -360,9 +413,29 @@ vannes = {
 zherkovo = {
 	county = c_zherkovo
 
-	character_modifier = {
+	parameters = {
+		wadi_el_milk_conversion_resistance_bonus # 50% County Conversion Resistance
+	}
+
+	county_holder_character_modifier = {
 		different_faith_opinion = 10
 		county_opinion_add = 5
 		learning = 1
+	}
+
+	county_modifier_scaled = {
+		scale = holy_site_total_artifact_rarity
+		monthly_county_control_growth_factor = 0.01
+	}
+
+	faith_character_modifier = {
+		same_faith_opinion = 5
+		monthly_piety_gain_mult = 0.05
+	}
+
+	faith_character_modifier_scaled = {
+		scale = holy_site_total_artifact_rarity
+		different_faith_opinion = 0.5
+		monthly_piety_gain_mult = 0.01
 	}
 }

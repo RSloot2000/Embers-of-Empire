@@ -1,0 +1,36 @@
+﻿hellenic_pagan = {
+	main_rite = hellenic_pagan
+	historical = yes
+
+	faith_details = {
+		religion = hellenism_religion
+		color = { 0.6 0.1 0.1 }
+		icon = classic_hellenic_laurel
+		#reformed_icon = hellenic_reformed
+	}
+
+	eminent_holy_sites = {
+		athens
+		olympus
+	}
+
+	holy_sites = {
+		ephesos
+		alexandria
+		cyprus
+	}
+
+	tenets = {
+		tenet_astrology
+		tenet_polis
+		tenet_esotericism
+	}
+
+	doctrines = {
+		doctrine_pilgrimage_local_rites
+		special_doctrine_is_hellenic_faith
+	}
+
+	# TODO_PAM_DESIGN TIT-72804
+	cultures = { greek roman ancient_egyptian trojan macedonian carthaginian }
+}

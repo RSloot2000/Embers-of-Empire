@@ -34,8 +34,8 @@
 	#house_coa_mask_scale = { 0.85 0.85 }
 
 	ethnicities = {
-		10 = mediterranean
-		10 = mediterranean_byzantine
+		50 = mediterranean
+		50 = mediterranean_byzantine
 	}
 }
 
@@ -74,7 +74,7 @@ illyro_roman = {
 	house_coa_frame = house_frame_05
 
 	ethnicities = {
-		10 = mediterranean
+		100 = mediterranean
 	}
 }
 
@@ -113,7 +113,7 @@ hispano_roman = {
 	house_coa_frame = house_frame_05
 
 	ethnicities = {
-		10 = mediterranean
+		100 = mediterranean
 	}
 }
 
@@ -152,7 +152,7 @@ gallo_roman = {
 	house_coa_frame = house_frame_05
 
 	ethnicities = {
-		10 = mediterranean
+		100 = mediterranean
 	}
 }
 
@@ -280,7 +280,7 @@ rhaetio_roman = {
 	house_coa_frame = house_frame_05
 
 	ethnicities = {
-		10 = mediterranean
+		100 = mediterranean
 	}
 }
 
@@ -313,7 +313,7 @@ thracio_roman = {
 	house_coa_frame = house_frame_05
 
 	ethnicities = {
-		10 = mediterranean
+		100 = mediterranean
 	}
 }
 
@@ -346,7 +346,7 @@ italian = {
 	house_coa_mask_scale = { 0.85 0.85 }
 
 	ethnicities = {
-		10 = mediterranean
+		100 = mediterranean
 	}
 }
 
@@ -379,7 +379,7 @@ cisalpine = {
 	house_coa_mask_scale = { 0.85 0.85 }
 
 	ethnicities = {
-		10 = mediterranean
+		100 = mediterranean
 	}
 }
 
@@ -398,6 +398,8 @@ sardinian = {
 	traditions = {
 		tradition_stalwart_defenders
 		tradition_isolationist
+		tradition_ancient_miners
+		tradition_hill_dwellers
 	}
 	
 	name_list = name_list_sardinian
@@ -411,7 +413,7 @@ sardinian = {
 	house_coa_mask_scale = { 0.85 0.85 }
 
 	ethnicities = {
-		10 = mediterranean
+		100 = mediterranean
 	}
 }
 
@@ -446,7 +448,7 @@ sicilian = {
 	house_coa_mask_scale = { 0.85 0.85 }
 
 	ethnicities = {
-		10 = mediterranean
+		100 = mediterranean
 	}	
 }
 
@@ -480,7 +482,7 @@ lombard = { #Italo-Lombards
 	house_coa_mask_scale = { 0.85 0.85 }
 
 	ethnicities = {
-		10 = mediterranean
+		100 = mediterranean
 	}
 }
 
@@ -514,6 +516,6 @@ langobard = { #Germanic Ancestor culture
 	house_coa_mask_scale = { 0.85 0.85 }
 
 	ethnicities = {
-		10 = mediterranean
+		100 = mediterranean
 	}
 }

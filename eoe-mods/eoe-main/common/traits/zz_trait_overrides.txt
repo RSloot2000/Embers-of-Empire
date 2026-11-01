@@ -1,0 +1,418 @@
+﻿lifestyle_blademaster = {
+	category = lifestyle
+	icon = blademaster.dds
+
+	# Modifiers
+	negate_health_penalty_add = 0.25
+	prowess = 3
+	culture_modifier = {
+		parameter = trait_county_opinion_modifiers
+		county_opinion_add = 2
+	}
+	culture_modifier = {
+		parameter = blademaster_trait_bonuses
+		attraction_opinion = 5
+		monthly_prestige = 0.25
+	}
+	culture_modifier = {
+		parameter = blademaster_traits_give_learning
+		learning = 2
+	}
+    rite_modifier = {
+		parameter = eoe_blademaster_trait_gives_dread
+		dread_gain_mult = 0.25
+	}
+
+	track = {
+		50 = {
+			negate_health_penalty_add = 0.25
+			prowess = 3
+			culture_modifier = {
+				parameter = trait_county_opinion_modifiers
+				county_opinion_add = 3
+			}
+			culture_modifier = {
+				parameter = blademaster_trait_bonuses
+				attraction_opinion = 5
+				monthly_prestige = 0.25
+			}
+			culture_modifier = {
+				parameter = blademaster_traits_give_learning
+				learning = 2
+			}
+            rite_modifier = {
+		        parameter = eoe_blademaster_trait_gives_dread
+		        dread_gain_mult = 0.25
+	        }
+		}
+		100 = {
+			negate_health_penalty_add = 0.5
+			prowess = 6
+
+			culture_modifier = {
+				parameter = trait_county_opinion_modifiers
+				county_opinion_add = 5
+			}
+
+			culture_modifier = {
+				parameter = blademaster_trait_bonuses
+				attraction_opinion = 5
+				monthly_prestige = 0.5
+			}
+
+			culture_modifier = {
+				parameter = blademaster_traits_give_learning
+				learning = 2
+			}
+            rite_modifier = {
+		        parameter = eoe_blademaster_trait_gives_dread
+		        dread_gain_mult = 0.25
+	        }
+		}
+	}
+
+	ruler_designer_cost = 20
+
+	# Loc
+	name = {
+		first_valid = {
+			#Legendary Blademaster
+			triggered_desc = {
+				trigger = {
+					exists = this
+					has_trait_xp = {
+						trait = lifestyle_blademaster
+						value >= 100
+					}
+				}
+				desc = trait_blademaster_3
+			}
+			#Blademaster
+			triggered_desc = {
+				trigger = {
+					exists = this
+					has_trait_xp = {
+						trait = lifestyle_blademaster
+						value >= 50
+					}
+				}
+				desc = trait_blademaster_2
+			}
+			#Aspiring Blademaster
+			desc = trait_blademaster_1
+		}
+	}
+
+	# Loc
+	desc = {
+		first_valid = {
+			#The trait can never go higher than the first level if it's not assigned to a character
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_blademaster_1_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait_xp = {
+						trait = lifestyle_blademaster
+						value >= 100
+					}
+				}
+				desc = trait_blademaster_3_character_desc
+			}
+			triggered_desc = {
+				trigger = {
+					has_trait_xp = {
+						trait = lifestyle_blademaster
+						value >= 50
+					}
+				}
+				desc = trait_blademaster_2_character_desc
+			}
+			desc = trait_blademaster_1_character_desc
+		}
+	}
+
+	compatibility = {
+		brave = @pos_compat_low
+		craven = @neg_compat_low
+	}
+}
+
+unyielding_defender = {
+
+	category = commander
+	flag = commander_trait_flag
+
+	#defender_advantage = 10
+	hard_casualty_modifier = -0.1
+
+	culture_modifier = {
+		parameter = winter_trait_bonuses
+		winter_advantage = 1
+	}
+
+	culture_modifier = {
+		parameter = forest_trait_bonuses
+		forest_min_combat_roll = 1
+		taiga_min_combat_roll = 1
+	}
+
+	culture_modifier = {
+		parameter = jungle_trait_bonuses
+		jungle_min_combat_roll = 1
+	}
+
+	culture_modifier = {
+		parameter = mountain_trait_bonuses
+		mountains_advantage = 1
+		desert_mountains_advantage = 1
+	}
+
+	rite_modifier = {
+		parameter = tenet_mountain_worship_trait_bonuses
+		mountains_advantage = 1
+		desert_mountains_advantage = 1
+	}
+
+	culture_modifier = {
+		parameter = dry_trait_bonuses
+		drylands_min_combat_roll = 1
+		desert_min_combat_roll = 1
+	}
+
+	culture_modifier = {
+		parameter = hill_trait_bonuses
+		hills_min_combat_roll = 1
+	}
+    rite_modifier = {
+		parameter = eoe_unyielding_defender_trait_gives_learning
+		learning = 2
+	}
+
+	ruler_designer_cost = 25
+
+	track = {
+		33 = {
+			hard_casualty_modifier = -0.1
+			culture_modifier = {
+				parameter = winter_trait_bonuses
+				winter_advantage = 1
+			}
+			culture_modifier = {
+				parameter = forest_trait_bonuses
+				forest_min_combat_roll = 1
+				taiga_min_combat_roll = 1
+			}
+			culture_modifier = {
+				parameter = jungle_trait_bonuses
+				jungle_min_combat_roll = 1
+			}
+			culture_modifier = {
+				parameter = mountain_trait_bonuses
+				mountains_advantage = 1
+				desert_mountains_advantage = 1
+			}
+
+			rite_modifier = {
+				parameter = tenet_mountain_worship_trait_bonuses
+				mountains_advantage = 1
+				desert_mountains_advantage = 1
+			}
+			culture_modifier = {
+				parameter = dry_trait_bonuses
+				drylands_min_combat_roll = 1
+				desert_min_combat_roll = 1
+			}
+			culture_modifier = {
+				parameter = hill_trait_bonuses
+				hills_min_combat_roll = 1
+			}
+            rite_modifier = {
+		        parameter = eoe_unyielding_defender_trait_gives_learning
+		        learning = 2
+	        }
+		}
+		66 = {
+			advantage = 1
+			hard_casualty_modifier = -0.1
+			culture_modifier = {
+				parameter = winter_trait_bonuses
+				winter_advantage = 1
+			}
+			culture_modifier = {
+				parameter = forest_trait_bonuses
+				forest_min_combat_roll = 1
+				taiga_min_combat_roll = 1
+			}
+			culture_modifier = {
+				parameter = jungle_trait_bonuses
+				jungle_min_combat_roll = 1
+			}
+			culture_modifier = {
+				parameter = mountain_trait_bonuses
+				mountains_advantage = 1
+				desert_mountains_advantage = 1
+			}
+
+			rite_modifier = {
+				parameter = tenet_mountain_worship_trait_bonuses
+				mountains_advantage = 1
+				desert_mountains_advantage = 1
+			}
+			culture_modifier = {
+				parameter = dry_trait_bonuses
+				drylands_min_combat_roll = 1
+				desert_min_combat_roll = 1
+			}
+			culture_modifier = {
+				parameter = hill_trait_bonuses
+				hills_min_combat_roll = 1
+			}
+            rite_modifier = {
+		        parameter = eoe_unyielding_defender_trait_gives_learning
+		        learning = 2
+	        }
+		}
+		100 = {
+			advantage = 2
+			martial = 1
+			hard_casualty_modifier = -0.1
+			culture_modifier = {
+				parameter = winter_trait_bonuses
+				winter_advantage = 1
+			}
+			culture_modifier = {
+				parameter = forest_trait_bonuses
+				forest_min_combat_roll = 1
+				taiga_min_combat_roll = 1
+			}
+			culture_modifier = {
+				parameter = jungle_trait_bonuses
+				jungle_min_combat_roll = 1
+			}
+			culture_modifier = {
+				parameter = mountain_trait_bonuses
+				mountains_advantage = 1
+				desert_mountains_advantage = 1
+			}
+
+			rite_modifier = {
+				parameter = tenet_mountain_worship_trait_bonuses
+				mountains_advantage = 1
+				desert_mountains_advantage = 1
+			}
+			culture_modifier = {
+				parameter = dry_trait_bonuses
+				drylands_min_combat_roll = 1
+				desert_min_combat_roll = 1
+			}
+			culture_modifier = {
+				parameter = hill_trait_bonuses
+				hills_min_combat_roll = 1
+			}
+            rite_modifier = {
+		        parameter = eoe_unyielding_defender_trait_gives_learning
+		        learning = 2
+	        }
+		}
+	}
+
+	name = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					exists = this
+					has_trait_xp = {
+						trait = unyielding_defender
+						value >= 100
+					}
+				}
+				desc = trait_unyielding_defender_3
+			}
+			triggered_desc = {
+				trigger = {
+					exists = this
+					has_trait_xp = {
+						trait = unyielding_defender
+						value >= 66
+					}
+				}
+				desc = trait_unyielding_defender_2
+			}
+			triggered_desc = {
+				trigger = {
+					exists = this
+					has_trait_xp = {
+						trait = unyielding_defender
+						value >= 33
+					}
+				}
+				desc = trait_unyielding_defender_1
+			}
+			desc = trait_unyielding_defender
+		}
+	}
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_unyielding_defender_desc
+			}
+			desc = trait_unyielding_defender_character_desc
+		}
+	}
+}
+
+lifestyle_gardener = {
+	category = lifestyle
+	icon = gardener.dds
+
+	stewardship = 2
+	stress_gain_mult = -0.2
+	courtier_and_guest_opinion = 10
+
+	culture_modifier = { #for FP3's "Irrigation Expert" tradition
+		parameter = innovative_traits_more_valued
+		drylands_tax_mult = 0.1
+		desert_tax_mult = 0.1
+		desert_mountains_tax_mult = 0.1
+	}
+
+	ruler_designer_cost = 50
+
+	# Loc
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = lifestyle_gardener_desc
+			}
+			desc = lifestyle_gardener_character_desc
+		}
+	}
+
+	# AI Values
+	ai_rationality = 10
+
+	compatibility = {
+		lifestyle_gardener = @pos_compat_medium
+		lifestyle_herbalist = @pos_compat_medium
+		erudite = @pos_compat_medium
+		architect = @pos_compat_low
+	}
+
+	rite_modifier = {
+		parameter = eoe_gardener_gives_piety
+		monthly_piety = 0.5
+	}
+}
+
+

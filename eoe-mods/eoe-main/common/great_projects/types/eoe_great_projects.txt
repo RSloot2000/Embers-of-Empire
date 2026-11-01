@@ -80,7 +80,7 @@ eoe_restore_palatine_hill = {
 		}	
 	}
 	on_complete = {
-		great_project_notify_completion = { CHARACTER = scope:owner }
+		#great_project_notify_completion = { CHARACTER = scope:owner }
 		scope:owner = {
 			trigger_event = eoe_restore_palatine_hill.0006
 		}
@@ -261,8 +261,8 @@ eoe_restore_temple_of_jupiter = {
 				has_religion = religion:hellenism_religion
 				has_religion = religion:druidism_religion
 				has_religion = religion:germanic_religion
-				faith = {
-					has_doctrine = tenet_hellenic_syncretism
+				rite = {
+					rite_has_tenet = tenet_hellenic_syncretism
 				}
 			}
 		}
@@ -303,7 +303,7 @@ eoe_restore_temple_of_jupiter = {
 		}
 	}
 	on_complete = {
-		great_project_notify_completion = { CHARACTER = scope:owner }
+		#great_project_notify_completion = { CHARACTER = scope:owner }
 		scope:owner = {
 			trigger_event = eoe_restore_temple_of_jupiter.0006
 		}

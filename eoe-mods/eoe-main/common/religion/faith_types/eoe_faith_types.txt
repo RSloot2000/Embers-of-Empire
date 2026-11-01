@@ -1,0 +1,374 @@
+﻿roman_pagan_faith = {
+	main_rite = imperial_rite
+	historical = yes
+
+	faith_details = {
+		religion = hellenism_religion
+		color = { 0.6 0.1 0.1 }
+		icon = eoe_roman_laurel
+        religious_head = k_imperium
+	}
+
+	eminent_holy_sites = {
+		olympus
+		rome
+        athens
+	}
+
+	holy_sites = {
+		baalbek
+		alexandria
+		carthage
+        constantinople
+        ravenna
+	}
+
+	tenets = {
+		tenet_pantheon_syncretism
+		tenet_renovatio_imperii
+		tenet_jupiter
+	}
+
+	cultures = { roman trojan }
+
+    localization = {
+
+	    #High God Name
+	    HighGodName = romanism_high_god_name
+	    HighGodNamePossessive = romanism_high_god_name_possessive
+	    HighGodNameSheHe = CHARACTER_SHEHE_HE
+	    HighGodHerselfHimself = CHARACTER_HIMSELF
+	    HighGodHerHis = CHARACTER_HERHIS_HIS
+	    HighGodNameAlternate = romanism_high_god_name_alternate
+	    HighGodNameAlternatePossessive = romanism_high_god_name_alternate_possessive
+
+	    #Creator
+	    CreatorName = romanism_creator_god_name
+	    CreatorNamePossessive = romanism_creator_god_name_possessive
+	    CreatorSheHe = CHARACTER_SHEHE_HE
+	    CreatorHerHis = CHARACTER_HERHIS_HIS
+	    CreatorHerHim = CHARACTER_HERHIM_HIM
+
+	    #HealthGod
+	    HealthGodName = romanism_health_god_name
+	    HealthGodNamePossessive = romanism_health_god_name_possessive
+	    HealthGodSheHe = CHARACTER_SHEHE_HE
+	    HealthGodHerHis = CHARACTER_HERHIS_HIS
+	    HealthGodHerHim = CHARACTER_HERHIM_HIM
+		
+	    #FertilityGod
+	    FertilityGodName = romanism_fertility_god_name
+	    FertilityGodNamePossessive = romanism_fertility_god_name_possessive
+	    FertilityGodSheHe = CHARACTER_SHEHE_HE
+	    FertilityGodHerHis = CHARACTER_HERHIS_HIS
+	    FertilityGodHerHim = CHARACTER_HERHIM_HIM
+
+	    #WealthGod
+	    WealthGodName = romanism_wealth_god_name
+	    WealthGodNamePossessive = romanism_wealth_god_name_possessive
+	    WealthGodSheHe = CHARACTER_SHEHE_HE
+	    WealthGodHerHis = CHARACTER_HERHIS_HIS
+	    WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+	    #HouseholdGod
+	    HouseholdGodName = romanism_household_god_name
+	    HouseholdGodNamePossessive = romanism_household_god_name_possessive
+	    HouseholdGodSheHe = CHARACTER_SHEHE_HE
+	    HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+	    HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+	    #FateGod
+	    FateGodName = romanism_fate_god_name
+	    FateGodNamePossessive = romanism_fate_god_name_possessive
+	    FateGodSheHe = CHARACTER_SHEHE_THEY
+	    FateGodHerHis = CHARACTER_HERHIS_THEIR
+	    FateGodHerHim = CHARACTER_HERHIM_THEM
+
+	    #KnowledgeGod
+	    KnowledgeGodName = romanism_knowledge_god_name
+	    KnowledgeGodNamePossessive = romanism_knowledge_god_name_possessive
+	    KnowledgeGodSheHe = CHARACTER_SHEHE_SHE
+	    KnowledgeGodHerHis = CHARACTER_HERHIS_HER
+	    KnowledgeGodHerHim = CHARACTER_HERHIM_HER
+
+	    #WarGod
+	    WarGodName = romanism_war_god_name
+	    WarGodNamePossessive = romanism_war_god_name_possessive
+	    WarGodSheHe = CHARACTER_SHEHE_HE
+	    WarGodHerHis = CHARACTER_HERHIS_HIS
+	    WarGodHerHim = CHARACTER_HERHIM_HIM
+
+	    #TricksterGod
+	    TricksterGodName = romanism_trickster_god_name
+	    TricksterGodNamePossessive = romanism_trickster_god_name_possessive
+	    TricksterGodSheHe = CHARACTER_SHEHE_HE
+	    TricksterGodHerHis = CHARACTER_HERHIS_HIS
+	    TricksterGodHerHim = CHARACTER_HERHIM_HIM
+
+	    #NightGod
+	    NightGodName = romanism_night_god_name
+	    NightGodNamePossessive = romanism_night_god_name_possessive
+	    NightGodSheHe = CHARACTER_SHEHE_SHE
+	    NightGodHerHis = CHARACTER_HERHIS_HER
+	    NightGodHerHim = CHARACTER_HERHIM_HER
+
+	    #WaterGod
+	    WaterGodName = romanism_water_god_name
+	    WaterGodNamePossessive = romanism_water_god_name_possessive
+	    WaterGodSheHe = CHARACTER_SHEHE_HE
+	    WaterGodHerHis = CHARACTER_HERHIS_HIS
+	    WaterGodHerHim = CHARACTER_HERHIM_HIM	
+
+	    PantheonTerm = romanism_pantheon
+	    PantheonTermHasHave = pantheon_term_have
+	    HouseOfWorship = romanism_house_of_worship
+	    HouseOfWorshipPlural = romanism_house_of_worship_plural
+	    ReligiousSymbol = romanism_religious_symbol
+	    ReligiousText = romanism_religious_text
+	    ReligiousHeadName = old_religious_head_title
+	    ReligiousHeadTitleName = old_religious_head_title_name
+	    DevoteeMale = romanism_devotee_male
+	    DevoteeMalePlural = romanism_devotee_male_plural
+	    DevoteeFemale = romanism_devotee_female
+	    DevoteeFemalePlural = romanism_devotee_female_plural
+	    DevoteeNeuter = romanism_devotee_neuter
+	    DevoteeNeuterPlural = romanism_devotee_neuter_plural
+	    PriestMale = romanism_priest_male
+	    PriestMalePlural = romanism_priest_male_plural
+	    PriestFemale = romanism_priest_female
+	    PriestFemalePlural = romanism_priest_female_plural
+	    PriestNeuter = romanism_priest
+	    PriestNeuterPlural = romanism_priest_plural
+	    AltPriestTermPlural = romanism_priest_alternate_plural
+	    BishopMale = romanism_priest_male
+	    BishopMalePlural = romanism_priest_male_plural
+	    BishopFemale = romanism_bishop_female
+	    BishopFemalePlural = romanism_bishop_female_plural
+	    BishopNeuter = romanism_bishop
+	    BishopNeuterPlural = romanism_bishop_plural
+	    DivineRealm = romanism_divine_realm
+	    PositiveAfterLife = romanism_positive_afterlife
+	    NegativeAfterLife = romanism_negative_afterlife
+	    WitchGodMistressMaster = master
+	    WitchGodMotherFather = father
+	}
+}
+
+solar_faith = {
+	main_rite = sol_invictus
+	historical = yes
+
+	faith_details = {
+		religion = hellenism_religion
+		color = { 1.0 0.45 0.0 }
+		icon = eoe_solar
+        religious_head = k_solar_throne
+	}
+
+	eminent_holy_sites = {
+		olympus
+		rome
+		baalbek
+	}
+
+	holy_sites = {
+		harran
+		alexandria
+		carthage
+        constantinople
+		athens
+	}
+
+	tenets = {
+		tenet_helios_sol_invictus
+		tenet_renovatio_imperii
+		tenet_imperator
+	}
+
+	cultures = { roman trojan }
+
+	localization = {
+
+		#High God Name
+		HighGodName = sol_high_god_name
+		HighGodNamePossessive = sol_high_god_name_possessive
+		HighGodNameSheHe = CHARACTER_SHEHE_HE
+		HighGodHerselfHimself = CHARACTER_HIMSELF
+		HighGodHerHis = CHARACTER_HERHIS_HIS
+		HighGodNameAlternate = sol_high_god_name_alternate
+		HighGodNameAlternatePossessive = sol_high_god_name_alternate_possessive
+
+		#Creator
+		CreatorName = romanism_creator_god_name
+		CreatorNamePossessive = romanism_creator_god_name_possessive
+		CreatorSheHe = CHARACTER_SHEHE_HE
+		CreatorHerHis = CHARACTER_HERHIS_HIS
+		CreatorHerHim = CHARACTER_HERHIM_HIM
+
+		#HealthGod
+		HealthGodName = romanism_health_god_name
+		HealthGodNamePossessive = romanism_health_god_name_possessive
+		HealthGodSheHe = CHARACTER_SHEHE_HE
+		HealthGodHerHis = CHARACTER_HERHIS_HIS
+		HealthGodHerHim = CHARACTER_HERHIM_HIM
+		
+		#FertilityGod
+		FertilityGodName = romanism_fertility_god_name
+		FertilityGodNamePossessive = romanism_fertility_god_name_possessive
+		FertilityGodSheHe = CHARACTER_SHEHE_HE
+		FertilityGodHerHis = CHARACTER_HERHIS_HIS
+		FertilityGodHerHim = CHARACTER_HERHIM_HIM
+
+		#WealthGod
+		WealthGodName = romanism_wealth_god_name
+		WealthGodNamePossessive = romanism_wealth_god_name_possessive
+		WealthGodSheHe = CHARACTER_SHEHE_HE
+		WealthGodHerHis = CHARACTER_HERHIS_HIS
+		WealthGodHerHim = CHARACTER_HERHIM_HIM
+
+		#HouseholdGod
+		HouseholdGodName = romanism_household_god_name
+		HouseholdGodNamePossessive = romanism_household_god_name_possessive
+		HouseholdGodSheHe = CHARACTER_SHEHE_HE
+		HouseholdGodHerHis = CHARACTER_HERHIS_HIS
+		HouseholdGodHerHim = CHARACTER_HERHIM_HIM
+
+		#FateGod
+		FateGodName = romanism_fate_god_name
+		FateGodNamePossessive = romanism_fate_god_name_possessive
+		FateGodSheHe = CHARACTER_SHEHE_THEY
+		FateGodHerHis = CHARACTER_HERHIS_THEIR
+		FateGodHerHim = CHARACTER_HERHIM_THEM
+
+		#KnowledgeGod
+		KnowledgeGodName = romanism_knowledge_god_name
+		KnowledgeGodNamePossessive = romanism_knowledge_god_name_possessive
+		KnowledgeGodSheHe = CHARACTER_SHEHE_SHE
+		KnowledgeGodHerHis = CHARACTER_HERHIS_HER
+		KnowledgeGodHerHim = CHARACTER_HERHIM_HER
+
+		#WarGod
+		WarGodName = romanism_war_god_name
+		WarGodNamePossessive = romanism_war_god_name_possessive
+		WarGodSheHe = CHARACTER_SHEHE_HE
+		WarGodHerHis = CHARACTER_HERHIS_HIS
+		WarGodHerHim = CHARACTER_HERHIM_HIM
+
+		#TricksterGod
+		TricksterGodName = romanism_trickster_god_name
+		TricksterGodNamePossessive = romanism_trickster_god_name_possessive
+		TricksterGodSheHe = CHARACTER_SHEHE_HE
+		TricksterGodHerHis = CHARACTER_HERHIS_HIS
+		TricksterGodHerHim = CHARACTER_HERHIM_HIM
+
+		#NightGod
+		NightGodName = romanism_night_god_name
+		NightGodNamePossessive = romanism_night_god_name_possessive
+		NightGodSheHe = CHARACTER_SHEHE_SHE
+		NightGodHerHis = CHARACTER_HERHIS_HER
+		NightGodHerHim = CHARACTER_HERHIM_HER
+
+		#WaterGod
+		WaterGodName = romanism_water_god_name
+		WaterGodNamePossessive = romanism_water_god_name_possessive
+		WaterGodSheHe = CHARACTER_SHEHE_HE
+		WaterGodHerHis = CHARACTER_HERHIS_HIS
+		WaterGodHerHim = CHARACTER_HERHIM_HIM	
+
+		PantheonTerm = romanism_pantheon
+		PantheonTermHasHave = pantheon_term_have
+		HouseOfWorship = romanism_house_of_worship
+		HouseOfWorshipPlural = romanism_house_of_worship_plural
+		ReligiousSymbol = romanism_religious_symbol
+		ReligiousText = romanism_religious_text
+		ReligiousHeadName = sol_religious_head_title
+		ReligiousHeadTitleName = sol_religious_head_title_name
+		DevoteeMale = romanism_devotee_male
+		DevoteeMalePlural = romanism_devotee_male_plural
+		DevoteeFemale = romanism_devotee_female
+		DevoteeFemalePlural = romanism_devotee_female_plural
+		DevoteeNeuter = romanism_devotee_neuter
+		DevoteeNeuterPlural = romanism_devotee_neuter_plural
+		PriestMale = romanism_priest_male
+		PriestMalePlural = romanism_priest_male_plural
+		PriestFemale = romanism_priest_female
+		PriestFemalePlural = romanism_priest_female_plural
+		PriestNeuter = romanism_priest
+		PriestNeuterPlural = romanism_priest_plural
+		AltPriestTermPlural = romanism_priest_alternate_plural
+		BishopMale = romanism_priest_male
+		BishopMalePlural = romanism_priest_male_plural
+		BishopFemale = romanism_bishop_female
+		BishopFemalePlural = romanism_bishop_female_plural
+		BishopNeuter = romanism_bishop
+		BishopNeuterPlural = romanism_bishop_plural
+		DivineRealm = romanism_divine_realm
+		PositiveAfterLife = romanism_positive_afterlife
+		NegativeAfterLife = romanism_negative_afterlife
+		WitchGodMistressMaster = master
+		WitchGodMotherFather = father
+	}
+}
+
+mystery_cults = {
+	main_rite = mystery_eleusis
+	historical = yes
+
+	faith_details = {
+		religion = hellenism_religion
+		color = { 1.0 0.45 0.0 }
+		icon = eoe_mysteries
+	}
+
+	eminent_holy_sites = {
+		olympus
+		athens
+		ephesos
+	}
+
+	holy_sites = {
+		alexandria
+		zherkovo
+		naples
+		rome
+	}
+
+	tenets = {
+		tenet_polis
+		tenet_sophrosynia
+		tenet_ceres
+	}
+}
+
+eastern_hellenism = {
+	main_rite = indo_hellenism
+	historical = yes
+
+	faith_details = {
+		religion = hellenism_religion
+		color = { 240 134 80 }
+		icon = eoe_eastern_hellenism
+	}
+
+	eminent_holy_sites = {
+		olympus
+		athens
+		bodh_gaya
+	}
+
+	holy_sites = {
+		alexandria
+		nok_kundi
+		balkh
+	}
+
+	tenets = {
+		tenet_eastern_syncretism
+		tenet_herakles_buddhist
+		tenet_esotericism
+	}
+
+	doctrines = {
+		doctrine_mythic_literary
+	}
+}

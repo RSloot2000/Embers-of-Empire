@@ -203,11 +203,11 @@ circus_of_nero_01 = {
 			        scope:holder.religion = religion:hellenism_religion
 				}
 				AND = {
-					faith = {
-						has_doctrine = tenet_hellenic_syncretism
+					rite = {
+						rite_has_tenet = tenet_hellenic_syncretism
 					}
-					scope:holder.faith = {
-						has_doctrine = tenet_hellenic_syncretism
+					scope:holder.rite = {
+						rite_has_tenet = tenet_hellenic_syncretism
 					}
 				}
 			}
@@ -251,11 +251,11 @@ circus_of_nero_02 = {
 			        scope:holder.religion = religion:hellenism_religion
 				}
 				AND = {
-					faith = {
-						has_doctrine = tenet_hellenic_syncretism
+					rite = {
+						rite_has_tenet = tenet_hellenic_syncretism
 					}
-					scope:holder.faith = {
-						has_doctrine = tenet_hellenic_syncretism
+					scope:holder.rite = {
+						rite_has_tenet = tenet_hellenic_syncretism
 					}
 				}
 			}
@@ -312,11 +312,11 @@ temple_of_sol_invictus_01 = {
 			        scope:holder.religion = religion:hellenism_religion
 				}
 				AND = {
-					faith = {
-						has_doctrine = tenet_hellenic_syncretism
+					rite = {
+						rite_has_tenet = tenet_hellenic_syncretism
 					}
-					scope:holder.faith = {
-						has_doctrine = tenet_hellenic_syncretism
+					scope:holder.rite = {
+						rite_has_tenet = tenet_hellenic_syncretism
 					}
 				}
 			}
@@ -363,11 +363,11 @@ temple_of_sol_invictus_02 = {
 			        scope:holder.religion = religion:hellenism_religion
 				}
 				AND = {
-					faith = {
-						has_doctrine = tenet_hellenic_syncretism
+					rite = {
+						rite_has_tenet = tenet_hellenic_syncretism
 					}
-					scope:holder.faith = {
-						has_doctrine = tenet_hellenic_syncretism
+					scope:holder.rite = {
+						rite_has_tenet = tenet_hellenic_syncretism
 					}
 				}
 			}
@@ -428,11 +428,11 @@ temple_of_holy_wisdom = {
 			        scope:holder.religion = religion:hellenism_religion
 				}
 				AND = {
-					faith = {
-						has_doctrine = tenet_hellenic_syncretism
+					rite = {
+						rite_has_tenet = tenet_hellenic_syncretism
 					}
-					scope:holder.faith = {
-						has_doctrine = tenet_hellenic_syncretism
+					scope:holder.rite = {
+						rite_has_tenet = tenet_hellenic_syncretism
 					}
 				}
 			}

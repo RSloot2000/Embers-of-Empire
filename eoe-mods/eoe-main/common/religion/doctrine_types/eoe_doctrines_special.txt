@@ -1,8 +1,13 @@
 ﻿special_doctrine_is_hellenic_faith = {
-	parameters = {
-		hostility_override_tenet_hellenic_syncretism = 1
-		hellenic_syncretic_recipient_opinion_active = yes
-		opinion_of_hellenic_syncretic_actor_opinion_active = 30
+	doctrine_group_type = special_tolerance
+	icon = special_doctrine_is_hellenic_faith
+
+	divergence = -10
+
+	special_parameters = {
+		hostility_level_override = {
+			special_doctrine_is_hellenic_faith = righteous
+		}
 	}
 }
 

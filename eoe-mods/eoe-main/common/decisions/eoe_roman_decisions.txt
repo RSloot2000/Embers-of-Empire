@@ -10,8 +10,8 @@
                              OR = {
                                     has_religion = religion:hellenism_religion
                                     has_religion = religion:christianity_religion
-                                    faith = {
-                                        has_doctrine = tenet_hellenic_syncretism
+                                    rite = {
+                                        rite_has_tenet = tenet_hellenic_syncretism
                                     }
                              }
                      }
@@ -202,8 +202,8 @@ eoe_destroy_the_vatican_decision = {
 		AND = {
                         OR = {
 			        religion = religion:hellenism_religion
-                                faith = {
-                                        has_doctrine = tenet_hellenic_syncretism
+                                rite = {
+                                        rite_has_tenet = tenet_hellenic_syncretism
                                 }
                         }
 			is_greek_or_roman = yes
@@ -272,8 +272,8 @@ eoe_convert_hagia_sophia_decision = {
 		AND = {
                         OR = {
 			        religion = religion:hellenism_religion
-                                faith = {
-                                        has_doctrine = tenet_hellenic_syncretism
+                                rite = {
+                                        rite_has_tenet = tenet_hellenic_syncretism
                                 }
                         }
 			is_greek_or_roman = yes

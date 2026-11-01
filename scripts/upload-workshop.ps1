@@ -304,9 +304,14 @@ foreach ($name in $selected) {
         $previewFile = ''
     }
 
-    # --- Escape for VDF: quotes must be \" (newlines stay real) ---
-    $escapedChangelog = $modChangelog.Replace('"', '\"')
-    $escapedDescription = $description.Replace('"', '\"')
+    # --- Escape for VDF: SteamCMD's KeyValues parser (used by CK3's workshop
+    # build) does NOT handle backslash-escaped quotes (\"), so quotes must be
+    # emitted raw, matching the existing working VDFs. Backslashes are escaped.
+    # Newlines stay as real newlines. The working VDFs in this repo carry
+    # descriptions of several thousand characters, so no length truncation is
+    # applied.
+    $escapedChangelog = $modChangelog.Replace('\\', '\\\\')
+    $escapedDescription = $description.Replace('\\', '\\\\')
 
     # --- Build VDF ---
     $vdfLines = @(

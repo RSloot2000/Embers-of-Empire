@@ -113,7 +113,7 @@
 
 french = {
 	color = french
-	created = 486.1.1 # Battle of Soissons
+	created = 862.1.1
 	parents = { gallo_roman frankish }
 	
 	ethos = ethos_courtly

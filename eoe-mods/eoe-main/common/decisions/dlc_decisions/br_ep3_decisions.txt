@@ -2,7 +2,15 @@
 	picture = {
 		reference = "gfx/interface/illustrations/decisions/decision_major_religion.dds"
 	}
-	ai_check_interval = 80
+
+	ai_check_interval_by_tier = {
+		barony = 0
+		county = 0
+		duchy = 0
+		kingdom = 0
+		empire = 80
+		hegemony = 80
+	}
 
 	sort_order = 120
 
@@ -13,15 +21,14 @@
 	cooldown = { years = 10 }
 
 	is_shown = {
-		has_ep3_dlc_trigger = yes
+		faith.religion ?= religion:christianity_religion
 		# Byz emperor or governor
 		OR = {
+			liege ?= { has_title = title:e_byzantium }
 			has_title = title:e_byzantium
-			liege = { has_title = title:e_byzantium }
 			has_title = title:e_western_roman_empire
-			liege = { has_title = title:e_western_roman_empire }
+			liege ?= { has_title = title:e_western_roman_empire }
 		}
-		faith.religion = religion:christianity_religion
 		# You border with pagans to convert
 		trigger_if = {
 			limit = {
@@ -36,6 +43,7 @@
 				valid_for_pagan_conversion_trigger = yes
 			}
 		}
+		has_ep3_dlc_trigger = yes
 	}
 
 	is_valid = {
@@ -127,6 +135,8 @@ split_roman_empire_decision = {
 	decision_group_type = roman
 
 	is_shown = {
+		primary_title ?= title:h_roman_empire
+		NOT = { exists = title:h_eastern_roman_empire.holder }
 		has_ep3_dlc_trigger = yes
 		primary_title = title:h_roman_empire
 		NOT = { exists = title:h_eastern_roman_empire.holder }
@@ -140,8 +150,7 @@ split_roman_empire_decision = {
 	}
 
 	is_valid_showing_failures_only = {
-		NOT = { exists = involved_activity }
-		is_imprisoned = no
+		is_available = yes
 	}
 
 	cost = {}

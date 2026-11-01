@@ -2,17 +2,50 @@
 
     #Roman and Hellenic 
 
-    imperial_cult:0 "Imperial Cult"
-    imperial_cult_adj:0 "Imperial Cult"
-    imperial_cult_adherent:0 "Imperial"
-    imperial_cult_adherent_plural:0 "Imperials"
-    imperial_cult_desc:0 "The Imperial Cult was the dejure state religion of the early Roman Empire that saw the worship of the living emperor as Divi Filius, or as the Son of god. Emperor Octavianus Augustus popularized the term following the deification of Iulius Caesar, his adoptive father. The title would continue throughout the following centuries until it ceased to be used as Christianity became the state religion of the Empire."
+    roman_pagan_faith:0 "Cultus Deorum Romanorum"
+    roman_pagan_faith_adj:0 "Cultus Deorum"
+    roman_pagan_faith_adherent:0 "Roman"
+    roman_pagan_faith_adherent_plural:0 "Romans"
+
+    solar_faith:0 "Solar Imperialism"
+    solar_faith_adj:0 "Solar"
+    solar_faith_adherent:0 "Follower of the One"
+    solar_faith_adherent_plural:0 "Followers of the One"
+
+    mystery_cults:0 "Mysteria"
+    mystery_cults_adj:0 "Mysteria"
+    mystery_cults_adherent:0 "Mystic"
+    mystery_cults_adherent_plural:0 "Mystics"
+    mystery_cults_desc:0 "#bold Mystery Cults#! is an umbrella term for a vast array of Mediterranean cults, some ancient, some younger, that practice their beliefs in secret and only accept those sworn to secrecy amongst their ranks.\nAt the core of their beliefs rests the idea of righteous rebirth and salvation of existence through various mythical practices or figures, sometimes regarded as demi-gods or prophets."
+
+    eastern_hellenism:0 "Eastern Hellenism"
+    eastern_hellenism_adj:0 "Eastern Hellenism"
+    eastern_hellenism_adherent:0 "Eastern Hellene"
+    eastern_hellenism_adherent_plural:0 "Eastern Hellenes"
+
+    mystery_eleusis:0 "Mysteries of Eleusis"
+    mystery_eleusis_adj:0 "Eleusinia"
+    mystery_eleusis_adherent:0 "Follower of Eleusis"
+    mystery_eleusis_adherent_plural:0 "Followers of Eleusis"
+    mystery_eleusis_desc:0 "Amongst the various Mystery Cults, the Mysteries of Eleusis are probably the oldest known to mankind. Their practice reaches back to at least 1500 BCE.\nAt the core of their beliefs stands the worship of the Goddess Demeter and heir Daughter Persephone. As she returns from the grasps of Hades every spring, nature is reborn and her mother makes the fields green and the trees sprout anew."
+
+    imperial_rite:0 "Imperial Cult"
+    imperial_rite_adj:0 "Imperial Cult"
+    imperial_rite_adherent:0 "Imperial"
+    imperial_rite_adherent_plural:0 "Imperials"
+    imperial_rite_desc:0 "The Imperial Cult was the dejure state religion of the early Roman Empire that saw the worship of the living emperor as Divi Filius, or as the Son of god. Emperor Octavianus Augustus popularized the term following the deification of Iulius Caesar, his adoptive father. The title would continue throughout the following centuries until it ceased to be used as Christianity became the state religion of the Empire."
+
+    old_roman_rite:0 "Mos Majorum"
+    old_roman_rite_adj:0 "Religio Romana"
+    old_roman_rite_adherent:0 "Follower of the Gods"
+    old_roman_rite_adherent_plural:0 "Followers of the Gods"
+    old_roman_rite_desc:0 "The Religion of the Romans was characterised by a vast pantheon of Gods and Goddesses. It was said to be founded as a direct negotiation between a Sabine King and the Gods, therefore relying heavily on proper ritual and pratice to appease their Gods."
 
     julianism:0 "Julian Hellenism"
     julianism_adj:0 "Julianism"
     julianism_adherent:0 "Julian Hellenist"
     julianism_adherent_plural:0 "Julian Hellenist's"
-    julianism_desc:0 "When emperor Julian called 'the Apostate' took to the throne of Rome in 360 BCE he sought to reform the waning Hellenistic faith by solidifying its organisational structures and codifying its many religious beliefs into a common doctrine. Similarly, he also organised the divine realm along Neoplatonic ideas, creating a hierarchy of Gods with one supreme demiurge at the centre whom he identified as Zeus-Helios."
+    julianism_desc:0 "When emperor Julian called 'the Apostate' took to the throne of Rome in 360 CE he sought to reform the waning Hellenistic faith by solidifying its organisational structures and codifying its many religious beliefs into a common doctrine. Similarly, he also organised the divine realm along Neoplatonic ideas, creating a hierarchy of Gods with one supreme demiurge at the centre whom he identified as Zeus-Helios."
 
     indo_hellenism: "Yavanadharma"
     indo_hellenism_adj: "Yavanadharmic"
@@ -22,14 +55,14 @@
 
     orphism:0 "Orphism"
     orphism_adj:0 "Orphism"
-    orphism_adherent:0 "Orphian"
-    orphism_adherent_plural:0 "Orphians"
+    orphism_adherent:0 "Orphic"
+    orphism_adherent_plural:0 "Orphics"
     orphism_desc:0 "One of the oldest cults in the Mediterranean, dating back to at least 600 BCE, Orphism is the culmination of a millenia of Orphic Mysteries and practices among Romans and Hellenes alike, uniting elements from traditional Roman and Greek mysteries with ancient Thracian folklore and beliefs. Orpheus acts as advocate on behalf of humans as they seek to break out of the circle of rebirth and be admitted by Hades to dwell eternally in the Elysian fields."
 
-    tenet_imperator_name:0 "Solar Imperialism"
-    tenet_imperator_desc:0 "There is no difference between divine and temporal authority. Our emperor's right to rule is derived from Great Sol himself. His word is law and the law is sacred."
-    tenet_neoplatonism_name:0 "Neoplatonism"
-    tenet_neoplatonism_desc:0 "There is a fundamental good in this world permeating and governing all of creation. The purpose of every rigeous individual should be to discover this inherent 'Good' within themselves for it is the path to divinity itself."
+    tenet_imperator_name:0 "Divus Imperator"
+    tenet_imperator_desc:0 "There is no difference between divine and temporal authority. Our emperor's right to rule is derived from the Gods. His word is law and the law is sacred."
+    tenet_neoplatonism_name:0 "Platonism"
+    tenet_neoplatonism_desc:0 "There is a fundamental good in this world permeating and governing all of creation. The purpose of every righteous individual should be to discover this inherent 'Good' within themselves for it is the path to divinity itself."
 
     tenet_renovatio_imperii_desc:0 "Rome's glory is eternal. Blessed by Jupiter most high, Victory has crowned the brow of our emperors with the golden Laurel of triumph. Rome can not end, Rome will not end for her destiny lies beyond her borders in making all of creation her subject."
     tenet_renovatio_imperii_name:0 "Imperium Sine Fine"
@@ -41,12 +74,100 @@
     tenet_light_name:0 "Lux Mundi"
     tenet_light_desc:0 "The light fears no darkness. In the end all that is good shall triumph over wickedness and falsehood. Just has the great heroes of old we dedicate our lives to fighting for the righteous cause."
 
-    tenet_eleusinia_name:0 "Eleusinia"
-    tenet_eleusinia_desc:0 "Great Demeter has blessed this earth with her countless gifts. All that is bounteous and fertile is most sacred, for just as the seasons come and go, creation is temporary and ever changing. It is our great privilege to partake in, and repay her generosity by cherishing all that which grows and lives."
+    tenet_ceres_name:0 "Aspect of Demeter"
+    tenet_ceres_default_name:0 "Primacy of Demeter"
+    tenet_ceres_latin_name:0 "Ceres Fecunda"
+    tenet_ceres_greek_name:0 "Δημήτηρ Карпоφόρος"
+    tenet_ceres_default_historical_glossary:0 "[Glossary( 'Aspect of Demeter', 'CERES_DEFAULT_GLOSS' )]"
+    tenet_ceres_latin_historical_glossary:0 "[Glossary( 'Ceres Fecunda', 'CERES_LATIN_GLOSS' )]"
+    tenet_ceres_greek_historical_glossary:0 "[Glossary( 'Δημήτηρ Карпоφόρος', 'CERES_GREEK_GLOSS' )]"
+    tenet_ceres_default_desc:0 "Great Ceres has blessed this earth with her countless gifts. All that is bounteous and fertile is most sacred, for just as the seasons come and go, creation is temporary and ever changing. It is our great privilege to partake in, and repay her generosity by cherishing all that which grows and lives." 
+    tenet_ceres_latin_desc:0 "Great Ceres has blessed this earth with her countless gifts. All that is bounteous and fertile is most sacred, for just as the seasons come and go, creation is temporary and ever changing. It is our great privilege to partake in, and repay her generosity by cherishing all that which grows and lives."
+    tenet_ceres_greek_desc:0 "Great Demeter has blessed this earth with her countless gifts. All that is bounteous and fertile is most sacred, for just as the seasons come and go, creation is temporary and ever changing. It is our great privilege to partake in, and repay her generosity by cherishing all that which grows and lives."
     tenet_sophrosynia_name:0 "Sophrosynia"
     tenet_sophrosynia_desc:0 "Those who revel in their most base of human desires are no better than animals. It is through dicipline and the clearing of the mind from all desire that we reach true enlightenment. Therefore, let there be moderation in all things."
     tenet_bacchanalia_name:0 "Bacchanalia"
     tenet_bacchanalia_desc:0 "Father Bacchus taught us that the pleasures of life are something to be cherished. By celebrating that which was given to us we honour his teachings thus."
+    tenet_polis_name:0 "Divine Order"
+    tenet_polis_latin_name:0 "Aequitas"
+    tenet_polis_greek_name:0 "Ευνομία"
+    tenet_polis_default_name:0 "Eunomia"
+    tenet_polis_default_desc:0 "Our way of life is centered around our city state. It is a life of balance, moderation, and plenty. Through our religious rituals and practices we retain balance between ourselves and the divine order, ensuring the stability of your way of life. If every citizen does their duty, the gods will continue to favour us. An ideal order for our own people, though it might be rather difficult for outsiders to comprehend."
+    tenet_polis_latin_desc:0 "Our way of life is centred around the #italic Civitas#!. It is a life of balance, moderation, and plenty. Through our religious rituals and practices we retain balance between ourselves and the divine order, ensuring the stability of your way of life. If every citizen does their duty, the gods will continue to favour us. An ideal order for our own people, though it might be rather difficult for outsiders to comprehend."
+    tenet_polis_greek_desc:0 "Our way of life is centred around the #italic Polis#!. It is a life of balance, moderation, and plenty. Through our religious rituals and practices we retain balance between ourselves and the divine order, ensuring the stability of your way of life. If every citizen does their duty, the gods will continue to favour us. An ideal order for our own people, though it might be rather difficult for outsiders to comprehend."
+    tenet_polis_default_historical_glossary:0 "[Glossary( 'Divine Order', 'GOOD_ORDER_DEFAULT_GLOSS' )]"
+    tenet_polis_latin_historical_glossary:0 "[Glossary( 'Aequitas', 'GOOD_ORDER_LATIN_GLOSS' )]"
+    tenet_polis_greek_historical_glossary:0 "[Glossary( 'Ευνομία', 'GOOD_ORDER_GREEK_GLOSS' )]"
+
+    tenet_metempsychosis_name:0 "Transmigration of the Soul"
+    tenet_metempsychosis_default_name:0 "Metempsychosis"
+    tenet_metempsychosis_latin_name:0 "Metempsychosis"
+    tenet_metempsychosis_greek_name:0 "Μετεμψύχωσις"
+    tenet_metempsychosis_desc:0 "While this mortal existence is fleeting, our souls are not of this world. They are divine in essence and after we pass away, they return to the source of all being from which they eminated until it is their time to pass into the mortal plain once more."
+    tenet_metempsychosis_default_desc:0 "While this mortal existence is fleeting, our souls are not of this world. They are divine in essence and after we pass away, they return to the source of all being from which they eminated until it is their time to pass into the mortal plain once more."
+    tenet_metempsychosis_latin_desc:0 "While this mortal existence is fleeting, our souls are not of this world. They are divine in essence and after we pass away, they return to the source of all being from which they eminated until it is their time to pass into the mortal plain once more."
+    tenet_metempsychosis_greek_desc:0 "While this mortal existence is fleeting, our souls are not of this world. They are divine in essence and after we pass away, they return to the source of all being from which they eminated until it is their time to pass into the mortal plain once more."
+    tenet_metempsychosis_default_historical_glossary:0 "[Glossary( 'Transmigration of the Soul', 'METEMPSYCHOSIS_DEFAULT_GLOSS' )]"
+    tenet_metempsychosis_latin_historical_glossary:0 "[Glossary( 'Metempsychosis', 'METEMPSYCHOSIS_LATIN_GLOSS' )]"
+    tenet_metempsychosis_greek_historical_glossary:0 "[Glossary( 'Μετεμψύχωσις', 'METEMPSYCHOSIS_GREEK_GLOSS' )]"
+
+    tenet_herakles_buddhist_name:0 "Herakles-Vajrapani"
+    tenet_herakles_buddhist_desc:0 "Great Herakles, guardian of the Buddha and giver of courage functions as a symbol of our religious concord. The Buddha taught us peace of mind, body, and soul. The strenght found in this harmony is manifested in Herakles, guardian of tranquility and piece as well as protector of our Kings."
+
+    tenet_helios_sol_invictus_name:0 "The Unconquered Sun"
+    tenet_helios_sol_invictus_default_name:0 "The Unconquered Sun"
+    tenet_helios_sol_invictus_latin_name:0 "Sol Invictus"
+    tenet_helios_sol_invictus_greek_name:0 "Ήλιος Κοσμοκράτωρ"
+    tenet_helios_sol_invictus_default_desc:0 "The Unconquered Sun, the celestial demiurge, creator of all holds primacy in our rite. He who has his seat between the intellectual realm and the intelligible world allows us to gaze upon the splendour of creation so we may partake in the eternally trancendant light of divinity."
+    tenet_helios_sol_invictus_latin_desc:0 "#italic Sol Invictus#!, the celestial ruler of all creation holds primacy in our rite. He who has his seat between the intellectual realm and the intelligible world allows us to gaze upon the splendour of creation so we may partake in the eternally trancendant light of divinity."
+    tenet_helios_sol_invictus_greek_desc:0 "#italic Helios Kosmokrátor#!, the celestial demiurge, creator of all holds primacy in our rite. He who has his seat between the intellectual realm and the intelligible world allows us to gaze upon the splendour of creation so we may partake in the eternally trancendant light of divinity."
+    tenet_helios_sol_invictus_default_historical_glossary:0 "[Glossary( 'The Unconquered Sun', 'SOL_INVICTUS_DEFAULT_GLOSS' )]"
+    tenet_helios_sol_invictus_latin_historical_glossary:0 "[Glossary( 'Sol Invictus', 'SOL_INVICTUS_LATIN_GLOSS' )]"
+    tenet_helios_sol_invictus_greek_historical_glossary:0 "[Glossary( 'Ήλιος Κοσμοκράτωρ', 'SOL_INVICTUS_GREEK_GLOSS' )]"
+    
+    tenet_mars_name:0 "Aspect of Ares"
+    tenet_mars_default_name:0 "Primacy of Ares"
+    tenet_mars_latin_name:0 "Mars Ultor"
+    tenet_mars_greek_name:0 "Άρης Μιαίφονος"
+    tenet_mars_default_desc:0 "Ares, God of violence, and domination enjoys primacy in our rite. His bloodthirst sates our soldiers and strikes fear into the hearts of our enemies. May his fury bring down the enemies of Gods an men, may his strength allow us to carry the heavy burden of warfare."
+    tenet_mars_latin_desc:0 "#italic Mars Ultor#!, the avenger, God of violence, and domination enjoys primacy in our rite. His bloodthirst sates our soldiers and strikes fear into the hearts of our enemies. May his fury bring down the enemies of Gods an men, may his strength allow us to carry the heavy burden of warfare."
+    tenet_mars_greek_desc:0 "#italic Ares Miaíphonos#!, the men-slaughterer, God of, violence, and domination enjoys primacy in our rite. His bloodthirst sates our soldiers and strikes fear into the hearts of our enemies. May his fury bring down the enemies of Gods an men, may his strength allow us to carry the heavy burden of warfare."
+    tenet_mars_default_historical_glossary:0 "[Glossary( 'Aspect of Ares', 'MARS_DEFAULT_GLOSS' )]"
+    tenet_mars_latin_historical_glossary:0 "[Glossary( 'Mars Ultor', 'MARS_LATIN_GLOSS' )]"
+    tenet_mars_greek_historical_glossary:0 "[Glossary( 'Άρης Μιαίφονος', 'MARS_GREEK_GLOSS' )]"
+
+    tenet_minerva_name:0 "Aspect of Athena"
+    tenet_minerva_default_name:0 "Primacy of Athena"
+    tenet_minerva_latin_name:0 "Minerva Protectoris"
+    tenet_minerva_greek_name:0 "Άθήνη Άλαλκομενηίς"
+    tenet_minerva_default_desc:0 "Athena, Goddess of wisdom and warfare enjoys primacy in our rite. May her wisdom avert all evil and bring victory to those striving to defend their homesteads."
+    tenet_minerva_latin_desc:0 "#italic Minerva Protectoris#!, Goddess of wisdom and protectress of the cunning strategist enjoys primacy in our rite. May her wisdom avert all evil and bring victory to those striving to defend their homesteads."
+    tenet_minerva_greek_desc:0 "#italic Athéne Alalkomeneís#!, Goddess of wisdom and protectress of the cunning strategist enjoys primacy in our rite. May her wisdom avert all evil and bring victory to those striving to defend their homesteads."
+    tenet_minerva_default_historical_glossary:0 "[Glossary( 'Aspect of Athena', 'MINERVA_DEFAULT_GLOSS' )]"
+    tenet_minerva_latin_historical_glossary:0 "[Glossary( 'Minerva Protectoris', 'MINERVA_LATIN_GLOSS' )]"
+    tenet_minerva_greek_historical_glossary:0 "[Glossary( 'Άθήνη Άλαλκομενηίς', 'MINERVA_GREEK_GLOSS' )]"
+
+    tenet_apollo_name:0 "Aspect of Apollon"
+    tenet_apollo_default_name:0 "Primacy of Apollon"
+    tenet_apollo_latin_name:0 "Phoebus Apollo"
+    tenet_apollo_greek_name:0 "Φοίβος Απόλλων"
+    tenet_apollo_default_desc:0 "Apollon, lord of the Muses, divine inspirator and personification of enlightenment enjoys primacy in our rite. He is protector of the arts and artists alike, inspiring and blessing all those who seek their fulfillment."
+    tenet_apollo_latin_desc:0 "#italic Phoebus Apollo#!, Apollo the Shining one, personification of the divine light enjoys primacy in our rite. He is protector of the arts and artists alike, inspiring and blessing all those who seek their fulfillment."
+    tenet_apollo_greek_desc:0 "#italic Phoíbos Apóllon#!, Apollon the Shining one, personification of the divine light enjoys primacy in our rite. He is protector of the arts and artists alike, inspiring and blessing all those who seek their fulfillment."
+    tenet_apollo_default_historical_glossary:0 "[Glossary( 'Aspect of Apollon', 'APOLLO_DEFAULT_GLOSS' )]"
+    tenet_apollo_latin_historical_glossary:0 "[Glossary( 'Phoebus Apollo', 'APOLLO_LATIN_GLOSS' )]"
+    tenet_apollo_greek_historical_glossary:0 "[Glossary( 'Φοίβος Απόλλων', 'APOLLO_GREEK_GLOSS' )]"
+
+    tenet_jupiter_name:0 "Aspect of Zeus"
+    tenet_jupiter_default_name:0 "Primacy of Zeus"
+    tenet_jupiter_latin_name:0 "Jupiter Optimus Maximus"
+    tenet_jupiter_greek_name:0 "Ζεύς Ύπατος"
+    tenet_jupiter_default_desc:0 "Zeus, son of mighty Kronos and highest of all the Gods enjoys primacy in our rite. May his strength and wisdom guide those destined to rule and may our rulers prove themselves worthy of his splendour by striving to be the very image of his greatness."
+    tenet_jupiter_latin_desc:0 "Jupiter, most high of all Gods enjoys primacy in our rite. May his strength and wisdom guide those destined to rule and may our emperors prove themselves worthy of his splendour by striving to be the very image of his greatness."
+    tenet_jupiter_greek_desc:0 "Zeus, son of mighty Kronos and highest of all the Gods enjoys primacy in our rite. May his strength and wisdom guide those destined to rule and may our rulers prove themselves worthy of his splendour by striving to be the very image of his greatness."
+    tenet_jupiter_default_historical_glossary:0 "[Glossary( 'Aspect of Zeus', 'JUPITER_DEFAULT_GLOSS' )]"
+    tenet_jupiter_latin_historical_glossary:0 "[Glossary( 'Jupiter Optimus Maximus', 'JUPITER_LATIN_GLOSS' )]"
+    tenet_jupiter_greek_historical_glossary:0 "[Glossary( 'Ζεύς Ύπατος', 'JUPITER_GREEK_GLOSS' )]"
 
     sol_religious_head_title:0 "Imperator Solis"
     sol_religious_head_title_name:0 "Sun Throne"
@@ -55,14 +176,57 @@
 
     doctrine_parameter_hostility_override_greco_roman_hostility_doctrine:0 "Considers Greco-Roman [faiths|E], and is considered by Greco-Roman $game_concept_faiths$, to be [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] instead of $hostility_astray_tooltippable$"
 
-    incompatible_tenet_sophrosynia_trigger:0 "Sophrosynia is incompatible with Bacchanalia!"
-    incompatible_tenet_bacchanalia_trigger:0 "Bacchanalia is incompatible with Bacchanalia!"
+    doctrine_parameter_eoe_unyielding_defender_trait_gives_learning:0 "The [GetTrait('unyielding_defender').GetName( GetNullCharacter )] [trait|e] gives [learning|e]"
+    doctrine_parameter_eoe_tenet_gain_unyielding_defender:0 "Gains the [GetTrait('unyielding_defender').GetName( GetNullCharacter )] [trait|e]"
+    doctrine_parameter_eoe_blademaster_trait_gives_dread:0 "The [GetTrait('lifestyle_blademaster').GetName( GetNullCharacter )] [trait|e] gives [dread|e]"
+    doctrine_parameter_eoe_more_fame_for_successful_defensive_wars:0 "[prestige|E] from winning Defensive [wars|E]: [prestige_i]#P +100%#!"
+    doctrine_parameter_eoe_get_trait_poet:0 "Gains the [GetTrait('lifestyle_poet').GetName( GetNullCharacter )] [trait|e]"
+    doctrine_parameter_eoe_tenet_gain_gardener:0 "Gains the [GetTrait('lifestyle_gardener').GetName( GetNullCharacter )] [trait|e]"
+    doctrine_parameter_eoe_gardener_gives_piety:0 "The [GetTrait('lifestyle_gardener').GetName( GetNullCharacter )] [trait|e] gives [piety|e]"
+    doctrine_parameter_eoe_tenet_gain_random_positive_stress_loss_trait:0 "Gains one random #P positive#! [stress|e] Loss [trait|e]
+
+    doctrine_parameter_eoe_apollo_blood_bonuses:0 "The [GetTrait('blood_apollo_3').GetName( GetNullCharacter )] [trait|e] and all tiers below give additional bonuses"
+    doctrine_parameter_eoe_ares_blood_bonuses:0 "The [GetTrait('blood_ares_3').GetName( GetNullCharacter )] [trait|e] and all tiers below give additional bonuses"
+    doctrine_parameter_eoe_athena_blood_bonuses:0 "The [GetTrait('blood_athena_3').GetName( GetNullCharacter )] [trait|e] and all tiers below give additional bonuses"
+    doctrine_parameter_eoe_demeter_blood_bonuses:0 "The [GetTrait('blood_demeter_3').GetName( GetNullCharacter )] [trait|e] and all tiers below give additional bonuses"
+    doctrine_parameter_eoe_zeus_blood_bonuses:0 "The [GetTrait('blood_zeus_3').GetName( GetNullCharacter )] [trait|e] and all tiers below give additional bonuses"
+    doctrine_parameter_eoe_helios_blood_bonuses:0 "The [GetTrait('blood_of_helios_10').GetName( GetNullCharacter )] [trait|e] and all tiers below give additional bonuses"
+
+    INCOMPATIBLE_TENET_SOPHROSYNIA_TRIGGER: "Sophrosynia is incompatible with Bacchanalia!"
+    INCOMPATIBLE_TENET_BACCHANALIA_TRIGGER: "Bacchanalia is incompatible with Sophrosynia!"
+    ONLY_ONE_DIVINE_TENET_TRIGGER: "You can only have #bold one#! Divine Aspect Tenet"
 
     doctrine_henotheist_name: "Henotheist"
     doctrine_henotheist_desc: "While there are many Gods one reigns supreme above all."
 
     k_imperium:0 "Imperium"
     d_pontificate:0 "Pontificate"
+
+    # Religious Glosses 
+
+    JUPITER_LATIN_GLOSS:0 "#bold Jupiter Optimus Maximus#!: Lat. Jupiter Most-High"
+    JUPITER_GREEK_GLOSS:0 "#bold Zeús Hypatos#!: Grk. Zeus the Highest"
+    
+    APOLLO_LATIN_GLOSS:0 "#bold Phoebus Apollo#!: Lat. Apollo the Shining One"
+    APOLLO_GREEK_GLOSS:0 "#bold Phoíbos Apóllon#!: Grk. Apollon the Shining One"
+
+    MINERVA_LATIN_GLOSS:0 "#bold Minerva Protectoris#!: Lat. Minerva the Protectress"
+    MINERVA_GREEK_GLOSS:0 "#bold Athéne Alalkomeneís#!: Grk. Athena the Protectress"
+
+    MARS_LATIN_GLOSS:0 "#bold Mars Ultor#!: Lat. Mars the Avenger"
+    MARS_GREEK_GLOSS:0 "#bold Ares Miaíphonos#!: Grk. Ares Men-Slaughterer"
+
+    CERES_LATIN_GLOSS:0 "#bold Ceres Fecunda#!: Lat. Ceres the Fruitful One"
+    CERES_GREEK_GLOSS:0 "#bold Demeter Karpophóros#!: Grk. Demeter Fruit-Bearer"
+
+    SOL_INVICTUS_LATIN_GLOSS:0 "#bold Sol Invictus#!: Lat. The Unconquered Sun"
+    SOL_INVICTUS_GREEK_GLOSS:0 "#bold Helios Kosmokrátor#!: Grk. Helios Ruler of the Kosmos"
+
+    METEMPSYCHOSIS_LATIN_GLOSS:0 "#bold Metempsychosis#!: Grk. Transmigration of the Psyche"
+    METEMPSYCHOSIS_GREEK_GLOSS:0 "#bold Metempsýchosis#!: Grk. Transmigration of the Psyche"
+
+    GOOD_ORDER_LATIN_GLOSS:0 "#blod Aequitas#!: Lat. The Proper Way (of doing things)"
+    GOOD_ORDER_GREEK_GLOSS:0 "#bold Eunomía#!: Grk. Good Order"
 
     #Druidism and other Celts
 
@@ -443,5 +607,4 @@
  holy_site_alesia_name:0 "Alesia"
 
  k_myrdidin:0 "Myrdidin"
-
 

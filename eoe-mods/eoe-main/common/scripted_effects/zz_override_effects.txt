@@ -1,0 +1,18 @@
+﻿add_prestige_war_defender_effect = {
+	add_prestige = {
+		value = $PRESTIGE_VALUE$
+		if = {
+			limit= {
+                OR = {
+				    scope:defender.culture = {
+					    has_cultural_parameter = more_fame_for_successful_defensive_wars
+				    }
+                    scope:defender.rite = {
+					    rite_has_parameter = eoe_more_fame_for_successful_defensive_wars
+				    }
+                }
+			}
+			multiply = 2
+		}
+	}
+}
