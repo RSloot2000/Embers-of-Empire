@@ -1,0 +1,3 @@
+DUP [05_genes_special_accessories_clothes.txt] cat=clothes idx=254 registers='0',renov_roman_clothes
+DUP [06_genes_special_accessories_headgear.txt] cat=headgear idx=254 registers='0',renov_roman_headgear
+DUP [07_genes_special_accessories_misc.txt] cat=cloaks idx=254 registers='0',renov_roman_cloaks

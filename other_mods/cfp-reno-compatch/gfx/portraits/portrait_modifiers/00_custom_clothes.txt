@@ -1,6 +1,6 @@
 custom_clothes = {
-	 usage = customization
-	 interface_position = 2
+	usage = customization
+	interface_position = 2
 
 	add_accessory_modifiers = {
 		gene = clothes
@@ -693,14 +693,6 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = fp1_commoner_clothes
-		is_valid_custom = {
-			has_fp1_dlc_trigger = yes
-		}
-	}
-
-	add_accessory_modifiers = {
-		gene = clothes
 		template = fp1_low_nobility_clothes
 		is_valid_custom = {
 			has_fp1_dlc_trigger = yes
@@ -1119,11 +1111,6 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = epe_scripted_character_clothes
-	}
-
-	add_accessory_modifiers = {
-		gene = clothes
 		is_valid_custom = {
 			has_ep3_dlc_trigger = yes   # Has DLC items in it so it needs the trigger, or needs to be split out into it's own thing with a DLC trigger
 		}
@@ -1217,3 +1204,4 @@ custom_clothes = {
 	}
 
 }
+

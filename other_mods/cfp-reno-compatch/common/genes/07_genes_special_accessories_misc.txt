@@ -1484,7 +1484,7 @@
 		}
 
 		renov_roman_cloaks = {
-			index = 254
+			index = 53
 			male = {
 				1 = male_cloak_renov_roman_lorica_musculata_cloak
 				1 = male_cloak_renov_roman_lorica_musculata_cloak_imperial

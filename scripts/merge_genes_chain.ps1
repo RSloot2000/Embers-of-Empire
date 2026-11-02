@@ -20,13 +20,24 @@ $src = [ordered]@{
     "Reno"    = "$ws\3798537678\common\genes"
 }
 
-# Files to merge (05-08)
-$files = [ordered]@{
-    "05_genes_special_accessories_clothes.txt"    = $true
-    "06_genes_special_accessories_headgear.txt"   = $true
-    "07_genes_special_accessories_misc.txt"       = $true
-    "08_genes_special_visual_traits.txt"          = $true
+# Files to merge: any .txt in the CFP+EPE compat source that ALSO exists in the
+# Reno source. Scanned dynamically so that when CFP, EPE, or Reno ships a NEW
+# gene file, it is picked up automatically on the next run without editing this
+# script. Only files present in BOTH sources are merged (Reno wins on conflicts);
+# files missing from Reno are left to CFP standalone (which is always loaded).
+$files = [ordered]@{}
+foreach ($cfpFile in (Get-ChildItem $src["CFP+EPE"] -Filter "*.txt")) {
+    $renoPath = Join-Path $src["Reno"] $cfpFile.Name
+    if (Test-Path $renoPath) { $files[$cfpFile.Name] = $true }
 }
+
+# NOTE: CFP standalone is always loaded in the load order, so CFP-only files
+# (hands, earrings, necklaces) are already present via CFP standalone. The compat
+# patch does NOT need to ship them. Shipping them would be counterproductive:
+# CK3 is last-wins by filename and the compat patch loads AFTER CFP, so a copy
+# would override CFP standalone's version and go stale if CFP updates those
+# files later. The compat patch only needs to resolve CONFLICTS on shared files
+# (05-08), where CFP+EPE and Reno both have a file.
 
 foreach ($fname in $files.Keys) {
     Write-Host "`n=== Merging $fname ===" -ForegroundColor Cyan

@@ -6609,7 +6609,7 @@
 			}
 
 			renov_roman_clothes = {
-				index = 254
+				index = 170
 
 				male = {
 					1 = male_clothes_renov_roman_toga_1_senatorial

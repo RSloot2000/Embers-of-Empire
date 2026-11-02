@@ -228,6 +228,67 @@ foreach ($leaf in $leafOrder) {
     }
 }
 
+# ---- post-merge: fix duplicate indices within each leaf category ----
+# CK3 selects a gene by weighted-random INDEX within a category. Two genes sharing
+# the same index in the same category collide (the game randomly picks one), which
+# produces "random clothing" and "missing omophorion". Detect those collisions here
+# and reassign the duplicate (non-first) genes to the lowest FREE index in the
+# category, so every gene gets a unique index. This makes the merge robust against
+# future index collisions instead of requiring one-off manual edits.
+function Get-GeneIndex([string]$raw) {
+    foreach ($line in ($raw -split "`n")) {
+        if ($line -match '^(\s*)index\s*=\s*(\d+)') { return [int]$Matches[2] }
+    }
+    return $null
+}
+function Set-GeneIndex([string]$raw, [int]$newIndex) {
+    $lines = $raw -split "`n"
+    for ($i = 0; $i -lt $lines.Count; $i++) {
+        if ($lines[$i] -match '^(\s*)index\s*=\s*\d+') {
+            $lines[$i] = $Matches[1] + "index = $newIndex"
+            break
+        }
+    }
+    return ($lines -join "`n")
+}
+
+$dupTotal = 0
+foreach ($ps in $mergedByPath.Keys) {
+    $genes = $mergedByPath[$ps]
+    $byIndex = [System.Collections.Generic.Dictionary[int, System.Collections.Generic.List[string]]]::new()
+    foreach ($gname in $genes.Keys) {
+        $idx = Get-GeneIndex $genes[$gname]
+        if ($null -eq $idx) { continue }
+        if (-not $byIndex.ContainsKey($idx)) { $byIndex[$idx] = New-Object System.Collections.Generic.List[string] }
+        $byIndex[$idx].Add($gname)
+    }
+    if ($byIndex.Count -eq 0) { continue }
+    $used = @{}
+    foreach ($idx in $byIndex.Keys) { $used[[string]$idx] = $true }
+    # smallest free indices in this category (not used by any gene here)
+    $free = New-Object System.Collections.Generic.List[int]
+    $probe = 0
+    while ($probe -lt 100000) {
+        if (-not $used.ContainsKey([string]$probe)) { [void]$free.Add($probe) }
+        $probe++
+    }
+    $freePtr = 0
+    foreach ($idx in $byIndex.Keys) {
+        $names = $byIndex[$idx]
+        if ($names.Count -le 1) { continue }
+        for ($k = 1; $k -lt $names.Count; $k++) {
+            $gname = $names[$k]
+            $newIdx = $free[$freePtr]; $freePtr++
+            $genes[$gname] = Set-GeneIndex $genes[$gname] $newIdx
+            Write-Host "    DUP[$ps] idx=$idx -> $gname reassigned $idx -> $newIdx"
+            $dupTotal++
+        }
+    }
+}
+if ($dupTotal -gt 0) {
+    Write-Host "Reassigned $dupTotal duplicate index(es) to free spots."
+}
+
 # Serialize the tree.
 function Emit-Node($node, [int]$indent) {
     $pad = ' ' * (4 * $indent)

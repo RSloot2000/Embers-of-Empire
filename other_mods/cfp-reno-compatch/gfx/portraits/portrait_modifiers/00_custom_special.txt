@@ -1,6 +1,6 @@
 custom_special = {
-	 usage = customization
-	 interface_position = 5
+	usage = customization
+	interface_position = 5
 
 	add_accessory_modifiers = {
 		gene = special_headgear_spectacles
@@ -22,6 +22,12 @@ custom_special = {
 		template = blindfold
 	}
 
+}
+
+custom_special_crowns_crests = {
+	usage = customization
+	interface_position = 7
+
 	add_accessory_modifiers = {
 		gene = additive_headgear
 		template = no_additive
@@ -32,7 +38,7 @@ custom_special = {
 		template = no_headgear
 	}
 
-    add_accessory_modifiers = {
+	add_accessory_modifiers = {
 		gene = additive_headgear
 		template = sp3_western_royalty_headdress
 		is_valid_custom = {
@@ -105,13 +111,11 @@ custom_special = {
 		}
 	}
 
-	add_accessory_modifiers = {
-		gene = additive_headgear
-		template = ccp5_bishop_mitre
-		is_valid_custom = {
-			has_cp5_dlc_trigger = yes
-		}
-	}
+}
+
+custom_special_masks = {
+	usage = customization
+	interface_position = 8
 
 	add_accessory_modifiers = {
 		gene = special_headgear_face_mask
@@ -131,7 +135,7 @@ custom_special = {
 	add_accessory_modifiers = {
 		gene = special_headgear_face_mask
 		template = fp3_iranian_face_mask_open
-	}
+	}	
 
 	add_accessory_modifiers = {
 		gene = special_headgear_face_mask
@@ -151,7 +155,7 @@ custom_special = {
 	add_accessory_modifiers = {
 		gene = special_headgear_face_mask
 		template = tgp_japanese_face_mask
-	}
+	}	
 
 	add_accessory_modifiers = {
 		gene = special_headgear_face_mask
@@ -164,3 +168,4 @@ custom_special = {
 	}
 
 }
+

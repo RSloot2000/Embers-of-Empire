@@ -1332,7 +1332,7 @@
 		}
 
 		    pregnant = { 
-		        index = 0 
+		        index = 1
 		        female = { 
 		            setting = { attribute = "bs_body_pregnant_1" value = { min = 0.0 max = 1.0 }  } 
 		        }

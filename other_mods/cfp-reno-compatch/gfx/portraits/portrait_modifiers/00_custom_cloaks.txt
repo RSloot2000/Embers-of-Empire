@@ -1,6 +1,6 @@
 custom_cloaks = {
-	 usage = customization
-	 interface_position = 3
+	usage = customization
+	interface_position = 3
 
 	add_accessory_modifiers = {
 		gene = cloaks
@@ -357,3 +357,4 @@ custom_cloaks = {
 	}
 
 }
+
