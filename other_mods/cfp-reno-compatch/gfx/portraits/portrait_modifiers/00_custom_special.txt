@@ -1,4 +1,4 @@
-custom_special = {
+﻿custom_special = {
 	usage = customization
 	interface_position = 5
 
@@ -135,7 +135,7 @@ custom_special_masks = {
 	add_accessory_modifiers = {
 		gene = special_headgear_face_mask
 		template = fp3_iranian_face_mask_open
-	}	
+	}
 
 	add_accessory_modifiers = {
 		gene = special_headgear_face_mask
@@ -155,6 +155,11 @@ custom_special_masks = {
 	add_accessory_modifiers = {
 		gene = special_headgear_face_mask
 		template = tgp_japanese_face_mask
+	}
+
+	add_accessory_modifiers = {
+		gene = special_headgear_face_mask
+		template = gdp_western_face_mask
 	}	
 
 	add_accessory_modifiers = {

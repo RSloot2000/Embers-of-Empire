@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
 Merge two CK3 portrait modifier files (union of add_accessory_modifiers blocks by template name).
 A = CFP+EPE compat (base), B = Reno (leading). Shared templates keep B's (Reno) version.
@@ -189,6 +189,6 @@ foreach ($sectionB in $parseB) {
 # Tidy: collapse 3+ newlines to 2
 $output = $sb.ToString() -replace "(\n){3,}", "`n`n"
 
-[System.IO.File]::WriteAllText($Out, $output)
+[System.IO.File]::WriteAllText($Out, $output, (New-Object System.Text.UTF8Encoding($true)))
 Write-Host "Wrote merged file: $Out"
 Write-Host "  total templates: $($aKeys.Count + $onlyB.Count)  (A=$($aKeys.Count), B-only appended=$($onlyB.Count))"

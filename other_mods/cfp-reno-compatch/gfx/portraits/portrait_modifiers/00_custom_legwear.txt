@@ -1,4 +1,4 @@
-custom_legwear = {
+﻿custom_legwear = {
 	usage = customization
 	interface_position = 6
 
@@ -214,7 +214,17 @@ custom_legwear = {
 
 	add_accessory_modifiers = {
 		gene = legwear
-		template = cfp_sub_saharan_common_legwear
+		template = epe_sahelian_nob_lo_legwear 
+	}
+
+	add_accessory_modifiers = {
+		gene = legwear
+		template = epe_sahelian_nob_hi_legwear 
+	}
+
+	add_accessory_modifiers = {
+		gene = legwear
+		template = epe_sahelian_war_legwear 
 	}
 
 	add_accessory_modifiers = {

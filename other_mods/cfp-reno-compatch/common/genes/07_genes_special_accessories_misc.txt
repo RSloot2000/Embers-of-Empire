@@ -1,4 +1,4 @@
-    special_genes = {
+﻿    special_genes = {
         accessory_genes = {
             legwear = {
 
@@ -20,7 +20,6 @@
 				1 = m_legwear_sec_tgp_japanese_com_01
 				1 = m_legwear_sec_tgp_japanese_war_nob_01
 				1 = m_legwear_sec_tgp_japanese_imp_01
-
 			}
 			female = {
 				1 = female_legwear_secular_western_common_01
@@ -383,8 +382,87 @@
 			girl = female
 		}		
 
-		spymaster_legwear = {
+		cfp_western_war_legwear_late = {
 			index = 28
+			male = {
+				1 = male_legwear_secular_western_cfp_war_plate_01
+			}
+			female = {
+				1 = female_legwear_secular_western_cfp_war_plate_01
+			}
+			boy = male
+			girl = female
+		}
+
+		cfp_sub_saharan_common_legwear = {
+			index = 29
+			male = {
+				1 = male_legwear_secular_sub_saharan_cfp_common_01
+			}
+			female = {
+				1 = female_legwear_secular_sub_saharan_cfp_common_01
+			}
+			boy = male
+			girl = female
+		}
+
+		cfp_javanese_common_legwear = {
+			index = 30
+			male = {
+				1 = male_legwear_secular_java_cfp_common_01
+			}
+			female = {
+				1 = empty
+			}
+			boy = male
+			girl = female
+		}
+
+		cfp_javanese_nobility_legwear = {
+			index = 31
+			male = {
+				1 = male_legwear_secular_java_cfp_high_nobility_01
+			}
+			female = {
+				1 = empty
+			}
+			boy = male
+			girl = female
+		}
+
+		cfp_javanese_royalty_legwear = {
+			index = 32
+			male = {
+				1 = male_legwear_secular_java_cfp_royalty_01
+			}
+			female = {
+				1 = empty
+			}
+			boy = male
+			girl = female
+		}
+
+		epe_legwear_test_portrait_editor = { ###this Portrait editor testing purposes
+			index = 248
+			male = {
+			   ###Commoner
+				1 = m_legwear_sec_andalusian_nob_01_lo
+			   ###Noble
+				1 = m_legwear_sec_andalusian_nob_01_hi				
+			}
+			female = {
+			   ###Commoner
+				1 = f_legwear_sec_andalusian_nob_01_lo
+			   ###Noble
+				1 = f_legwear_sec_andalusian_nob_01_hi	
+
+			}
+			boy = male
+			girl = female
+		}
+
+		spymaster_legwear = {
+			index = 1000
 			male = {
 			   ###Western
 				1 = male_legwear_epe_western_spymaster
@@ -400,7 +478,7 @@
 		}
 
 		fp2_andalusian_legwear = {
-			index = 29
+			index = 1001
 			male = {
 			   ###Commoner
 				1 = m_legwear_sec_andalusian_nob_01_lo
@@ -419,7 +497,7 @@
 		}
 
 		epe_ottoman_turks_legwear = {
-			index = 30
+			index = 1002
 			male = {
 			   ###Noble
 				1 = m_legwear_sec_epe_ottomans_01_lo				
@@ -433,68 +511,53 @@
 			girl = female
 		}	
 
-		cfp_western_war_legwear_late = {
-			index = 31
+		epe_sahelian_nob_lo_legwear = {
+			index = 1003
 			male = {
-				1 = male_legwear_secular_western_cfp_war_plate_01
+			   ###Low Noble	
+				1 = m_legwear_epe_sahelian_nob_lo_01	
+				1 = male_legwear_secular_mena_common_01				
 			}
 			female = {
-				1 = female_legwear_secular_western_cfp_war_plate_01
+			   ###Low Noble	
+				1 = f_legwear_epe_sahelian_nob_lo_01
 			}
 			boy = male
 			girl = female
 		}
 
-		cfp_sub_saharan_common_legwear = {
-			index = 32
+		epe_sahelian_nob_hi_legwear = {
+			index = 1004
 			male = {
-				1 = male_legwear_secular_sub_saharan_cfp_common_01
+			   ###High Noble	
+				1 = m_legwear_epe_sahelian_nob_hi_01
+				1 = male_legwear_secular_mena_nobility_01
+				
 			}
 			female = {
-				1 = female_legwear_secular_sub_saharan_cfp_common_01
+			   ###High Noble	
+				1 = f_legwear_epe_sahelian_nob_hi_01	
 			}
 			boy = male
 			girl = female
 		}
 
-		cfp_javanese_common_legwear = {
-			index = 33
+		epe_sahelian_war_legwear = {
+			index = 1005
 			male = {
-				1 = male_legwear_secular_java_cfp_common_01
-			}
-			female = {
-				1 = empty
-			}
-			boy = male
-			girl = female
-		}
+				1 = male_legwear_epe_sahelian_war_nobility_01
 
-		cfp_javanese_nobility_legwear = {
-			index = 34
-			male = {
-				1 = male_legwear_secular_java_cfp_high_nobility_01
 			}
 			female = {
-				1 = empty
-			}
-			boy = male
-			girl = female
-		}
-
-		cfp_javanese_royalty_legwear = {
-			index = 35
-			male = {
-				1 = male_legwear_secular_java_cfp_royalty_01
-			}
-			female = {
-				1 = empty
+				1 = female_legwear_epe_sahelian_war_nobility_01	
+				
 			}
 			boy = male
 			girl = female
 		}
 
 		renov_roman_legwear = {
-			index = 254
+			index = 33
 			male = {
 				1 = male_legwear_renov_roman_sandals
 				1 = male_legwear_renov_roman_lorica_musculata_legs
@@ -568,6 +631,12 @@
 				1 = m_cloaks_ep3_byzantine_era1_imp_01
 				1 = m_cloaks_ep3_byzantine_era2_nob_01
 				1 = m_cloaks_sec_ep3_byzantine_era2_imp_01_loros
+				1 = m_cloak_sec_gdp_western_era4_roy_01
+				1 = m_cloak_sec_gdp_western_era4_roy_02
+				1 = m_cloak_sec_gdp_western_com_01
+				1 = m_cloak_sec_gdp_western_com_02
+				1 = m_cloak_sec_gdp_western_com_03				
+				####byzantine imperial				
 				1 = male_byzantine_imperial_sagum_02
 				1 = male_byzantine_imperial_sagum_02_plane				
 			}
@@ -915,36 +984,281 @@
 			girl = female
 		}
 
-		ccp7_mino_com_01 = {
-			index = 23
-			male = {
-				1 = empty
-				1 = m_cloaks_sec_ccp_mino_com_01
-				1 = male_furs_secular_fp1_nobility_03
-			}
-			female = {
-				1 = empty
-				1 = f_cloaks_sec_ccp_mino_com_01
-				1 = female_furs_secular_fp1_nobility_03
-			}
-			boy = male
-			girl = female
-		}		
-
-		pam_cloak_catholic_hi_01 = {
-				index = 24
+			ccp7_mino_com_01 = {
+				index = 23
 				male = {
-					1 = m_cloaks_rel_pam_catholic_hi_01
+					1 = empty
+					1 = m_cloaks_sec_ccp_mino_com_01
+					1 = male_furs_secular_fp1_nobility_03
 				}
 				female = {
-#					1 = 
+					1 = empty
+					1 = f_cloaks_sec_ccp_mino_com_01
+					1 = female_furs_secular_fp1_nobility_03
 				}
 				boy = male
 				girl = female
+			}
+
+			gdp_western_era4_royalty = {
+				index = 24
+				male = {
+					1 = m_cloak_sec_gdp_western_era4_roy_01
+					1 = m_cloak_sec_gdp_western_era4_roy_02
+				}
+				female = {
+					1 = empty
+				}
+				boy = male
+				girl = female
+			}
+
+			gdp_western_commoner_cloak = {
+				index = 25
+				male = {
+					1 = m_cloak_sec_gdp_western_com_01
+					1 = m_cloak_sec_gdp_western_com_02
+					1 = m_cloak_sec_gdp_western_com_03
+
+				}
+				female = {
+					1 = f_cloak_sec_gdp_western_com_01
+					1 = f_cloak_sec_gdp_western_com_02
+					1 = f_cloak_sec_gdp_western_com_03
+				}
+				boy = male
+				girl = female
+			}
+
+			gdp_western_commoner_hood_on = {
+				index = 26
+				male = {
+					1 = m_cloak_sec_gdp_western_com_01_b
+					1 = m_cloak_sec_gdp_western_com_02_b
+					1 = m_cloak_sec_gdp_western_com_03_b
+
+				}
+				female = {
+				#	1 = f_cloak_sec_gdp_western_com_01_b
+				#	1 = f_cloak_sec_gdp_western_com_02_b
+				#	1 = f_cloak_sec_gdp_western_com_03_b
+				}
+				boy = male
+				girl = female
+			}
+
+			gdp_western_commoner_era1 = {
+				index = 27
+				male = {
+					2 = m_cloaks_sec_gdp_western_era1_com_01
+					1 = m_cloak_sec_gdp_western_era1_com_02_a
+					1 = m_cloak_sec_gdp_western_era1_com_02_b
+
+				}
+				female = {
+					2 = f_cloaks_sec_gdp_western_era1_com_01
+					1 = f_cloak_sec_gdp_western_era1_com_02_a
+					1 = f_cloak_sec_gdp_western_era1_com_02_b
+				}
+				boy = male
+				girl = female
+			}
+
+			gdp_western_early_era1_commoner = {        #dlc free
+				index = 28
+				male = {
+					2 = m_cloaks_sec_gdp_western_era1_com_01
+					1 = m_cloak_sec_gdp_western_era1_com_02_a
+
+				}
+				female = {
+					2 = f_cloaks_sec_gdp_western_era1_com_01
+					1 = f_cloak_sec_gdp_western_era1_com_02_a
+				}
+				boy = male
+				girl = female
+			}
+
+			pam_cloak_catholic_hi_01 = {
+					index = 29
+					male = {
+						1 = m_cloaks_rel_pam_catholic_hi_01
+					}
+					female = {
+	#					1 =
+					}
+				boy = male
+				girl = female
+			}
+
+		cfp_western_ermine = {
+			index = 40
+			male = {
+				1 = male_cloaks_secular_western_cfp_ermine_01
+				1 = male_cloaks_secular_byzantine_cfp_ermine_01
+			}
+			female = {
+				1 = female_cloaks_secular_western_cfp_ermine_01
+				1 = female_cloaks_secular_byzantine_cfp_ermine_01
+			}
+			boy = male
+			girl = female
 		}
 
+		cfp_western_commoner = {
+			index = 41
+			male = {
+				8 = empty
+				1 = male_cloaks_secular_western_cfp_common_01
+				1 = male_cloaks_secular_western_cfp_crusades_06
+			}
+			female = {
+				8 = empty
+				2 = female_cloaks_secular_western_cfp_crusades_06
+			}
+			boy = male
+			girl = female
+		}
+
+		cfp_western_crusades_commoner = {
+			index = 42
+			male = {
+				1 = male_cloaks_secular_western_cfp_crusades_03
+				# 1 = male_cloaks_secular_western_cfp_crusades_06
+			}
+			female = {
+				1 = female_cloaks_secular_western_cfp_crusades_03
+				# 1 = female_cloaks_secular_western_cfp_crusades_06
+			}
+			boy = male
+			girl = female
+		}
+
+		cfp_western_crusades = {
+			index = 43
+			male = {
+				1 = male_cloaks_secular_western_cfp_crusades_01
+				1 = male_cloaks_secular_western_cfp_crusades_02 # black
+			}
+			female = {
+				1 = female_cloaks_secular_western_cfp_crusades_01
+				1 = female_cloaks_secular_western_cfp_crusades_02 # black
+			}
+		}
+
+		cfp_religious_muslim = {
+			index = 44
+			male = {
+				1 = male_cloaks_secular_mena_cfp_taylasan_01
+				1 = male_cloaks_secular_mena_cfp_taylasan_02
+			}
+			female = {
+				1 = empty
+			}
+			boy = male
+			girl = female
+		}
+
+		cfp_norse_war = {
+			index = 45
+			male = {
+				2 = empty
+				1 = male_cloaks_secular_northern_war_viking_shield_01
+			}
+			female = {
+				2 = empty
+				1 = female_cloaks_secular_northern_war_viking_shield_01
+			}
+			boy = male
+			girl = female
+		}
+
+		cfp_norman_war = {
+			index = 46
+			male = {
+				2 = empty
+				1 = male_cloaks_secular_western_war_norman_shield_01
+			}
+			female = {
+				2 = empty
+				1 = female_cloaks_secular_western_war_norman_shield_01
+			}
+			boy = male
+			girl = female
+		}
+
+		cfp_african_royalty = {
+			index = 47
+			male = {
+				1 = male_cloaks_secular_sub_saharan_cfp_apron_01
+			}
+			female = {
+				1 = female_cloaks_secular_sub_saharan_cfp_apron_01
+			}
+		}
+
+		cfp_religious_catholic_head = {
+			index = 48
+			male = {
+				1 = male_cloaks_religious_catholic_cfp_head_01
+			}
+			female = {
+				1 = empty
+			}
+			boy = male
+			girl = female
+		}
+
+		cfp_religious_catholic_high_northern = {
+			index = 49
+			male = {
+				1 = male_cloaks_religious_catholic_cfp_tribal_01
+			}
+			female = {
+				1 = empty
+			}
+			boy = male
+			girl = female
+		}
+
+		cfp_religious_orthodox_high = {
+			index = 50
+			male = {
+				1 = male_cloaks_religious_orthodox_cfp_omophorion_01
+			}
+			female = {
+				1 = empty
+			}
+			boy = male
+			girl = female
+		}
+
+		cfp_fantasy_cloaks = {
+			index = 51
+			male = {
+				1 = male_cloaks_secular_fantasy_cfp_wings_01
+			}
+			female = {
+				1 = female_cloaks_secular_fantasy_cfp_wings_01
+			}
+			boy = male
+			girl = female
+		}
+
+			epe_cloaks_test_portrait_editor = { ###this Portrait editor testing purposes
+				index = 248
+				male = {
+					#1 = male_cloaks_secular_byzantine_royalty_01
+					1 = m_cloaks_sec_ep2_byz_era1_roy_01_hi
+					1 = male_byzantine_royal_sagum_01				
+				}
+				female = {
+					1 = female_cloaks_secular_byzantine_royalty_01
+				}
+			}			
+
 			byzantine_royalty = {
-				index = 25
+				index = 1000
 				male = {
 					#1 = male_cloaks_secular_byzantine_royalty_01
 					1 = m_cloaks_sec_ep2_byz_era1_roy_01_hi
@@ -956,7 +1270,7 @@
 			}	
 
 			bulgarian_royalty = {
-				index = 26
+				index = 1001
 				male = {
 					1 = m_cloaks_ep3_bulgarian_era1_imp_01		
 				}
@@ -966,7 +1280,7 @@
 			}	
 
 			south_slav_royalty = {
-				index = 27
+				index = 1002
 				male = {
 					1 = male_south_slav_royalty_sagum_01	
 					1 = m_cloaks_sec_ep2_south_slav_era1_roy_01				
@@ -977,7 +1291,7 @@
 			}	
 
 			georgia_royalty = {
-				index = 28
+				index = 1003
 				male = {
 					1 = male_georgia_royalty_sagum_01	
 					1 = m_cloaks_sec_ep2_georgian_era1_roy_01				
@@ -988,7 +1302,7 @@
 			}
 
 			ep3_georgian_era2_roy_01_loros = {
-				index = 29
+				index = 1004
 				male = {
 					1 = m_cloaks_sec_ep3_georgian_era2_roy_01_loros
 				}
@@ -999,7 +1313,7 @@
 			}
 
 			armenian_royalty = {
-				index = 30
+				index = 1005
 				male = {
 					1 = male_armenian_royalty_sagum_01	
 					1 = m_cloaks_sec_ep2_armenian_era1_roy_01					
@@ -1010,7 +1324,7 @@
 			}	
 
 			german_royalty = {
-				index = 31
+				index = 1006
 				male = {
 					2 = male_cloaks_secular_western_royalty_01	
 				}
@@ -1020,7 +1334,7 @@
 			}		
 
 			eastern_slav_cloak = {
-				index = 32
+				index = 1007
 				male = {
 					5 = empty			
 					2 = male_cloaks_northern_slav_low_01
@@ -1038,7 +1352,7 @@
 			}
 
 			eastern_slav_cloak_high_nobility = {
-				index = 33
+				index = 1008
 				male = {
 					2 = male_cloaks_northern_slav_high_01
 					5 = male_cloaks_northern_slav_high_02
@@ -1051,7 +1365,7 @@
 			}	
 
 			eastern_slav_cloak_royalty = {
-				index = 34
+				index = 1009
 				male = {
 					5 = male_cloaks_northern_slav_royalty_01
 					5 = male_cloaks_northern_slav_royalty_02
@@ -1063,7 +1377,7 @@
 			}
 
 			balto_finnic_cloak = {
-				index = 35
+				index = 1010
 				male = {
 					5 = empty			
 					2 = male_cloaks_balto_finnic_low_01
@@ -1081,7 +1395,7 @@
 			}
 
 			balto_finnic_cloak_high_nobility = {
-				index = 36
+				index = 1011
 				male = {
 					2 = male_cloaks_balto_finnic_high_01
 					2 = male_cloaks_balto_finnic_high_02
@@ -1095,7 +1409,7 @@
 			}
 
 			early_west_slav_cloak = {
-				index = 37
+				index = 1012
 				male = {
 					5 = empty			
 					2 = male_cloaks_northern_slav_low_01
@@ -1113,7 +1427,7 @@
 			}
 
 			early_west_slav_cloak_high_nobility = {
-				index = 38
+				index = 1013
 				male = {
 					2 = male_cloaks_northern_slav_high_01
 					5 = male_cloaks_northern_slav_high_02
@@ -1126,7 +1440,7 @@
 			}
 
 			gaelic_cloak = {
-				index = 39
+				index = 1014
 				male = {
 					3 = empty			
 					2 = male_cloaks_irish_low_01
@@ -1144,7 +1458,7 @@
 			}
 
 			gaelic_cloak_high_nobility = {
-				index = 40
+				index = 1015
 				male = {
 					2 = male_cloaks_irish_high_01
 					2 = male_cloaks_irish_high_02
@@ -1158,7 +1472,7 @@
 			}	
 
 			gaelic_cloak_royalty_nobility = {
-				index = 41
+				index = 1016
 				male = {
 					2 = male_cloaks_irish_royalty_01
 					2 = male_cloaks_irish_royalty_02
@@ -1178,7 +1492,7 @@
 			}
 
 			early_islamic_iranian_royalty = {
-				index = 42
+				index = 1017
 				male = {
 					2 = male_cloak_early_iranian_nobility_v2
 				}
@@ -1188,7 +1502,7 @@
 			}
 
 			eastern_iranian_royalty = {
-				index = 43
+				index = 1018
 				male = {
 					2 = male_cloak_eastern_iranian_nobility_v2
 				}
@@ -1198,7 +1512,7 @@
 			}
 
 			ep2_cloak_western_era1_royalty_nobility = {
-				index = 44
+				index = 1019
 				male = {
 					2 = m_cloaks_sec_ep2_western_era1_nob_01_roy  ##Era1 Royal
 					2 = male_west_sagum_02a_royalty               ##Era1 Royal	
@@ -1220,7 +1534,7 @@
 			}
 
 			byzantine_imperial_war_cloak = {
-				index = 45
+				index = 1020
 				male = {
 				####Imperial
 					2 = male_cloak_epe_byzantine_war_imperial_01
@@ -1237,7 +1551,7 @@
 			}
 
 			epe_spymaster_cloaks = {
-				index = 46
+				index = 1021
 				male = {		
 					2 = male_cloak_western_spy_master_01   ##Western
 					2 = male_cloak_mena_spy_master_01      ##Mena
@@ -1254,7 +1568,7 @@
 			}
 
 			brythonic_low = {
-				index = 47
+				index = 1022
 				male = {
 					1 = m_cloaks_sec_ep2_brythonic_era1_nob_01_lo
 					# 1 = male_brythonic_low_sagum_02					
@@ -1267,7 +1581,7 @@
 			}
 
 			brythonic_duchy = {
-				index = 48
+				index = 1023
 				male = {
 					1 = m_cloaks_sec_ep2_brythonic_era1_nob_01_hi			
 					# 1 = male_brythonic_high_sagum_02					
@@ -1280,7 +1594,7 @@
 			}
 
 			brythonic_royal = {
-				index = 49
+				index = 1024
 				male = {
 					1 = m_cloaks_sec_ep2_brythonic_era1_nob_01_roy								
 				}
@@ -1290,7 +1604,7 @@
 			}
 
 		sp2_norman_sicilian_cloak_imperial = {
-				index = 50
+				index = 1025
 				male = {
 					2 = m_cloaks_sec_ep3_norman_sicilian_roy_01_loros				
 					2 = m_cloaks_sec_sp2_norman_sicilian_imp_01
@@ -1304,7 +1618,7 @@
 		}
 
 		ep2_cloak_western_war_era1 = {
-			index = 51
+			index = 1026
 			male = {
 				1 = male_frankish_era1war_low_sagum_01			
 				1 = male_frankish_era1war_low_sagum_02
@@ -1317,7 +1631,7 @@
 		}
 
 		epe_scripted_character_cloaks = {
-			index = 52
+			index = 1027
 			male = {
 				# EPE Kingdom of Heaven
 				1 = m_cloaks_west_sagum_03a_epe_baldwin_white  ###Baldwin IV				
@@ -1329,162 +1643,8 @@
 			girl = female
 		}		
 
-		cfp_western_ermine = {
-			index = 244
-			male = {
-				1 = male_cloaks_secular_western_cfp_ermine_01
-				1 = male_cloaks_secular_byzantine_cfp_ermine_01
-			}
-			female = {
-				1 = female_cloaks_secular_western_cfp_ermine_01
-				1 = female_cloaks_secular_byzantine_cfp_ermine_01
-			}
-			boy = male
-			girl = female
-		}
-
-		cfp_western_commoner = {
-			index = 245
-			male = {
-				8 = empty
-				1 = male_cloaks_secular_western_cfp_common_01
-				1 = male_cloaks_secular_western_cfp_crusades_06
-			}
-			female = {
-				8 = empty
-				2 = female_cloaks_secular_western_cfp_crusades_06
-			}
-			boy = male
-			girl = female
-		}
-
-		cfp_western_crusades_commoner = {
-			index = 246
-			male = {
-				1 = male_cloaks_secular_western_cfp_crusades_03
-				# 1 = male_cloaks_secular_western_cfp_crusades_06
-			}
-			female = {
-				1 = female_cloaks_secular_western_cfp_crusades_03
-				# 1 = female_cloaks_secular_western_cfp_crusades_06
-			}
-			boy = male
-			girl = female
-		}
-
-		cfp_western_crusades = {
-			index = 247
-			male = {
-				1 = male_cloaks_secular_western_cfp_crusades_01
-				1 = male_cloaks_secular_western_cfp_crusades_02 # black
-			}
-			female = {
-				1 = female_cloaks_secular_western_cfp_crusades_01
-				1 = female_cloaks_secular_western_cfp_crusades_02 # black
-			}
-		}
-
-		cfp_religious_muslim = {
-			index = 248
-			male = {
-				1 = male_cloaks_secular_mena_cfp_taylasan_01
-				1 = male_cloaks_secular_mena_cfp_taylasan_02
-			}
-			female = {
-				1 = empty
-			}
-			boy = male
-			girl = female
-		}
-
-		cfp_norse_war = {
-			index = 249
-			male = {
-				2 = empty
-				1 = male_cloaks_secular_northern_war_viking_shield_01
-			}
-			female = {
-				2 = empty
-				1 = female_cloaks_secular_northern_war_viking_shield_01
-			}
-			boy = male
-			girl = female
-		}
-
-		cfp_norman_war = {
-			index = 250
-			male = {
-				2 = empty
-				1 = male_cloaks_secular_western_war_norman_shield_01
-			}
-			female = {
-				2 = empty
-				1 = female_cloaks_secular_western_war_norman_shield_01
-			}
-			boy = male
-			girl = female
-		}
-
-		cfp_african_royalty = {
-			index = 251
-			male = {
-				1 = male_cloaks_secular_sub_saharan_cfp_apron_01
-			}
-			female = {
-				1 = female_cloaks_secular_sub_saharan_cfp_apron_01
-			}
-		}
-
-		cfp_religious_catholic_head = {
-			index = 252
-			male = {
-				1 = male_cloaks_religious_catholic_cfp_head_01
-			}
-			female = {
-				1 = empty
-			}
-			boy = male
-			girl = female
-		}
-
-		cfp_religious_catholic_high_northern = {
-			index = 253
-			male = {
-				1 = male_cloaks_religious_catholic_cfp_tribal_01
-			}
-			female = {
-				1 = empty
-			}
-			boy = male
-			girl = female
-		}
-
-		cfp_religious_orthodox_high = {
-			index = 254
-			male = {
-				1 = male_cloaks_religious_orthodox_cfp_omophorion_01
-			}
-			female = {
-				1 = empty
-			}
-			boy = male
-			girl = female
-		}
-
-		cfp_fantasy_cloaks = {
-			index = 255
-			male = {
-				1 = male_cloaks_secular_fantasy_cfp_wings_01
-			}
-			female = {
-				1 = female_cloaks_secular_fantasy_cfp_wings_01
-			}
-			boy = male
-			girl = female
-		}
-
 		renov_roman_cloaks = {
-			index = 53
+			index = 1028
 			male = {
 				1 = male_cloak_renov_roman_lorica_musculata_cloak
 				1 = male_cloak_renov_roman_lorica_musculata_cloak_imperial
@@ -2683,8 +2843,58 @@
 		girl = female
 	}
 
+			gdp_juggling_ball_left = {
+				index = 116
+				male = {
+					1 = gdp_juggling_ball_01_left
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_meatbone_left = {
+				index = 117
+				male = {
+					1 = gdp_meatbone_01_left
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_tally_stick_left = {
+				index = 118
+				male = {
+					1 = gdp_tally_stick_01_left
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_coin_01_a_left = {
+				index = 119
+				male = {
+					1 = gdp_coin_01_a_portrait_left
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_salami_01_a = {
+				index = 120
+				male = {
+					1 = gdp_salami_01_a_portrait
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
 	cfp_javanese_dagger = {
-		index = 116
+		index = 150
 		male = {
 			1 = cfp_kris_dagger_equipped_01
 		}
@@ -2694,7 +2904,7 @@
 	}
 
 	cfp_globus = {
-		index = 117
+		index = 151
 		male = {
 			1 = cfp_globus_01
 		}
@@ -2704,7 +2914,7 @@
 	}
 
 	cfp_potion = {
-		index = 118
+		index = 152
 		male = {
 			1 = cfp_potion_01
 		}
@@ -2714,7 +2924,7 @@
 	}
 
 	cfp_cauldron = {
-		index = 119
+		index = 153
 		male = {
 			1 = cfp_cauldron_01
 		}
@@ -2724,7 +2934,7 @@
 	}
 
 	cfp_bonfire = {
-		index = 120
+		index = 154
 		male = {
 			1 = cfp_bonfire_01
 		}
@@ -2734,7 +2944,7 @@
 	}
 
 	cfp_globus_regalia = {
-		index = 121
+		index = 155
 		male = {
 			1 = cfp_globus_02
 		}
@@ -2744,6 +2954,15 @@
 	}
             }
             props_right = {
+
+		no_props = {
+			index = 0
+			male = {
+			}
+			female = male
+			boy = male
+			girl = female
+		}
 
 		ep1_mena_book_big = {
 			index = 1
@@ -3981,8 +4200,108 @@
 			girl = female
 		}		
 
+			gdp_juggling_ball_right = {
+				index = 122
+				male = {
+					1 = gdp_juggling_ball_01_right
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_meatbone_right = {
+				index = 123
+				male = {
+					1 = gdp_meatbone_01_right
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_coin_01_a_right = {
+				index = 124
+				male = {
+					1 = gdp_coin_01_a_portrait_right
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_tally_stick_right = {
+				index = 125
+				male = {
+					1 = gdp_tally_stick_01_right
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_scale_01_a = {
+				index = 126
+				male = {
+					1 = gdp_scale_01_a_portrait
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_yoke_01_a = {
+				index = 127
+				male = {
+					1 = gdp_yoke_01_a_portrait
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			indian_box_01_a = {
+				index = 128
+				male = {
+					1 = indian_box_01_a_portrait
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			mediterranean_box_01_a = {
+				index = 129
+				male = {
+					1 = mediterranean_box_01_a_portrait
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			mena_box_01_a = {
+				index = 130
+				male = {
+					1 = mena_box_01_a_portrait
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			western_box_01_a = {
+				index = 131
+				male = {
+					1 = western_box_01_a_portrait
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
 		cfp_scepter = {
-			index = 122
+			index = 150
 			male = {
 				1 = cfp_scepter_01
 			}
@@ -3992,7 +4311,7 @@
 		}
 
 		cfp_scepter_regalia = {
-			index = 123
+			index = 151
 			male = {
 				1 = cfp_scepter_02
 			}
@@ -4002,7 +4321,7 @@
 		}
 
 		cfp_broom = {
-			index = 124
+			index = 152
 			male = {
 				1 = cfp_broom_01
 			}
@@ -4012,6 +4331,25 @@
 		}
             }
             animated_props = {
+
+			no_props = {
+				index = 0
+				male = {
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			ep2_falcon_peregrine = {
+				index = 1
+				male = {
+					1 = ep2_falcon_peregrine_01
+				}
+				female = male
+				boy = male
+				girl = female
+			}
 
 			ep2_horse_idle = {
 				index = 2
@@ -4294,8 +4632,8 @@
 				}
 				female = male
 				boy = {
-					1 = mpo_sheep_female_01_character_view
-					1 = mpo_sheep_female_02_character_view
+					1 = mpo_sheep_female_01
+					1 = mpo_sheep_female_02
 				}
 				girl = boy
 			}
@@ -4320,6 +4658,76 @@
 				index = 23
 				male = {
 					1 = tgp_paged_chinese_book_01
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_dromedary = {
+				index = 24
+				male = {
+					1 = gdp_dromedary_01
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_dromedary_saddle = {
+				index = 25
+				male = {
+					1 = gdp_dromedary_saddle_01
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_dromedary_baggage = {
+				index = 26
+				male = {
+					1 = gdp_dromedary_baggage_01
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_donkey = {
+				index = 27
+				male = {
+					1 = gdp_donkey_01
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_donkey_saddle_riding = {
+				index = 28
+				male = {
+					1 = gdp_donkey_saddle_01
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_donkey_saddle_no_riding = {
+				index = 29
+				male = {
+					1 = gdp_donkey_saddle_02
+				}
+				female = male
+				boy = male
+				girl = female
+			}
+
+			gdp_donkey_baggage = {
+				index = 30
+				male = {
+					1 = gdp_donkey_baggage_01
 				}
 				female = male
 				boy = male

@@ -1,4 +1,4 @@
-custom_clothes = {
+﻿custom_clothes = {
 	usage = customization
 	interface_position = 2
 
@@ -12,12 +12,127 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = most_clothes_no_dlc
+		template = epe_scripted_character_clothes
 	}	
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = epe_scripted_character_clothes
+		template = gdp_mena_republic_clothes
+		is_valid_custom = {
+		has_gdp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = gdp_mena_low_nobility_clothes
+		is_valid_custom = {
+		has_gdp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = gdp_mena_high_nobility_clothes
+		is_valid_custom = {
+			has_gdp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = gdp_western_commoner_clothes
+		is_valid_custom = {
+			has_gdp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = gdp_western_era4_low_nobility_clothes
+		is_valid_custom = {
+			has_gdp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = gdp_western_era4_high_nobility_clothes
+		is_valid_custom = {
+			has_gdp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = gdp_western_royalty_clothes
+		is_valid_custom = {
+			has_gdp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = gdp_western_era1_commoner_clothes
+		is_valid_custom = {
+			has_gdp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = gdp_chinese_nobility_clothes
+		is_valid_custom = {
+			has_gdp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = gdp_chinese_royalty_clothes
+		is_valid_custom = {
+		has_gdp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = gdp_western_era1_republic_clothes
+		is_valid_custom = {
+		has_gdp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = gdp_western_era4_republic_clothes
+		is_valid_custom = {
+		has_gdp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {        #dlc free
+		gene = clothes
+		template = gdp_western_late_era_commoner_clothes
+		is_valid_custom = {
+		has_gdp_dlc_trigger = no
+		}
+	}
+
+	add_accessory_modifiers = {        #dlc free
+		gene = clothes
+		template = gdp_western_early_era_commoner_clothes
+		is_valid_custom = {
+		has_gdp_dlc_trigger = no
+		}
+	}
+
+	add_accessory_modifiers = {        #dlc free
+		gene = clothes
+		template = gdp_western_late_era_low_nobility_clothes
+		is_valid_custom = {
+		has_gdp_dlc_trigger = no
+		}
 	}
 
     add_accessory_modifiers = {
@@ -62,7 +177,7 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = ccp9_celestial_court_clothes 
+		template = ccp9_lia_nob_01_clothes 
 		is_valid_custom = {
 			has_cp9_dlc_trigger = yes
 		}
@@ -70,7 +185,55 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = ccp7_emishi_nivkh_clothes
+		template = ccp9_dal_nob_01_clothes
+		is_valid_custom = {
+			has_cp9_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ccp9_uyg_nob_01_clothes
+		is_valid_custom = {
+			has_cp9_dlc_trigger = yes
+		}
+	}
+
+		add_accessory_modifiers = {
+		gene = clothes
+		template = ccp9_tan_nob_01_clothes
+		is_valid_custom = {
+			has_cp9_dlc_trigger = yes
+		} 
+	}
+
+		add_accessory_modifiers = {
+		gene = clothes
+		template = ccp9_min_nob_01_clothes
+		is_valid_custom = {
+			has_cp9_dlc_trigger = yes
+		} 
+	}
+
+	add_accessory_modifiers = {
+       gene = clothes
+       template = ccp9_uyg_roy_01_clothes
+       is_valid_custom = {
+           has_cp9_dlc_trigger = yes
+       }
+   }
+
+   add_accessory_modifiers = {
+       gene = clothes
+       template = ccp9_tan_roy_01_clothes
+       is_valid_custom = {
+           has_cp9_dlc_trigger = yes
+       }
+   }
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ccp7_emishi_com_clothes
 		is_valid_custom = {
 			has_cp7_dlc_trigger = yes
 		}
@@ -78,7 +241,55 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = tgp_chinese_clothes
+		template = ccp7_emishi_low_nob_clothes
+		is_valid_custom = {
+			has_cp7_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ccp7_emishi_hi_nob_clothes
+		is_valid_custom = {
+			has_cp7_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ccp7_emishi_roy_clothes
+		is_valid_custom = {
+			has_cp7_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ccp7_emishi_war_nob_clothes
+		is_valid_custom = {
+			has_cp7_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ccp7_nivkh_com_clothes
+		is_valid_custom = {
+			has_cp7_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ccp7_nivkh_low_nob_clothes
+		is_valid_custom = {
+			has_cp7_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_chinese_imperial_clothes
 		is_valid_custom = {
 			has_tgp_dlc_trigger = yes
 		}
@@ -86,7 +297,7 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = tgp_japanese_clothes
+		template = tgp_chinese_war_nobility_clothes
 		is_valid_custom = {
 			has_tgp_dlc_trigger = yes
 		}
@@ -94,7 +305,7 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = tgp_korean_clothes
+		template = tgp_chinese_royalty_clothes_independent
 		is_valid_custom = {
 			has_tgp_dlc_trigger = yes
 		}
@@ -102,7 +313,7 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = tgp_southeast_clothes
+		template = tgp_chinese_royalty_clothes
 		is_valid_custom = {
 			has_tgp_dlc_trigger = yes
 		}
@@ -110,7 +321,7 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = tgp_uyghur_clothes
+		template = tgp_chinese_commoner_clothes
 		is_valid_custom = {
 			has_tgp_dlc_trigger = yes
 		}
@@ -118,7 +329,15 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = tgp_sino_iranian_clothes
+		template = tgp_chinese_high_nobility_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_chinese_era1_nobility_clothes
 		is_valid_custom = {
 			has_tgp_dlc_trigger = yes
 		}
@@ -204,7 +423,15 @@ custom_clothes = {
 		}
 	}
 
-		add_accessory_modifiers = {
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_korean_commoner_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
 		gene = clothes
 		template = tgp_korean_era1_nobility_clothes
 		is_valid_custom = {
@@ -212,7 +439,7 @@ custom_clothes = {
 		}
 	}
 
-		add_accessory_modifiers = {
+	add_accessory_modifiers = {
 		gene = clothes
 		template = tgp_korean_era2_nobility_clothes
 		is_valid_custom = {
@@ -223,6 +450,14 @@ custom_clothes = {
 	add_accessory_modifiers = {
 		gene = clothes
 		template = tgp_korean_imperial_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_southeast_commoner_clothes
 		is_valid_custom = {
 			has_tgp_dlc_trigger = yes
 		}
@@ -262,7 +497,15 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = mpo_mongol_clothes
+		template = tgp_southeast_royalty_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = mpo_mongol_commoner_clothes
 		is_valid_custom = {
 			has_mpo_dlc_trigger = yes
 		}
@@ -270,7 +513,7 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = khitan_karluk_clothes
+		template = mpo_mongol_low_nobility_clothes
 		is_valid_custom = {
 			has_mpo_dlc_trigger = yes
 		}
@@ -278,7 +521,39 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = ccp4_sami_clothes
+		template = mpo_mongol_high_nobility_clothes
+		is_valid_custom = {
+			has_mpo_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = mpo_mongol_royalty_clothes
+		is_valid_custom = {
+			has_mpo_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = mpo_mongol_imperial_clothes
+		is_valid_custom = {
+			has_mpo_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = mpo_mongol_war_nobility_clothes
+		is_valid_custom = {
+			has_mpo_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ccp4_sami_commoner_clothes
 		is_valid_custom = {
 			has_cp4_dlc_trigger = yes
 		}
@@ -286,10 +561,58 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = ccp4_khanty_clothes
+		template = ccp4_sami_low_nobility_clothes
 		is_valid_custom = {
 			has_cp4_dlc_trigger = yes
 		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ccp4_sami_high_nobility_clothes
+		is_valid_custom = {
+			has_cp4_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ccp4_sami_travel_clothes
+		is_valid_custom = {
+			has_cp4_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ccp4_khanty_commoner_clothes
+		is_valid_custom = {
+			has_cp4_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ccp4_khanty_low_nobility_clothes
+		is_valid_custom = {
+			has_cp4_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ccp4_khanty_high_nobility_clothes
+		is_valid_custom = {
+			has_cp4_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ccp4_khanty_war_nobility_clothes
+		is_valid_custom = {
+			has_cp4_dlc_trigger = yes
+		}	
 	}
 
 	add_accessory_modifiers = {
@@ -348,7 +671,7 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = pol_west_slav_clothes
+		template = pol_commoner_clothes
 		is_valid_custom = {
 			has_pol_dlc_trigger = yes
 		}
@@ -356,27 +679,35 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = ep3_byzantine_era2_royalty_clothes
+		template = pol_low_nobility_clothes
 		is_valid_custom = {
-			has_ep3_dlc_trigger = yes
+			has_pol_dlc_trigger = yes
 		}
-	}	
+	}
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = ep3_byzantine_era1_imperial_clothes
+		template = pol_high_nobility_clothes
 		is_valid_custom = {
-			has_ep3_dlc_trigger = yes
+			has_pol_dlc_trigger = yes
 		}
-	}	
+	}
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = ep3_byzantine_era2_imperial_clothes
+		template = pol_imperial_clothes
 		is_valid_custom = {
-			has_ep3_dlc_trigger = yes
+			has_pol_dlc_trigger = yes
 		}
-	}	
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = pol_war_nobility_clothes
+		is_valid_custom = {
+			has_pol_dlc_trigger = yes
+		}
+	}
 
 	add_accessory_modifiers = {
 		gene = clothes
@@ -391,6 +722,94 @@ custom_clothes = {
 		template = sp2_western_royalty_clothes
 		is_valid_custom = {
 			has_dlc_feature = elegance_of_the_empire
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_byzantine_era1_commoner_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_byzantine_era1_low_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_byzantine_era1_high_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_byzantine_era1_imperial_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_byzantine_era1_war_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_byzantine_era2_commoner_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_byzantine_era2_low_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_byzantine_era2_high_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_byzantine_era2_royalty_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_byzantine_era2_imperial_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_byzantine_era2_war_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
 		}
 	}
 
@@ -588,10 +1007,21 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
+		template = fp3_iranian_commoner_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
 		template = fp3_iranian_low_nobility_clothes
 		is_valid_custom = {
 			OR = {
-			has_fp3_dlc_trigger = yes
+				has_fp3_dlc_trigger = yes
 				has_mpo_dlc_trigger = yes
 			}
 		}
@@ -602,7 +1032,7 @@ custom_clothes = {
 		template = fp3_iranian_high_nobility_clothes
 		is_valid_custom = {
 			OR = {
-			has_fp3_dlc_trigger = yes
+				has_fp3_dlc_trigger = yes
 				has_mpo_dlc_trigger = yes
 			}
 		}
@@ -613,7 +1043,7 @@ custom_clothes = {
 		template = fp3_iranian_war_nobility_clothes
 		is_valid_custom = {
 			OR = {
-			has_fp3_dlc_trigger = yes
+				has_fp3_dlc_trigger = yes
 				has_mpo_dlc_trigger = yes
 			}
 		}
@@ -709,6 +1139,1257 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
+		template = sahelian_commoner_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = sahelian_low_nobility_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = sahelian_high_nobility_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = sahelian_royalty_nobility_clothes
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = sahelian_war_nobility_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = georgian_commoner_clothes_non_dlc
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_georgian_era1_4_commoner_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = georgian_low_nobility_clothes_non_dlc
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_georgian_era1_low_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_georgian_era2_low_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = georgian_high_nobility_clothes_non_dlc
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_georgian_era1_high_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_georgian_era2_high_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_georgian_era1_roy_imp_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_georgian_era2_roy_imp_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = armenian_commoner_clothes_non_dlc
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_armenian_era1_4_commoner_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = armenian_low_nobility_clothes_non_dlc
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_armenian_era1_low_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_armenian_era2_low_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_armenian_era1_high_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_armenian_era2_high_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_armenian_era1_roy_imp_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_armenian_era2_roy_imp_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = south_slav_commoner_clothes_non_dlc
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_south_slav_era1_4_commoner_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = south_slav_low_nobility_clothes_non_dlc
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_south_slav_era1_low_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_south_slav_era2_low_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = south_slav_high_nobility_clothes_non_dlc
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_south_slav_era1_high_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_south_slav_era2_high_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_south_slav_era1_roy_imp_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_south_slav_era2_roy_imp_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = bulgarian_commoner_clothes_non_dlc
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_bulgarian_era1_4_commoner_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = pol_bulgarian_era1_4_commoner_clothes
+		is_valid_custom = {
+			has_pol_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = bulgarian_low_nobility_clothes_non_dlc
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_bulgarian_era1_low_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_bulgarian_era2_low_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = pol_bulgarian_era1_4_low_nobility_clothes
+		is_valid_custom = {
+			has_pol_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = bulgarian_high_nobility_clothes_non_dlc
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_bulgarian_era1_high_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_bulgarian_era2_high_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = pol_bulgarian_era1_4_high_nobility_clothes
+		is_valid_custom = {
+			has_pol_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_bulgarian_era1_roy_imp_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ep3_bulgarian_era2_roy_imp_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = pol_bulgarian_era1_4_roy_imp_clothes
+		is_valid_custom = {
+			has_pol_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = brythonic_commoner_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = brythonic_low_nobility_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = brythonic_high_nobility_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = gaelic_commoner_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = gaelic_low_nobility_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = gaelic_high_nobility_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = gaelic_royalty_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = brythonic_gaelic_war_nobility_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = early_caliph_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = non_islamic_western_iranian_commoner_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = non_islamic_western_iranian_low_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = non_islamic_western_iranian_high_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = non_islamic_western_iranian_war_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = early_islamic_iranian_commoner_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = early_islamic_iranian_low_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = early_islamic_iranian_high_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = early_islamic_iranian_war_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = islamic_iranian_era2_3_commoner_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = islamic_iranian_era2_3_low_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = islamic_iranian_era2_3_high_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = islamic_iranian_era2_3_war_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = islamic_iranian_era4_commoner_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = islamic_iranian_era4_low_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = islamic_iranian_era4_high_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = islamic_iranian_era4_royalty_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = islamic_iranian_era4_imperial_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = islamic_iranian_era4_war_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = butr_commoner_clothes
+		is_valid_custom = {
+			has_afr_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = butr_low_nobility_clothes
+		is_valid_custom = {
+			has_afr_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = butr_high_nobility_clothes
+		is_valid_custom = {
+			has_afr_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = butr_war_nobility_clothes
+		is_valid_custom = {
+			has_afr_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = east_turkic_commoner_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = east_turkic_low_nobility_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = east_turkic_high_nobility_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = east_turkic_war_nobility_clothes
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = western_turkic_commoner_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = western_turkic_low_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = western_turkic_high_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = western_turkic_war_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = pol_western_turkic_war_nobility_clothes
+		is_valid_custom = {
+			has_pol_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = seljuk_commoner_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = seljuk_low_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = seljuk_high_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = seljuk_war_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ottoman_commoner_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ottoman_low_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ottoman_high_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ottoman_royal_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ottoman_imperial_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ottoman_war_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = western_slav_commoner_clothes
+		is_valid_custom = {
+			has_fp1_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = western_slav_low_nobility_clothes
+		is_valid_custom = {
+			has_fp1_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = western_slav_high_nobility_clothes
+		is_valid_custom = {
+			has_fp1_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = western_slav_war_nobility_clothes
+		is_valid_custom = {
+			has_fp1_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = balto_finnic_commoner_clothes
+		is_valid_custom = {
+			has_fp1_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = balto_finnic_low_nobility_clothes
+		is_valid_custom = {
+			has_fp1_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = balto_finnic_high_nobility_clothes
+		is_valid_custom = {
+			has_fp1_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = balto_finnic_war_nobility_clothes
+		is_valid_custom = {
+			has_fp1_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = east_slav_commoner_clothes
+		is_valid_custom = {
+			has_fp1_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = east_slav_low_nobility_clothes
+		is_valid_custom = {
+			has_fp1_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = east_slav_high_nobility_clothes
+		is_valid_custom = {
+			has_fp1_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = east_slav_royalty_clothes
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = east_slav_war_nobility_clothes
+		is_valid_custom = {
+			has_fp1_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = epe_spymaster_clothes
+	}		
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = norman_sicilian_high_nobility_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = norman_sicilian_imperial_clothes
+		is_valid_custom = {
+			has_ep3_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = epe_han_chinese_commoner_clothes
+	}		
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = epe_han_chinese_low_nobility_clothes
+	}		
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = epe_han_chinese_high_nobility_clothes
+	}		
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_han_chinese_war_clothes
+	}		
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = Han_Chinese_tarim_basin_low_nobility
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = Han_Chinese_tarim_basin_high_nobility
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = uyghur_commoner_clothes_non_dlc
+	}		
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = uyghur_low_nobility_clothes_non_dlc
+	}		
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = uyghur_high_nobility_clothes_non_dlc
+	}		
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_uyghur_commoner_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_uyghur_low_nobility_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_uyghur_high_nobility_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_uyghur_royalty_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_uyghur_imperial_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_uyghur_war_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_sino_iranian_commoner_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_khotanese_low_nobility_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_khotanese_high_nobility_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_khotanese_royalty_nobility_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}			
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = fp3_sino_iranian_low_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}			
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = fp3_sino_iranian_high_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}			
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_sino_iranian_war_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}			
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = uyghur_turko_mongol_commoner_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}			
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = uyghur_turko_mongol_low_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}			
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = uyghur_turko_mongol_high_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}			
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = uyghur_turko_mongol_royalty_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}			
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = uyghur_turko_mongol_war_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}			
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = khitan_commoner_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}		
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = khitan_low_nobility_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = khitan_high_nobility_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = khitan_royalty_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = khitan_imperial_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = khitan_war_nobility_clothes
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = tgp_khitan_liao_ministers
+		is_valid_custom = {
+			has_tgp_dlc_trigger = yes
+		}
+	}	
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = karluk_commoner_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}			
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = karluk_low_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}			
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = karluk_high_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}			
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = karluk_royalty_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}			
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = karluk_war_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
+	}			
+
+	add_accessory_modifiers = {
+		gene = clothes
 		template = fp1_war_nobility_clothes
 		is_valid_custom = {
 			has_fp1_dlc_trigger = yes
@@ -798,33 +2479,21 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		is_valid_custom = {
-			has_ep3_dlc_trigger = yes   # Has DLC items in it so it needs the trigger, or needs to be split out into it's own thing with a DLC trigger
-		}
 		template = byzantine_commoner_clothes
 	}
 
 	add_accessory_modifiers = {
 		gene = clothes
-		is_valid_custom = {
-			has_ep3_dlc_trigger = yes   # Has DLC items in it so it needs the trigger, or needs to be split out into it's own thing with a DLC trigger
-		}
 		template = byzantine_low_nobility_clothes
 	}
 
 	add_accessory_modifiers = {
 		gene = clothes
-		is_valid_custom = {
-			has_ep3_dlc_trigger = yes   # Has DLC items in it so it needs the trigger, or needs to be split out into it's own thing with a DLC trigger
-		}
 		template = byzantine_high_nobility_clothes
 	}
 
 	add_accessory_modifiers = {
 		gene = clothes
-		is_valid_custom = {
-			has_ep3_dlc_trigger = yes   # Has DLC items in it so it needs the trigger, or needs to be split out into it's own thing with a DLC trigger
-		}
 		template = byzantine_war_nobility_clothes
 	}
 
@@ -1111,86 +2780,7 @@ custom_clothes = {
 
 	add_accessory_modifiers = {
 		gene = clothes
-		is_valid_custom = {
-			has_ep3_dlc_trigger = yes   # Has DLC items in it so it needs the trigger, or needs to be split out into it's own thing with a DLC trigger
-		}
-		template = epe_balkan_commoner_clothes
-	}
-
-	add_accessory_modifiers = {
-		gene = clothes
-		is_valid_custom = {
-			has_ep3_dlc_trigger = yes   # Has DLC items in it so it needs the trigger, or needs to be split out into it's own thing with a DLC trigger
-		}
-		template = epe_balkan_low_nobility_clothes
-	}
-
-	add_accessory_modifiers = {
-		gene = clothes
-		is_valid_custom = {
-			has_ep3_dlc_trigger = yes   # Has DLC items in it so it needs the trigger, or needs to be split out into it's own thing with a DLC trigger
-		}
-		template = epe_balkan_high_nobility_clothes
-	}	
-
-	add_accessory_modifiers = {
-		gene = clothes
-		template = east_slav_clothes
-	}
-
-	add_accessory_modifiers = {
-		gene = clothes
-		template = western_slav_balto_finnic_clothes
-	}
-
-	add_accessory_modifiers = {
-		gene = clothes
-		template = eastern_turkic_clothes
-	}
-
-	add_accessory_modifiers = {
-		gene = clothes
-		template = western_turkic_clothes
-	}
-
-	add_accessory_modifiers = {
-		gene = clothes
-		template = seljuk_turkic_clothes
-	}	
-
-	add_accessory_modifiers = {
-		gene = clothes
-		template = han_chinese_commoner_clothes
-	}
-
-	add_accessory_modifiers = {
-		gene = clothes
-		template = han_chinese_low_nobility_clothes
-	}
-
-	add_accessory_modifiers = {
-		gene = clothes
-		template = han_chinese_high_nobility_clothes
-	}
-
-	add_accessory_modifiers = {
-		gene = clothes
-		template = han_chinese_war_nobility_clothes
-	}
-
-	add_accessory_modifiers = {
-		gene = clothes
-		template = norman_sicilian_high_nobility_clothes
-	}
-
-	add_accessory_modifiers = {
-		gene = clothes
-		template = norman_sicilian_imperial_clothes
-	}
-
-	add_accessory_modifiers = {
-		gene = clothes
-		template = epe_spymaster_clothes
+		template = most_clothes_no_dlc
 	}
 
 	add_accessory_modifiers = {
