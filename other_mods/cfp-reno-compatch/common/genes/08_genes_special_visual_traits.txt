@@ -1357,7 +1357,7 @@ special_genes = {
 				}
 				boy = male
 				girl = female
-			}	
+			}
 		}
 
 		special_headgear_spectacles = {

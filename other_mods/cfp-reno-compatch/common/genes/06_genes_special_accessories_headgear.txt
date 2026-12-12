@@ -3063,7 +3063,6 @@
 				male = {
 					#1 = m_headgear_sec_sp3_western_hi_nob_01 # Vair fur brimmed Hat also worn by French Kings from time to time.
 					1 = m_headgear_sec_sp3_western_roy_01
-					1 = m_headgear_sec_sp3_western_hi_nob_01 # Vair fur brimmed Hat also worn by French Kings from time to time.
 				}
 				female = {
 					1 = f_headgear_sec_sp3_western_roy_01
@@ -7778,10 +7777,6 @@
 					####han_chinese_high_nobility era2_4 	#Song-Ming Dynasty			
                     1 = m_headgear_sec_chinese_hi_nob_01b
                     1 = m_headgear_sec_chinese_hi_nob_01b_bright					
-                    1 = male_headgear_secular_chinese_high_nobility_01
-                    1 = male_headgear_secular_chinese_high_nobility_01
-                    1 = male_headgear_secular_chinese_high_nobility_02
-                    1 = male_headgear_secular_chinese_high_nobility_02
 				}
 				female = {
 			       ##########################################################						
@@ -11037,16 +11032,12 @@
 					1 = m_headgear_epe_sahelian_war_nob_01_hi		
 					1 = m_headgear_epe_sahelian_war_nob_02
 					
-					1 = m_headgear_sec_northern_war_nob_01_lo
-					1 = m_headgear_sec_northern_war_nob_01_hi
 				}
 				female = {
 			       ##########################################################						
 					####sahelian_war_nobility_headgear			
 					1 = f_headgear_epe_sahelian_war_nob_01_lo
 					1 = f_headgear_epe_sahelian_war_nob_01_hi					
-					1 = f_headgear_sec_northern_war_nob_01_lo
-					1 = f_headgear_sec_northern_war_nob_01_hi
 				}
 				boy = male
 				girl = female

@@ -1921,17 +1921,6 @@
 
 	add_accessory_modifiers = {
 		gene = clothes
-		template = ottoman_war_nobility_clothes
-		is_valid_custom = {
-			OR = {
-				has_fp3_dlc_trigger = yes
-				has_mpo_dlc_trigger = yes
-			}
-		}
-	}
-
-	add_accessory_modifiers = {
-		gene = clothes
 		template = western_slav_commoner_clothes
 		is_valid_custom = {
 			has_fp1_dlc_trigger = yes
@@ -2781,6 +2770,17 @@
 	add_accessory_modifiers = {
 		gene = clothes
 		template = most_clothes_no_dlc
+	}
+
+	add_accessory_modifiers = {
+		gene = clothes
+		template = ottoman_war_nobility_clothes
+		is_valid_custom = {
+			OR = {
+				has_fp3_dlc_trigger = yes
+				has_mpo_dlc_trigger = yes
+			}
+		}
 	}
 
 	add_accessory_modifiers = {

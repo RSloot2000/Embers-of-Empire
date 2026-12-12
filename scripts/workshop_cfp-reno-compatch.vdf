@@ -4,12 +4,12 @@
     "publishedfileid" "3802631920"
     "contentfolder" "C:\Users\ruben\Desktop\EoE_mod_dev\EoE+compatches\other_mods\cfp-reno-compatch"
     "title" "CFP + Renovatio Compatibility Patch"
-    "changenote" "[h2]1.0.4[/h2]
+    "changenote" "[h2]1.0.7[/h2]
 
 [list]
-[*]Updated to CK3 1.20.1.1 Crozier.
-[*]Fixed Byzantine emperor headgear (was showing Turban Mail Coif instead of Emperor\'s Stemma).
-[*]Rebuilt portrait-modifier files: Reno now correctly takes precedence over CFP/EPE for all duplicate and overwritten entries, the second barbershop slot (custom_headgear_2) is preserved, dna_modifiers files are handled, and duplicate templates are no longer duplicated.
+[*]Rebuilt on CK3 1.21.1.1 against CFP 3.3.9, the CFP+EPE Compatibility Patch 6.7.0 and Renovatio 1.0.1.
+[*]Fixed clothing and headgear options being missing or limited in the barbershop after the recent CFP/EPE updates (for example Roman characters only offering laurels and Greek outfits): this patch ships merged copies of those files, and they had to be re-merged to match the newer upstream versions.
+[*]The patch now explicitly requires Ethnicities & Portraits Expanded and the CFP+EPE Compatibility Patch (its merged files are built on top of them), so CK3 will enable them automatically.
 [/list]"
     "description" "[h1]CFP + Renovatio Compatibility Patch[/h1]
 

@@ -4353,9 +4353,8 @@
 			epe_clothes_test_portrait_editor = {###this Portrait editor testing purposes
 				index = 1172
 				male = {
-					1 = m_clothes_epe_sahelian_nob_01_roy	
-					#1 = m_clothes_epe_sahelian_2
-					1 = m_clothes_epe_sahelian_nob_03_roy
+					1 = m_clothes_epe_ottoman_war_nob_02_lo	
+					1 = m_clothes_epe_ottoman_war_nob_01_hi
 					1 = m_clothes_epe_sahelian_nob_04_roy
 					1 = m_clothes_epe_sahelian_nob_05_roy
 					1 = m_clothes_epe_sahelian_nob_06_roy
@@ -4380,10 +4379,11 @@
 					####sahelian_war_nobility_clothes					
 					
 					
+					1 = m_clothes_epe_sahelian_nob_03_roy
 				}
 				female = {	
-					1 = f_clothes_epe_sahelian_01_roy_noble											
-					1 = f_clothes_epe_sahelian_02_royal_noble	
+					1 = f_clothes_epe_ottoman_war_nob_02_lo											
+					1 = f_clothes_epe_ottoman_war_nob_01_hi	
 					1 = f_clothes_epe_sahelian_nob_03_roy
 					1 = f_clothes_epe_sahelian_nob_04_noble_roy	
 					1 = f_clothes_epe_sahelian_nob_05_noble_roy	
@@ -4408,6 +4408,8 @@
 					####sahelian_war_nobility_clothes	
 						
 					
+					1 = f_clothes_epe_sahelian_01_roy_noble
+					1 = f_clothes_epe_sahelian_02_royal_noble
 				}
 				boy = male
 				girl = female
@@ -6927,19 +6929,27 @@
 				male = {
 			       ##########################################################						
 					####ottoman_war_nobility_clothes
+					2 = m_clothes_epe_ottoman_war_nob_01_lo
+					2 = m_clothes_epe_ottoman_war_nob_02_lo
+					2 = m_clothes_epe_ottoman_war_nob_01_hi	
+					2 = m_clothes_epe_ottoman_war_nob_02_hi	
 					2 = m_clothes_sec_epe_seljuk_war_nob_01_lo
 					2 = m_clothes_sec_epe_seljuk_war_nob_01_hi
-					2 = m_clothes_epe_seljuk_iranian_fp3_war_01	
-					2 = m_clothes_sec_epe_seljuk_war_nob_01_roy	
+					2 = m_clothes_epe_seljuk_iranian_fp3_war_01
+					2 = m_clothes_sec_epe_seljuk_war_nob_01_roy
 				}
 
 				female = {
 			       ##########################################################						
 					####ottoman_war_nobility_clothes
+					2 = f_clothes_epe_ottoman_war_nob_01_lo
+					2 = f_clothes_epe_ottoman_war_nob_02_lo
+					2 = f_clothes_epe_ottoman_war_nob_01_hi		
+					2 = f_clothes_epe_ottoman_war_nob_02_hi			
 					2 = f_clothes_sec_epe_seljuk_war_nob_01_lo
 					2 = f_clothes_sec_epe_seljuk_war_nob_01_hi
-					2 = f_clothes_epe_seljuk_iranian_fp3_war_01		
-					2 = f_clothes_sec_epe_seljuk_war_nob_01_roy			
+					2 = f_clothes_epe_seljuk_iranian_fp3_war_01
+					2 = f_clothes_sec_epe_seljuk_war_nob_01_roy
 				}
 
 				boy = male
@@ -8517,9 +8527,6 @@
 					####sahelian_war_nobility_clothes	
 					1 = m_clothes_epe_sahelian_war_nob_01_lo
 					1 = m_clothes_epe_sahelian_war_nob_01_hi					
-					1 = m_clothes_sec_steppe_war_nob_01_hi
-					1 = m_clothes_sec_mpo_mongol_war_01
-					1 = m_clothes_sec_uyghur_war_nob_02_lo
 				}
 
 				female = {
@@ -8527,8 +8534,6 @@
 					####sahelian_war_nobility_clothes		
 					1 = f_clothes_epe_sahelian_war_nob_01_lo			
 					1 = f_clothes_epe_sahelian_war_nob_01_hi	
-					1 = f_clothes_sec_tgp_uyghur_nob_01
-					1 = f_clothes_sec_tgp_uyghur_nob_02
 				}
 				boy = male
 				girl = female
@@ -8743,6 +8748,8 @@
 
 				male = {
 					1 = male_clothes_renov_roman_toga_1_senatorial
+					1 = male_clothes_renov_roman_toga_3_consular
+					1 = male_clothes_renov_roman_toga_1_tribunician
 					1 = male_clothes_renov_roman_toga_2_imperial
 					1 = male_clothes_renov_roman_toga_1_high
 					1 = male_clothes_renov_roman_toga_1_low
@@ -8758,6 +8765,8 @@
 				}
 				female = {
 					1 = female_clothes_renov_roman_toga_1_senatorial
+					1 = female_clothes_renov_roman_toga_3_consular
+					1 = female_clothes_renov_roman_toga_1_tribunician
 					1 = female_clothes_renov_roman_dress_1_high
 					1 = female_clothes_renov_roman_dress_1_low
 					1 = female_clothes_renov_roman_tunica_talaris_1_priestly

@@ -557,7 +557,7 @@
 		}
 
 		renov_roman_legwear = {
-			index = 33
+			index = 1006
 			male = {
 				1 = male_legwear_renov_roman_sandals
 				1 = male_legwear_renov_roman_lorica_musculata_legs
